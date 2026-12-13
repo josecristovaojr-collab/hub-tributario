@@ -6,6 +6,8 @@ on:
       timezone: America/Cuiaba
     - cron: '15 12 * * *'
       timezone: America/Cuiaba
+    - cron: '0 18 * * *'
+      timezone: America/Cuiaba
   push:
     branches: [main]
   workflow_dispatch:

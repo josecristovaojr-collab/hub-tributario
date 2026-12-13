@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import patch
 
-from atualizar_legislacao import acrescentar_normas, atos_cgibs, atualizar_projetos
+from atualizar_legislacao import NFS_E, acrescentar_normas, atos_cgibs, atualizar_projetos, notas_nfse
 from atualizar_radar import acrescentar, enriquecer, ler_feed
 
 
@@ -45,6 +45,26 @@ class RadarTest(unittest.TestCase):
         with patch("atualizar_legislacao.ler", side_effect=OSError("indisponível")):
             self.assertEqual(atualizar_projetos([projeto]), 0)
         self.assertEqual(projeto["situacao"], "Apresentado")
+
+    def test_nota_nfse_preserva_versao_anterior_ao_atualizar(self):
+        html = """
+        <p><a href="/nfse/nt-009-v1-03.pdf">Nota Técnica SE/CGNFS-e nº 009versão 1.03 (12/12/2026)</a></p>
+        <p><a href="/nfse/nt-009-v1-02.pdf">Nota Técnica SE/CGNFS-e nº 009versão 1.02 (23/10/2026)</a></p>
+        """
+        atual, anterior = notas_nfse(html, NFS_E)
+        acervo = [anterior]
+        self.assertEqual(acrescentar_normas(acervo, [atual]), 1)
+        self.assertEqual(acrescentar_normas(acervo, [atual]), 0)
+        self.assertEqual(acervo[0]["url"], atual["url"])
+        self.assertEqual([(v["rotulo"], v["atual"]) for v in acervo[0]["versoes"]],
+                         [("1.03", True), ("1.02", False)])
+
+    def test_decreto_estadual_nao_duplica_entre_diario_e_sefaz(self):
+        anterior = dict(id="mt:decreto:2026:42", tipo="Decreto", numero="Decreto nº 42/2026",
+                        data="2026-12-12", fonte="SEFAZ-MT", url="https://www.sefaz.mt.gov.br/decreto/42")
+        outro = dict(anterior, id="mt:decreto:iomat:2026:42", fonte="IOMAT",
+                     url="https://iomat.mt.gov.br/decreto/42")
+        self.assertEqual(acrescentar_normas([anterior], [outro]), 0)
 
 
 if __name__ == "__main__":

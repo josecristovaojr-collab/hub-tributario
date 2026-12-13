@@ -84,11 +84,16 @@
         <button id="mais-noticias" class="mais-noticias" type="button" hidden>Carregar mais</button>
       </div>
       <div id="reforma" hidden>
+        <div id="ambitos-legislacao" class="linha filtros chips" role="group" aria-label="Âmbito da legislação">
+          <button type="button" data-ambito="nacional" aria-pressed="true">Nacional</button>
+          <button type="button" data-ambito="mt" aria-pressed="false">Mato-Grossense</button>
+        </div>
         <div class="barra">
           <input id="buscar-normas" type="search" placeholder="Buscar por norma ou assunto…" aria-label="Buscar normas">
         </div>
         <div id="tipos-norma" class="linha filtros chips" role="group" aria-label="Tipos de ato"></div>
-        <div id="lista-normas" class="normas"></div>
+        <p id="total-normas" class="metadados" role="status"></p>
+        <div id="lista-normas"></div>
       </div>
     </section>
   </main>

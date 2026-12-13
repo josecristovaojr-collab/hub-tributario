@@ -458,6 +458,12 @@ def validar(dados):
             if item["id"] in ids:
                 raise ValueError(f"Identificador repetido: {item['id']}")
             ids.add(item["id"])
+        if "versoes" in item:
+            versoes = item["versoes"]
+            if (not isinstance(versoes, list)
+                    or any(not isinstance(v, dict) or not v.get("rotulo") or not url_valida(v.get("url")) for v in versoes)
+                    or sum(v.get("atual") is True for v in versoes) != 1):
+                raise ValueError("Histórico de versões inválido")
         if "casa" in item:
             datetime.strptime(item["movimentacao"], "%Y-%m-%d")
             if not item["casa"] or not item["situacao"] or not item["id"]:

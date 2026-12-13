@@ -530,6 +530,43 @@
   },
   "normas": [
     {
+      "id": "nfe:nota-tecnica:2025:002",
+      "tipo": "Nota Técnica",
+      "numero": "NT 2025.002 · NF-e e NFC-e",
+      "data": "2026-12-09",
+      "assunto": "Adequa leiautes e regras de validação da NF-e e da NFC-e ao IBS e à CBS na Reforma Tributária do Consumo.",
+      "fonte": "Portal Nacional da NF-e",
+      "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?AspxAutoDetectCookieSupport=1&Informe=BxFbAhMHvAo%3D&ehCTG=false",
+      "situacao": "Documento técnico · consulte o cronograma de implantação.",
+      "versoes": [
+        {
+          "rotulo": "1.61 · 09/12/2026",
+          "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?AspxAutoDetectCookieSupport=1&Informe=BxFbAhMHvAo%3D&ehCTG=false",
+          "atual": true
+        },
+        {
+          "rotulo": "1.60 · ato de aprovação",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=4URZVQmKGDI%3D",
+          "atual": false
+        },
+        {
+          "rotulo": "1.50 · junho de 2026",
+          "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?AspxAutoDetectCookieSupport=1&conteudo=pD4YrecPV6s%3D",
+          "atual": false
+        }
+      ]
+    },
+    {
+      "id": "nfse:orientacao:2026:releases-009",
+      "tipo": "Orientações Oficiais",
+      "numero": "Implantação das releases 1, 2 e 3 da NT 009",
+      "data": "2026-12-08",
+      "assunto": "Comunicado sobre a entrada em produção dos leiautes da NFS-e e dos serviços associados à NT 009.",
+      "fonte": "Portal Nacional da NFS-e",
+      "url": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-em-producao/",
+      "situacao": "Orientação operacional."
+    },
+    {
       "id": "cgibs:ato-conjunto:2026:10",
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 10/2026",
@@ -558,6 +595,50 @@
       "fonte": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
       "situacao": "Publicado, com regras próprias de produção de efeitos."
+    },
+    {
+      "id": "nfse:nota-tecnica:009",
+      "tipo": "Nota Técnica",
+      "numero": "NT 009 · NFS-e",
+      "data": "2026-12-02",
+      "assunto": "Adequa o leiaute da NFS-e e da DPS à Reforma Tributária, incluindo CNPJ alfanumérico e campos de IBS e CBS.",
+      "fonte": "Portal Nacional da NFS-e",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf/view",
+      "situacao": "Documento técnico.",
+      "versoes": [
+        {
+          "rotulo": "1.02",
+          "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf/view",
+          "atual": true
+        },
+        {
+          "rotulo": "1.01 · ato de aprovação",
+          "url": "https://www.gov.br/nfse/pt-br/noticias/publicado-o-ato-tecnico-conjunto-rfb-cgibs-no-7-aprovando-a-versao-1-01-da-nota-tecnica-009-nfs-e-e-a-nota-tecnica-010-da-nfs-e-via/",
+          "atual": false
+        },
+        {
+          "rotulo": "1.00 · anúncio de publicação",
+          "url": "https://www.gov.br/nfse/pt-br/noticias/publicada-a-nota-tecnica-009-da-nfs-e",
+          "atual": false
+        }
+      ]
+    },
+    {
+      "id": "nfse:nota-tecnica:008",
+      "tipo": "Nota Técnica",
+      "numero": "NT 008 · DANFSe",
+      "data": "2026-12-02",
+      "assunto": "Documentação técnica do Documento Auxiliar da Nota Fiscal de Serviço Eletrônica no contexto da Reforma Tributária.",
+      "fonte": "Portal Nacional da NFS-e",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf",
+      "situacao": "Documento técnico.",
+      "versoes": [
+        {
+          "rotulo": "1.3",
+          "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf",
+          "atual": true
+        }
+      ]
     },
     {
       "tipo": "Ato conjunto",
@@ -619,6 +700,28 @@
       "situacao": "Publicado no CGIBS em 13/11/2026."
     },
     {
+      "id": "mt:decreto:2026:2305",
+      "tipo": "Decreto",
+      "numero": "Decreto nº 2.305/2026",
+      "data": "2026-10-28",
+      "assunto": "Altera regras de credenciamento para prazo diferenciado de recolhimento do ICMS por substituição tributária no Anexo X do RICMS.",
+      "fonte": "IOMAT",
+      "url": "https://www.iomat.mt.gov.br/portal/edicoes/download/19402#page=1",
+      "ambito": "mt",
+      "tema": "Regimes especiais",
+      "situacao": "Vigente desde a publicação em edição extra de 28/10/2026."
+    },
+    {
+      "id": "cgibs:comunicado:2026:dere",
+      "tipo": "Orientações Oficiais",
+      "numero": "DeRE · manual do usuário e documentação 1.3.0",
+      "data": "2026-10-03",
+      "assunto": "Referências de escrituração da DeRE para regimes específicos e sua relação com a apuração assistida de IBS e CBS.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/dere-cgibs-e-receita-federal-publicam-versao-1-3-0-da-documentacao-tecnica-e-disponibilizam-manual-do-usuario",
+      "situacao": "Comunicado oficial sobre documentação técnica."
+    },
+    {
       "id": "cgibs:portaria-conjunta:2026:14",
       "tipo": "Portaria",
       "numero": "MF/CGIBS nº 14/2026",
@@ -649,6 +752,16 @@
       "situacao": "Publicado. Alterado pelo Ato Conjunto nº 7/2026."
     },
     {
+      "id": "mf:comunicado:2026:split-payment",
+      "tipo": "Orientações Oficiais",
+      "numero": "Documentação da Plataforma Pública do Split Payment",
+      "data": "2026-06-08",
+      "assunto": "Comunicado com as referências ao Manual de Integração e à especificação do serviço de comunicação do split payment.",
+      "fonte": "Ministério da Fazenda",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/junho/receita-federal-e-comite-gestor-do-ibs-publicam-documentacao-tecnica-da-plataforma-publica-do-split-payment",
+      "situacao": "Orientação oficial."
+    },
+    {
       "tipo": "Resolução",
       "numero": "CGIBS nº 6/2026",
       "data": "2026-04-30",
@@ -658,6 +771,16 @@
       "id": "cgibs:resolucao:2026:6"
     },
     {
+      "id": "svrs:cte:nota-tecnica:2025:001",
+      "tipo": "Nota Técnica",
+      "numero": "NT 2025.001 · CT-e, CT-e OS e GTV-e",
+      "data": "2026-04-30",
+      "assunto": "Adapta o CT-e e documentos associados à Reforma Tributária do Consumo, com ajustes de leiaute, eventos e validação.",
+      "fonte": "SVRS",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
+      "situacao": "Documento técnico · versão 1.14b no catálogo oficial."
+    },
+    {
       "tipo": "Decreto",
       "numero": "Decreto nº 12.955/2026",
       "data": "2026-04-29",
@@ -665,6 +788,16 @@
       "fonte": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
       "id": "federal:decreto:2026:12955"
+    },
+    {
+      "id": "svrs:cte:nota-tecnica:2026:001",
+      "tipo": "Nota Técnica",
+      "numero": "NT 2026.001 · Vinculação de pagamento no CT-e",
+      "data": "2026-03-02",
+      "assunto": "Especifica a vinculação entre documento fiscal eletrônico e transação financeira para o split payment de IBS e CBS.",
+      "fonte": "SVRS",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
+      "situacao": "Documento técnico · versão 1.01 no catálogo oficial."
     },
     {
       "tipo": "Lei complementar",
@@ -695,6 +828,18 @@
       "situacao": "Publicada. Produção de efeitos a partir de 01/01/2026."
     },
     {
+      "id": "mt:decreto:2025:1759",
+      "tipo": "Decreto",
+      "numero": "Decreto nº 1.759/2025",
+      "data": "2025-11-26",
+      "assunto": "Altera o RICMS de Mato Grosso, inclusive prazos de vigência e referências a convênios de ICMS.",
+      "fonte": "IOMAT",
+      "url": "https://iomat.mt.gov.br/legislacao/diario_oficial/detalhes/939818",
+      "ambito": "mt",
+      "tema": "ICMS",
+      "situacao": "Publicado no Diário Oficial. Consulte os prazos específicos no texto."
+    },
+    {
       "tipo": "Portaria",
       "numero": "RFB nº 596/2025",
       "data": "2025-10-28",
@@ -711,6 +856,16 @@
       "fonte": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm",
       "id": "federal:lei-complementar:2025:214"
+    },
+    {
+      "id": "rfb:manual:cnpj-dv",
+      "tipo": "Cartilhas e Manuais",
+      "numero": "Manual de cálculo do DV do CNPJ alfanumérico",
+      "data": "2024-11-05",
+      "assunto": "Orientações de cálculo do dígito verificador do Cadastro Nacional da Pessoa Jurídica no formato alfanumérico.",
+      "fonte": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos/cnpj",
+      "situacao": "Documento técnico."
     },
     {
       "id": "rfb:in:2024:2229",
@@ -739,6 +894,189 @@
       "fonte": "Diário Oficial da União",
       "url": "https://www.in.gov.br/en/web/dou/-/instrucao-normativa-rfb-n-2.055-de-6-de-dezembro-de-2021-365444911",
       "id": "rfb:in:2021:2055"
+    },
+    {
+      "id": "mt:lei-complementar:2019:631",
+      "tipo": "Lei Complementar",
+      "numero": "LC nº 631/2019",
+      "data": "2019-07-31",
+      "assunto": "Dispõe sobre remissão, anistia e reinstituição ou revogação de benefícios fiscais de ICMS.",
+      "fonte": "ALMT",
+      "url": "https://www.al.mt.gov.br/norma-juridica/urn%3Alex%3Abr%3Bmato.grosso%3Aestadual%3Alei.complementar%3A2019-07-31%3B631/gerar-pdf-redacao",
+      "ambito": "mt",
+      "tema": "Benefícios fiscais",
+      "situacao": "Consulte os marcos de efeitos e os dispositivos promulgados posteriormente."
+    },
+    {
+      "id": "mt:decreto:2014:2212",
+      "tipo": "Decreto",
+      "numero": "Decreto nº 2.212/2014 · RICMS e anexos",
+      "data": "2014-03-20",
+      "assunto": "Aprova o Regulamento do ICMS de Mato Grosso. O índice da SEFAZ reúne o regulamento e seus anexos.",
+      "fonte": "SEFAZ-MT",
+      "url": "https://www.sefaz.mt.gov.br/legislacao/livro.aspx?B=27",
+      "ambito": "mt",
+      "tema": "ICMS",
+      "situacao": "Regulamento em vigor desde 01/08/2014, com alterações posteriores."
+    },
+    {
+      "id": "mt:regimento:2011:condeprodemat",
+      "tipo": "Regimento Interno",
+      "numero": "Regimento Interno do CONDEPRODEMAT",
+      "data": "2011-05-23",
+      "assunto": "Dispõe sobre organização, competências e funcionamento do conselho estadual de desenvolvimento.",
+      "fonte": "IOMAT",
+      "url": "https://iomat.mt.gov.br/portal/edicoes/download/2859#page=27",
+      "ambito": "mt",
+      "tema": "CONDEPRODEMAT",
+      "situacao": "Publicação original. Art. 3º alterado em edição extra do Diário Oficial."
+    },
+    {
+      "id": "mt:lei-ordinaria:2008:9067",
+      "tipo": "Lei Ordinária",
+      "numero": "Lei nº 9.067/2008 · TASEG e TACIN",
+      "data": "2008-12-23",
+      "assunto": "Trata das taxas estaduais de serviços e de segurança contra incêndio de Mato Grosso.",
+      "fonte": "SEFAZ-MT",
+      "ambito": "mt",
+      "tema": "Taxas estaduais",
+      "url": "https://app1.sefaz.mt.gov.br/Sistema/Legislacao/legislacaotribut.nsf/b627c5d8a24d8a5003256730004d2e96/43d0a4de05e779c9042575290043fb3d?OpenDocument=",
+      "situacao": "Consulte o texto oficial e as anotações de alterações e decisões judiciais."
+    },
+    {
+      "id": "mt:lei-ordinaria:2008:8797",
+      "tipo": "Lei Ordinária",
+      "numero": "Lei nº 8.797/2008",
+      "data": "2008-01-08",
+      "assunto": "Disciplina o processo administrativo tributário estadual.",
+      "fonte": "SEFAZ-MT",
+      "url": "https://app1.sefaz.mt.gov.br/0325677500623408/07FA81BED2760C6B84256710004D3940/C2E26EACD1D0D99A042573CD0040BA91",
+      "ambito": "mt",
+      "tema": "Processo administrativo tributário",
+      "situacao": "Consulte o texto da SEFAZ para vigência e alterações."
+    },
+    {
+      "id": "federal:lei-complementar:2006:123",
+      "tipo": "Lei Complementar",
+      "numero": "LC nº 123/2006 · Simples Nacional",
+      "data": "2006-12-14",
+      "assunto": "Institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte e disciplina o Simples Nacional.",
+      "fonte": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+      "situacao": "Vigente · consulte os marcos de produção de efeitos indicados no texto."
+    },
+    {
+      "id": "mt:decreto:2003:2125",
+      "tipo": "Decreto",
+      "numero": "Decreto nº 2.125/2003",
+      "data": "2003-12-11",
+      "assunto": "Aprova o Regulamento do ITCD de Mato Grosso.",
+      "fonte": "SEFAZ-MT",
+      "url": "https://app1.sefaz.mt.gov.br/Sistema/Legislacao/legislacaotribut.nsf/b627c5d8a24d8a5003256730004d2e96/bba30ab496b6275904256dfd006d480c?OpenDocument=",
+      "ambito": "mt",
+      "tema": "ITCD",
+      "situacao": "Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "mt:lei-ordinaria:2002:7850",
+      "tipo": "Lei Ordinária",
+      "numero": "Lei nº 7.850/2002",
+      "data": "2002-12-18",
+      "assunto": "Dispõe sobre o ITCD no Estado de Mato Grosso.",
+      "fonte": "SEFAZ-MT",
+      "url": "https://app1.sefaz.mt.gov.br/Sistema/Legislacao/legislacaotribut.nsf/b627c5d8a24d8a5003256730004d2e96/375b8c284530106704256c9500491df8?OpenDocument=",
+      "ambito": "mt",
+      "tema": "ITCD",
+      "situacao": "Texto consolidado até a LC nº 798/2024. Efeitos iniciais em 01/01/2003."
+    },
+    {
+      "id": "mt:lei-ordinaria:2000:7301",
+      "tipo": "Lei Ordinária",
+      "numero": "Lei nº 7.301/2000",
+      "data": "2000-07-17",
+      "assunto": "Institui o IPVA no Estado de Mato Grosso.",
+      "fonte": "SEFAZ-MT",
+      "url": "https://app1.sefaz.mt.gov.br/0325677500623408/07FA81BED2760C6B84256710004D3940/62CE5995729DDCEA03256921006ED745",
+      "ambito": "mt",
+      "tema": "IPVA",
+      "situacao": "Consulte o texto da SEFAZ para vigência e alterações."
+    },
+    {
+      "id": "mt:decreto:2000:1261",
+      "tipo": "Decreto",
+      "numero": "Decreto nº 1.261/2000 · Regulamento do FETHAB",
+      "data": "2000-03-30",
+      "assunto": "Regulamenta a Lei nº 7.263/2000 e as contribuições ao FETHAB.",
+      "fonte": "SEFAZ-MT",
+      "url": "https://app1.sefaz.mt.gov.br/Sistema/Legislacao/legislacaotribut.nsf/07fa81bed2760c6b84256710004d3940/f0f78552c1d0446b032568b70064a50b?OpenDocument=",
+      "ambito": "mt",
+      "tema": "FETHAB",
+      "situacao": "Vigência inicial em 30/03/2000. Texto consolidado até o Decreto nº 1.940/2026.",
+      "efeitos": "Efeitos iniciais a partir de 03/04/2000."
+    },
+    {
+      "id": "mt:lei-ordinaria:2000:7263",
+      "tipo": "Lei Ordinária",
+      "numero": "Lei nº 7.263/2000 · FETHAB",
+      "data": "2000-03-27",
+      "assunto": "Cria o Fundo de Transporte e Habitação de Mato Grosso e estabelece regras sobre as contribuições ao fundo.",
+      "fonte": "SEFAZ-MT",
+      "ambito": "mt",
+      "tema": "FETHAB",
+      "url": "https://app1.sefaz.mt.gov.br/Sistema/LEGISLACAO/LEGISLACAOtribut.nsf/07fa81bed2760c6b84256710004d3940/3866792553b6de7b032568b30044c0d4?OpenDocument=",
+      "situacao": "Há alterações posteriores. O acesso ao texto direto da SEFAZ pode ser restrito."
+    },
+    {
+      "id": "mt:lei-ordinaria:1998:7098",
+      "tipo": "Lei Ordinária",
+      "numero": "Lei nº 7.098/1998",
+      "data": "1998-12-30",
+      "assunto": "Consolida as normas estaduais relativas ao ICMS.",
+      "fonte": "SEFAZ-MT",
+      "url": "https://app1.sefaz.mt.gov.br/0325677500623408/07FA81BED2760C6B84256710004D3940/CC9C3B9886404BAA0325678B0043A842",
+      "ambito": "mt",
+      "tema": "ICMS",
+      "situacao": "Em vigor originalmente desde 01/01/1999. Consulte as alterações no texto."
+    },
+    {
+      "id": "federal:lei-complementar:1996:87",
+      "tipo": "Lei Complementar",
+      "numero": "LC nº 87/1996 · Lei Kandir",
+      "data": "1996-09-13",
+      "assunto": "Disciplina o ICMS sobre circulação de mercadorias e prestações de transporte interestadual e intermunicipal e de comunicação.",
+      "fonte": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm",
+      "situacao": "Vigente · consulte os marcos de produção de efeitos indicados no texto."
+    },
+    {
+      "id": "mt:constituicao:1989",
+      "tipo": "Constituição Estadual",
+      "numero": "Constituição do Estado de Mato Grosso",
+      "data": "1989-10-05",
+      "assunto": "Organiza o Estado e disciplina competências estaduais, finanças públicas e tributação.",
+      "fonte": "ALMT",
+      "url": "https://storage.al.mt.gov.br/api/v1/download/default/746344",
+      "situacao": "Compilação da ALMT atualizada até a EC nº 119/2024."
+    },
+    {
+      "id": "federal:cf:1988",
+      "tipo": "Constituição Federal",
+      "numero": "Constituição Federal de 1988",
+      "data": "1988-10-05",
+      "assunto": "Organiza o Estado e estabelece as bases do Sistema Tributário Nacional, inclusive competências e limitações ao poder de tributar.",
+      "fonte": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "situacao": "Vigente · texto compilado."
+    },
+    {
+      "id": "federal:ctn:1966",
+      "tipo": "Código Tributário Nacional",
+      "numero": "CTN · Lei nº 5.172/1966",
+      "data": "1966-10-25",
+      "assunto": "Estabelece normas gerais de direito tributário, incluindo obrigação, crédito tributário, lançamento e administração tributária.",
+      "fonte": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+      "situacao": "Vigente · texto compilado."
     }
   ],
   "projetos": [

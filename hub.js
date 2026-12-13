@@ -523,10 +523,18 @@ const tamanhoPagina = 12;
 let limiteNoticias = tamanhoPagina;
 let indiceNoticias = [];
 const tiposNorma = [
-  'Todos', 'Emenda Constitucional', 'Lei Complementar', 'Lei Ordinária',
-  'Decreto', 'Ato Conjunto', 'Resolução', 'Portaria', 'Instrução Normativa', 'Projetos de Lei'
+  'Constituição Federal', 'Código Tributário Nacional', 'Emenda Constitucional', 'Lei Complementar',
+  'Lei Ordinária', 'Decreto', 'Ato Conjunto', 'Ato Técnico Conjunto', 'Resolução', 'Portaria',
+  'Instrução Normativa', 'Convênio ICMS', 'Ajuste SINIEF', 'Protocolo ICMS', 'Ato COTEPE',
+  'Nota Técnica', 'Informe Técnico', 'Cartilhas e Manuais', 'Orientações Oficiais', 'Projetos de Lei'
 ];
-const tiposAtivos = new Set();
+const tiposEstaduais = [
+  'Constituição Estadual', 'Emenda Constitucional', 'Lei Complementar', 'Lei Ordinária', 'Decreto',
+  'Regimento Interno', 'Resolução', 'Portaria', 'Instrução Normativa', 'Nota Técnica',
+  'Informe Técnico', 'Cartilhas e Manuais', 'Orientações Oficiais', 'Projetos de Lei'
+];
+const selecoesNormas = { nacional: new Set(), mt: new Set() };
+let ambitoNormas = 'nacional';
 
 function linkExterno(url, texto, classe) {
   const destino = new URL(url);
@@ -618,20 +626,23 @@ function renderizarNoticias() {
   if (!artigos.length) lista.append(elemento('p', 'Nenhuma notícia corresponde à pesquisa e aos filtros.', 'vazio'));
 }
 
-function renderizarNormas() {
-  const lista = buscar('#lista-normas');
-  const busca = normalizar(buscar('#buscar-normas').value);
-  lista.replaceChildren();
-  for (const norma of [...dadosRadar.normas, ...(dadosRadar.projetos ?? [])]) {
+function especieNorma(norma) {
+  if (norma.casa) return 'projetos de lei';
+  if (norma.id?.includes(':ato-tecnico:')) return 'ato tecnico conjunto';
+  const tipo = normalizar(norma.tipo);
+  return tipo === 'lei' ? 'lei ordinaria' : tipo;
+}
+
+function ambitoNorma(norma) {
+  return norma.ambito ?? (/^mt:/.test(norma.id) || ['SEFAZ-MT', 'ALMT', 'IOMAT', 'SEDEC-MT'].includes(norma.fonte) ? 'mt' : 'nacional');
+}
+
+function cartaoNorma(norma, titulo) {
     const projeto = Boolean(norma.casa);
-    const tipo = normalizar(norma.tipo);
-    const filtroTipo = projeto ? 'projetos de lei' : tipo === 'lei' ? 'lei ordinaria' : tipo;
-    if (tiposAtivos.size && !tiposAtivos.has(filtroTipo)) continue;
-    if (!normalizar([norma.tipo, norma.numero, norma.assunto, norma.fonte, norma.casa, norma.situacao].join(' ')).includes(busca)) continue;
     const cartao = elemento('article', null, projeto ? 'norma projeto' : 'norma');
     cartao.append(
       elemento('div', norma.tipo + ' · ' + dataBR(norma.data), 'metadados'),
-      elemento('h2', norma.numero), elemento('p', norma.assunto)
+      elemento(titulo, norma.numero), elemento('p', norma.assunto)
     );
     if (projeto) {
       cartao.append(elemento('p', norma.casa + ' · Apresentação em ' + dataBR(norma.data), 'metadados'));
@@ -639,9 +650,61 @@ function renderizarNormas() {
     } else if (norma.situacao) {
       cartao.append(elemento('p', norma.situacao, 'metadados'));
     }
-    cartao.append(linkExterno(norma.url, projeto ? 'Acompanhar proposição' : 'Texto oficial · ' + norma.fonte));
+    if (norma.efeitos) cartao.append(elemento('p', norma.efeitos, 'metadados'));
+    cartao.append(linkExterno(norma.url, projeto ? 'Acompanhar proposição' : 'Fonte oficial · ' + norma.fonte));
     if (projeto && norma.normaGerada) cartao.append(linkExterno(norma.normaGerada, ' · Norma resultante'));
-    lista.append(cartao);
+    if (norma.versoes?.length) {
+      const historico = elemento('details', null, 'versoes-norma');
+      const versoes = elemento('ul');
+      for (const versao of norma.versoes) {
+        const item = elemento('li');
+        item.append(linkExterno(versao.url, versao.rotulo + (versao.atual ? ' · versão atual' : '')));
+        versoes.append(item);
+      }
+      historico.append(elemento('summary', 'Histórico de versões'), versoes);
+      cartao.append(historico);
+    }
+    return cartao;
+}
+
+function renderizarNormas() {
+  const lista = buscar('#lista-normas');
+  const termos = normalizar(buscar('#buscar-normas').value).split(/\s+/).filter(Boolean);
+  const ativos = selecoesNormas[ambitoNormas];
+  const grupos = new Map(rotulosNormas().map(rotulo => [normalizar(rotulo), { rotulo, documentos: [] }]));
+  const documentos = [...dadosRadar.normas, ...(dadosRadar.projetos ?? [])]
+    .filter(norma => ambitoNorma(norma) === ambitoNormas)
+    .sort((a, b) => b.data.localeCompare(a.data));
+  let total = 0;
+  for (const norma of documentos) {
+    const tipo = especieNorma(norma);
+    if (ativos.size && !ativos.has(tipo)) continue;
+    const pesquisa = normalizar([norma.tipo, norma.numero, norma.assunto, norma.fonte, norma.casa,
+      norma.situacao, norma.tema, norma.efeitos, ...(norma.versoes ?? []).map(versao => versao.rotulo)].join(' '));
+    if (!termos.every(termo => pesquisa.includes(termo))) continue;
+    if (!grupos.has(tipo)) grupos.set(tipo, { rotulo: norma.tipo, documentos: [] });
+    grupos.get(tipo).documentos.push(norma);
+    total++;
+  }
+  lista.replaceChildren();
+  buscar('#total-normas').textContent = total === 1 ? '1 documento encontrado' : total + ' documentos encontrados';
+  for (const { rotulo, documentos } of grupos.values()) {
+    if (!documentos.length) continue;
+    const secao = elemento('section');
+    secao.append(elemento('h2', rotulo, 'faixa-norma'));
+    const assuntos = new Map();
+    for (const norma of documentos) {
+      const tema = ambitoNormas === 'mt' ? norma.tema ?? '' : '';
+      if (!assuntos.has(tema)) assuntos.set(tema, []);
+      assuntos.get(tema).push(norma);
+    }
+    for (const [tema, normas] of assuntos) {
+      if (tema) secao.append(elemento('h3', tema, 'subfaixa-norma'));
+      const grade = elemento('div', null, 'normas');
+      grade.append(...normas.map(norma => cartaoNorma(norma, tema ? 'h4' : 'h3')));
+      secao.append(grade);
+    }
+    lista.append(secao);
   }
   if (!lista.children.length) lista.append(elemento('p', 'Nenhum registro corresponde à busca.', 'vazio'));
 }
@@ -697,22 +760,40 @@ maisNoticias.addEventListener('click', () => {
   renderizarNoticias();
   buscar('#lista-noticias').children[indice]?.focus();
 });
-const chips = tiposNorma.map((rotulo, indice) => {
-  const tipo = normalizar(rotulo);
-  const botao = elemento('button', rotulo);
-  botao.type = 'button';
-  botao.setAttribute('aria-pressed', indice === 0);
+function rotulosNormas() {
+  return ambitoNormas === 'mt' ? tiposEstaduais : tiposNorma;
+}
+
+function montarFiltrosNormas() {
+  const ativos = selecoesNormas[ambitoNormas];
+  const chips = ['Todos', ...rotulosNormas()].map((rotulo, indice) => {
+    const tipo = normalizar(rotulo);
+    const botao = elemento('button', rotulo);
+    botao.type = 'button';
+    botao.setAttribute('aria-pressed', indice === 0 ? !ativos.size : ativos.has(tipo));
+    botao.addEventListener('click', () => {
+      if (indice === 0) ativos.clear();
+      else if (ativos.has(tipo)) ativos.delete(tipo);
+      else ativos.add(tipo);
+      chips.forEach((chip, posicao) => chip.setAttribute('aria-pressed',
+        posicao === 0 ? !ativos.size : ativos.has(normalizar(chip.textContent))));
+      if (dadosRadar) renderizarNormas();
+    });
+    return botao;
+  });
+  buscar('#tipos-norma').replaceChildren(...chips);
+}
+
+const botoesAmbito = [...buscar('#ambitos-legislacao').querySelectorAll('button')];
+botoesAmbito.forEach(botao => {
   botao.addEventListener('click', () => {
-    if (indice === 0) tiposAtivos.clear();
-    else if (tiposAtivos.has(tipo)) tiposAtivos.delete(tipo);
-    else tiposAtivos.add(tipo);
-    chips.forEach((chip, posicao) => chip.setAttribute('aria-pressed',
-      posicao === 0 ? !tiposAtivos.size : tiposAtivos.has(normalizar(tiposNorma[posicao]))));
+    ambitoNormas = botao.dataset.ambito;
+    botoesAmbito.forEach(opcao => opcao.setAttribute('aria-pressed', opcao === botao));
+    montarFiltrosNormas();
     if (dadosRadar) renderizarNormas();
   });
-  buscar('#tipos-norma').append(botao);
-  return botao;
 });
+montarFiltrosNormas();
 buscar('#buscar-normas').addEventListener('input', () => { if (dadosRadar) renderizarNormas(); });
 
 function navegar() {

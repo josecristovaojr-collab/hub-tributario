@@ -3,18 +3,21 @@ import json
 import re
 import sys
 import unicodedata
-from datetime import date
+from datetime import date, timedelta
 from html.parser import HTMLParser
 from urllib.parse import urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 CAMARA = "https://dadosabertos.camara.leg.br/api/v2/proposicoes"
 SENADO = "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes"
+NFS_E = "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc"
+IOMAT = "https://iomat.mt.gov.br/legislacao/diario_oficial"
+DOU = "https://www.in.gov.br/leiturajornal"
 MESES = "janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro".split()
-ASSUNTO = re.compile(r"\b(tribut\w*|ibs|cbs|icms|irpf|impostos?|cnpj|cofins|pis|credito fiscal|simples nacional)\b")
+ASSUNTO = re.compile(r"\b(tribut\w*|ibs|cbs|icms|irpf|impostos?|cnpj|cofins|pis|fethab|itcd|ipva|tacin|prodeic|credito fiscal|simples nacional)\b")
 TITULO = re.compile(
     r"(?P<tipo>ato tecnico conjunto|ato conjunto|resolucao|portaria(?: conjunta)?|"
-    r"lei complementar|lei|decreto|convenio icms|ajuste sinief|instrucao normativa)"
+    r"lei complementar|lei|decreto|convenio icms|ajuste sinief|protocolo icms|ato cotepe|instrucao normativa)"
     r"\s*(?P<orgao>[^0-9,;]{0,65}?)\s*(?:n[o°.]?\s*)?"
     r"(?P<numero>\d[\d.]*)\s*(?:/\s*(?P<ano>\d{2,4}))?\s*(?=,|\s|$)"
 )
@@ -99,13 +102,15 @@ def dados_ato(titulo, ementa, link, fonte, escopo):
     conjunto = tipo.startswith("ato") or tipo == "portaria conjunta"
     namespace = ":" + re.sub(r"[^a-z]+", "-", orgao).strip("-") if conjunto and orgao else ""
     codigo = f"{escopo}:{tipo.replace(' ', '-')}{namespace}:{data[:4]}:{numero}"
-    if tipo in {"ato conjunto", "ato tecnico conjunto"}:
-        filtro = "Ato conjunto"
+    if tipo == "ato tecnico conjunto":
+        filtro = "Ato Técnico Conjunto"
     elif tipo == "portaria conjunta":
         filtro = "Portaria"
     else:
         filtro = {"lei": "Lei ordinária", "resolucao": "Resolução",
-                  "convenio icms": "Convênio ICMS", "instrucao normativa": "Instrução normativa"}.get(tipo, tipo.capitalize())
+                  "convenio icms": "Convênio ICMS", "ajuste sinief": "Ajuste SINIEF",
+                  "protocolo icms": "Protocolo ICMS", "ato cotepe": "Ato COTEPE",
+                  "instrucao normativa": "Instrução normativa"}.get(tipo, tipo.capitalize())
     prefixo = filtro if not orgao else orgao.upper()
     host = urlsplit(link).hostname
     if not host or urlsplit(link).scheme != "https":
@@ -168,6 +173,8 @@ def listar_normas(ano):
         f"https://www.confaz.fazenda.gov.br/legislacao/convenios/{ano}": lambda html, url: atos_tabela(html, url, "CONFAZ", "confaz"),
         "https://www.sefaz.mt.gov.br/spl/portalpaginalegislacao?parametroCodigoDestaque=44": lambda html, url: atos_tabela(html, url, "SEFAZ-MT", "mt"),
         "https://diariooficial.al.mt.gov.br/publicacoes/": lambda html, url: atos_tabela(html, url, "ALMT", "mt"),
+        f"{IOMAT}/956/{ano}/": atos_iomat,
+        NFS_E: notas_nfse,
     }
     for endereco, extrair in fontes.items():
         try:
@@ -177,6 +184,71 @@ def listar_normas(ano):
             yield from atos
         except (OSError, ValueError, LookupError) as erro:
             print(f"Falha na fonte legislativa {endereco}: {erro}", file=sys.stderr)
+    hoje = date.today()
+    for dia in (hoje, hoje - timedelta(days=1)):
+        for secao in ("dou1", "dou1e"):
+            endereco = DOU + "?" + urlencode({"data": dia.strftime("%d-%m-%Y"), "secao": secao})
+            try:
+                atos = list(atos_dou(ler(endereco, "text/html")))
+                print(f"DOU {dia} {secao}: {len(atos)} ato(s) tributário(s) reconhecido(s).")
+                yield from atos
+            except (OSError, ValueError, LookupError, TypeError) as erro:
+                print(f"Falha na fonte legislativa {endereco}: {erro}", file=sys.stderr)
+
+
+def notas_nfse(html, endereco):
+    for tag, texto, links in blocos(html):
+        padrao = r"^nota tecnica se/cgnfs-e\s*n[ºo°]?\s*(\d+)\s*versao\s*(\d+(?:\.\d+)+)"
+        nota = re.match(padrao, normalizar(texto))
+        if tag != "p" or not nota or not links:
+            continue
+        data = data_ato(texto)
+        url = urljoin(endereco, links[0])
+        if not data or urlsplit(url).hostname != "www.gov.br":
+            continue
+        numero, versao = nota.groups()
+        yield {
+            "id": f"nfse:nota-tecnica:{numero}", "tipo": "Nota Técnica",
+            "numero": f"NT {numero} · NFS-e", "data": data, "fonte": "Portal Nacional da NFS-e",
+            "assunto": "Documentação técnica da NFS-e para a Reforma Tributária do Consumo.",
+            "url": url, "situacao": "Documento técnico · consulte o cronograma de implantação.",
+            "versoes": [{"rotulo": versao, "url": url, "atual": True}],
+        }
+
+
+def atos_iomat(html, endereco):
+    for trecho in re.findall(r'<li\s+class="item-li[^"]*"[^>]*>(.*?)</li>', html, re.S):
+        linhas = blocos(trecho)
+        link = re.search(r'href="(/legislacao/diario_oficial/detalhes/\d+)"', trecho)
+        for tag, texto, _ in linhas:
+            titulo, separador, ementa = texto.partition(". ")
+            if tag != "p" or not link or not separador:
+                continue
+            ementa = re.split(r"\s+(?:O GOVERNADOR|O VICE-GOVERNADOR|Visualizar na íntegra)\b", ementa, maxsplit=1, flags=re.I)[0]
+            if not ASSUNTO.search(normalizar(ementa)):
+                continue
+            ato = dados_ato(titulo, ementa, urljoin(endereco, link[1]), "IOMAT", "mt")
+            if ato:
+                tema = re.search(r"\b(ICMS|FETHAB|ITCD|IPVA|TACIN)\b", ementa, re.I)
+                if tema:
+                    ato["tema"] = tema[0].upper()
+                yield ato
+                break
+
+
+def atos_dou(html):
+    trecho = re.search(r'<script\b[^>]*\bid=["\']params["\'][^>]*>(.*?)</script>', html, re.S)
+    if not trecho:
+        raise ValueError("índice da edição indisponível ou em formato desconhecido")
+    for item in json.loads(trecho[1])["jsonArray"]:
+        titulo = item.get("title") or ""
+        ementa = item.get("content") or ""
+        caminho = item.get("urlTitle") or ""
+        if not re.fullmatch(r"[\w.-]+", caminho) or not ASSUNTO.search(normalizar(ementa)):
+            continue
+        ato = dados_ato(titulo, ementa, f"https://www.in.gov.br/web/dou/-/{caminho}", "Diário Oficial da União", "federal")
+        if ato:
+            yield ato
 
 
 def chave_norma(item):
@@ -185,25 +257,42 @@ def chave_norma(item):
     tipo = normalizar(item["tipo"])
     # Órgãos diferentes podem ter atos com o mesmo número.
     orgao = normalizar(item["numero"]).split(" nº ")[0]
-    if tipo == "ato conjunto":
-        orgao = "tecnico" if "tecnico" in orgao or ":ato-tecnico:" in item.get("id", "") else "conjunto"
-    if fonte == "planalto":
+    if tipo == "ato conjunto" and ("tecnico" in orgao or ":ato-tecnico:" in item.get("id", "")):
+        tipo = "ato tecnico conjunto"
+    if tipo in {"lei ordinaria", "lei complementar", "decreto", "emenda constitucional"}:
+        fonte = "mt" if item.get("ambito") == "mt" or item.get("id", "").startswith("mt:") else "nacional"
         orgao = ""
     return fonte, tipo, orgao, item["data"][:4], numero[1].replace(".", "") if numero else item["numero"]
 
 
 def acrescentar_normas(acervo, candidatas):
-    ids = {item.get("id") for item in acervo}
+    ids = {item.get("id"): item for item in acervo}
     chaves = {chave_norma(item) for item in acervo}
     urls = {item["url"].replace("://www.", "://").split("#")[0] for item in acervo}
     total = 0
     for item in candidatas:
         chave = chave_norma(item)
         url = item["url"].replace("://www.", "://").split("#")[0]
+        anterior = ids.get(item["id"])
+        if anterior and item.get("versoes"):
+            versoes = anterior.get("versoes", [])
+            nova = item["versoes"][0]
+            rotulo = nova["rotulo"].split()[0]
+            if not any(versao["rotulo"].split()[0] == rotulo for versao in versoes):
+                atual = not versoes or tuple(map(int, rotulo.split("."))) > tuple(
+                    map(int, versoes[0]["rotulo"].split()[0].split(".")))
+                if atual:
+                    anterior.update(data=item["data"], url=item["url"])
+                    for versao in versoes:
+                        versao["atual"] = False
+                anterior["versoes"] = ([{**nova, "atual": True}, *versoes] if atual
+                                        else [*versoes, {**nova, "atual": False}])
+                total += 1
+            continue
         if item["id"] in ids or chave in chaves or url in urls:
             continue
         acervo.append(item)
-        ids.add(item["id"])
+        ids[item["id"]] = item
         chaves.add(chave)
         urls.add(url)
         total += 1
