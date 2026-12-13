@@ -1563,6 +1563,6 @@ window.radarLocal = {
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662080"
     }
   ],
-  "atualizadoEm": "2026-12-13T20:31:38+00:00",
+  "atualizadoEm": "2026-12-13T21:09:53+00:00",
   "projetosPendentes": []
 };
