@@ -1,4 +1,5 @@
 """Acrescenta publicações tributárias de feeds públicos ao histórico do Hub."""
+import argparse
 import json
 import ipaddress
 import hashlib
@@ -15,7 +16,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
-from atualizar_legislacao import acrescentar_normas, atualizar_projetos, confirmar_pendentes, listar_normas
+from atualizar_legislacao import acrescentar_normas, atualizar_projetos, confirmar_pendentes, integrar_publicacoes_dou, listar_normas
 
 ARQUIVO = Path(__file__).resolve().parents[1] / "data" / "radar.json"
 FONTES = {
@@ -452,7 +453,8 @@ def validar(dados):
                 raise ValueError(f"Imagem inválida em {dia}")
     for item in [*dados["normas"], *dados["projetos"]]:
         datetime.strptime(item["data"], "%Y-%m-%d")
-        if not all(item[campo] for campo in ("tipo", "numero", "assunto")) or not url_valida(item["url"]):
+        link_valido = url_valida(item.get("url")) if item.get("url") else bool(item.get("dou")) and "casa" not in item
+        if not all(item[campo] for campo in ("tipo", "numero", "assunto")) or not link_valido:
             raise ValueError("Registro legislativo inválido")
         if item.get("id"):
             if item["id"] in ids:
@@ -469,6 +471,13 @@ def validar(dados):
             if not item["casa"] or not item["situacao"] or not item["id"]:
                 raise ValueError("Dados da proposição incompletos")
     for item in dados["normas"]:
+        ids_publicacoes = set()
+        for publicacao in item.get("dou", []):
+            if (not publicacao.get("id") or publicacao["id"] in ids_publicacoes or not publicacao.get("secao")
+                    or (publicacao.get("url") and not url_valida(publicacao["url"]))):
+                raise ValueError(f"Referência ao DOU inválida: {item['numero']}")
+            datetime.strptime(publicacao["data"], "%Y-%m-%d")
+            ids_publicacoes.add(publicacao["id"])
         chaves_relacao = set()
         for relacao in item.get("relacoes", []):
             tipo, destino = relacao.get("tipo"), relacao.get("destino")
@@ -498,8 +507,12 @@ def gravar(dados):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--validar", action="store_true")
+    parser.add_argument("--inlabs", type=Path)
+    argumentos = parser.parse_args()
     dados = json.loads(ARQUIVO.read_text(encoding="utf-8"))
-    if "--validar" in sys.argv:
+    if argumentos.validar:
         validar(dados)
         local = ARQUIVO_LOCAL.read_text(encoding="utf-8").split("window.radarLocal = ", 1)[1].strip().removesuffix(";")
         if json.loads(local) != dados:
@@ -532,6 +545,15 @@ def main():
         item.pop("_imagensFeed", None)
     novas, atualizadas = acrescentar(dados["noticias"], artigos)
     normas = acrescentar_normas(dados["normas"], listar_normas(datetime.now(timezone.utc).year))
+    if argumentos.inlabs:
+        try:
+            publicacoes = json.loads(argumentos.inlabs.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            print("INLabs: metadados indisponíveis; demais fontes preservadas.", file=sys.stderr)
+        else:
+            resumo = integrar_publicacoes_dou(dados["normas"], publicacoes)
+            normas += resumo["novos"] + resumo["atualizados"]
+            print("INLabs incorporação: " + json.dumps(resumo, ensure_ascii=False, sort_keys=True))
     projetos = atualizar_projetos(dados["projetos"]) + confirmar_pendentes(dados)
     if sucessos or normas or projetos:
         dados["atualizadoEm"] = datetime.now(timezone.utc).isoformat(timespec="seconds")

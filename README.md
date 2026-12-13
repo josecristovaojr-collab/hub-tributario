@@ -26,6 +26,12 @@ Para executar a coleta, use `py -3 scripts/atualizar_radar.py` com acesso à int
 
 O coletor lê o índice técnico da NFS-e e preserva versões reconhecidas. A extração no índice de decretos do IOMAT foi validada com um ato de ICMS de 2025. A leitura das edições da seção 1, normal e extra, do DOU depende dos metadados do índice público. O formato retornado no teste não permitiu extrair atos. O catálogo Normas da Receita Federal continua como fonte de conferência.
 
+### Coleta complementar do DOU pelo INLabs
+
+O workflow disponibiliza os Secrets `INLABS_EMAIL` e `INLABS_PASSWORD` somente para **Consultar e interpretar edições do INLabs**. A coleta agendada olha os sete dias mais recentes. A execução manual permite lotes de 7 a 21 dias e o parâmetro `offset_inlabs` desloca o início do lote para trás. Para lotes sucessivos de 14 dias, use offsets 0, 14, 28 e assim por diante até o limite disponível no portal.
+
+O coletor consulta DO1, DO2, DO3, extras e variantes ZIP anunciadas no índice diário. O runner valida e processa os ZIPs e XMLs em memória. O cache guarda apenas as impressões SHA-256 dos arquivos processados. O Hub recebe metadados e links oficiais quando identificados. A execução das demais fontes prossegue em caso de falha no INLabs.
+
 Para ativar o GitHub Pages, abra **Settings → Pages → Build and deployment → Source** e selecione **GitHub Actions**. Em **Settings → Secrets and variables → Actions → Variables**, clique em **New repository variable** e crie `PUBLICAR_RADAR_PAGES` com valor `true`. Execute o workflow manualmente em `main` para testar a coleta e a implantação. A execução publica a interface e o acervo validado no próprio workflow. Envios à `main` também publicam o acervo versionado.
 
 As tarefas ficam no armazenamento do navegador. Para acessá-las no endereço publicado, exporte um JSON pelo Hub local e importe-o pelo Hub online. Guarde o backup fora do repositório público.

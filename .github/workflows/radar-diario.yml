@@ -11,6 +11,15 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      dias_inlabs:
+        description: Dias por lote do INLabs, de 7 a 21
+        type: number
+        default: 14
+      offset_inlabs:
+        description: Dias entre hoje e o início do lote, de 0 a 120
+        type: number
+        default: 0
 
 permissions: {}
 
@@ -22,7 +31,7 @@ jobs:
   atualizar:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     permissions:
       contents: write
     steps:
@@ -31,9 +40,33 @@ jobs:
           ref: main
       - name: Testar regras de coleta e preservação do acervo
         run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Restaurar impressões dos ZIPs já processados
+        if: github.event_name != 'push'
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/hub-inlabs-hashes.json
+          key: inlabs-${{ hashFiles('scripts/coletar_inlabs.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: inlabs-${{ hashFiles('scripts/coletar_inlabs.py') }}-
+      - name: Consultar e interpretar edições do INLabs
+        id: inlabs
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_PASSWORD: ${{ secrets.INLABS_PASSWORD }}
+          HUB_INLABS_DIAS: ${{ inputs.dias_inlabs || 7 }}
+          HUB_INLABS_OFFSET: ${{ inputs.offset_inlabs || 0 }}
+        run: |
+          python3 scripts/coletar_inlabs.py \
+            --saida "$RUNNER_TEMP/hub-inlabs-registros.json" \
+            --cache "$RUNNER_TEMP/hub-inlabs-hashes.json" \
+            --dias "$HUB_INLABS_DIAS" --offset "$HUB_INLABS_OFFSET"
+          if test -f "$RUNNER_TEMP/hub-inlabs-hashes.json"; then
+            echo "hashes=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Atualizar notícias, legislação e proposições
         if: github.event_name != 'push'
-        run: python3 scripts/atualizar_radar.py
+        run: python3 scripts/atualizar_radar.py --inlabs "$RUNNER_TEMP/hub-inlabs-registros.json"
       - name: Validar o acervo e a cópia local
         run: python3 scripts/atualizar_radar.py --validar
       - name: Publicar atualização no repositório
@@ -49,6 +82,13 @@ jobs:
           git pull --rebase
           python3 scripts/atualizar_radar.py --validar
           git push
+      - name: Guardar impressões dos ZIPs processados
+        if: steps.inlabs.outputs.hashes == 'true'
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/hub-inlabs-hashes.json
+          key: inlabs-${{ hashFiles('scripts/coletar_inlabs.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Preparar somente arquivos públicos do Hub
         if: vars.PUBLICAR_RADAR_PAGES == 'true'
         run: |

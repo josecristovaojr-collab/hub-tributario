@@ -526,7 +526,8 @@ const tiposNorma = [
   'Constituição Federal', 'Código Tributário Nacional', 'Emenda Constitucional', 'Lei Complementar', 'Medida Provisória',
   'Lei Ordinária', 'Decreto', 'Ato Conjunto', 'Ato Técnico Conjunto', 'Resolução', 'Portaria',
   'Instrução Normativa', 'Convênio ICMS', 'Ajuste SINIEF', 'Protocolo ICMS', 'Ato COTEPE',
-  'Nota Técnica', 'Informe Técnico', 'Cartilhas e Manuais', 'Orientações Oficiais', 'Projetos de Lei'
+  'Nota Técnica', 'Informe Técnico', 'Cartilhas e Manuais', 'Orientações Oficiais',
+  'Ato Declaratório', 'Ato Declaratório Executivo', 'Retificação', 'Republicação', 'Projetos de Lei'
 ];
 const tiposEstaduais = [
   'Constituição Estadual', 'Emenda Constitucional', 'Lei Complementar', 'Lei Ordinária', 'Decreto',
@@ -678,7 +679,7 @@ function detalhesRelacoes(relacoes, titulo) {
   const itens = elemento('ul');
   for (const { alvo, descricao, rotulo } of relacoes) {
     const item = elemento('li');
-    item.append(linkExterno(alvo.url, alvo.numero));
+    item.append(alvo.url ? linkExterno(alvo.url, alvo.numero) : elemento('span', alvo.numero));
     item.append(elemento('p', [rotulo, alvo.data && dataBR(alvo.data), descricao].filter(Boolean).join(' · '), 'metadados'));
     itens.append(item);
   }
@@ -700,9 +701,23 @@ function cartaoNorma(norma, titulo, relacoes) {
       cartao.append(elemento('p', norma.situacao, 'metadados'));
     }
     if (norma.efeitos) cartao.append(elemento('p', norma.efeitos, 'metadados'));
-    cartao.append(linkExterno(norma.url, projeto ? 'Acompanhar proposição' : 'Fonte oficial · ' + norma.fonte));
+    if (norma.url) cartao.append(linkExterno(norma.url, projeto ? 'Acompanhar proposição' : 'Fonte oficial · ' + norma.fonte));
     if (projeto && norma.normaGerada) cartao.append(linkExterno(norma.normaGerada, ' · Norma resultante'));
     for (const texto of norma.textosOficiais ?? []) cartao.append(linkExterno(texto.url, texto.rotulo));
+    if (norma.dou?.length) {
+      const detalhes = elemento('details', null, 'versoes-norma');
+      const itens = elemento('ul');
+      for (const publicacao of norma.dou) {
+        const item = elemento('li');
+        const rotulo = [publicacao.natureza, dataBR(publicacao.data), publicacao.secao,
+          publicacao.edicao && 'edição ' + publicacao.edicao,
+          publicacao.pagina && 'página ' + publicacao.pagina].filter(Boolean).join(' · ');
+        item.append(publicacao.url ? linkExterno(publicacao.url, rotulo) : elemento('span', rotulo, 'metadados'));
+        itens.append(item);
+      }
+      detalhes.append(elemento('summary', 'Publicações no Diário Oficial (' + norma.dou.length + ')'), itens);
+      cartao.append(detalhes);
+    }
     if (norma.versoes?.length) {
       const historico = elemento('details', null, 'versoes-norma');
       const versoes = elemento('ul');

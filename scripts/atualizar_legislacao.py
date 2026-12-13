@@ -27,7 +27,7 @@ NOTICIAS_RTC = (
 MESES = "janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro".split()
 ASSUNTO = re.compile(r"\b(tribut\w*|ibs|cbs|icms|irpf|impostos?|cnpj|cofins|pis|fethab|itcd|ipva|tacin|prodeic|credito fiscal|simples nacional)\b")
 TITULO = re.compile(
-    r"(?P<tipo>ato tecnico conjunto|ato conjunto|resolucao|portaria(?: conjunta)?|"
+    r"(?P<tipo>ato tecnico conjunto|ato conjunto|ato declaratorio(?: executivo)?|resolucao|portaria(?: conjunta)?|"
     r"emenda constitucional|medida provisoria|lei complementar|lei|decreto|convenio icms|ajuste sinief|protocolo icms|ato cotepe|instrucao normativa)"
     r"\s*(?P<orgao>[^0-9,;]{0,65}?)\s*(?:n[o°.]?\s*)?"
     r"(?P<numero>\d[\d.]*)\s*(?:/\s*(?P<ano>\d{2,4}))?\s*(?=,|\s|$)"
@@ -121,6 +121,7 @@ def dados_ato(titulo, ementa, link, fonte, escopo):
         filtro = {"lei": "Lei ordinária", "resolucao": "Resolução",
                   "convenio icms": "Convênio ICMS", "ajuste sinief": "Ajuste SINIEF",
                   "protocolo icms": "Protocolo ICMS", "ato cotepe": "Ato COTEPE",
+                  "ato declaratorio": "Ato Declaratório", "ato declaratorio executivo": "Ato Declaratório Executivo",
                   "medida provisoria": "Medida Provisória", "instrucao normativa": "Instrução normativa"}.get(tipo, tipo.capitalize())
     prefixo = filtro if not orgao else orgao.upper()
     host = urlsplit(link).hostname
@@ -390,7 +391,7 @@ def atos_dou(html):
 
 
 def chave_norma(item):
-    numero = re.search(r"(\d[\d.]*)/\d{4}", item["numero"])
+    numero = re.search(r"(\d[\d.]*)/(\d{4})", item["numero"])
     fonte = normalizar(item["fonte"])
     tipo = normalizar(item["tipo"])
     # Órgãos diferentes podem ter atos com o mesmo número.
@@ -400,14 +401,89 @@ def chave_norma(item):
     if tipo in {"lei ordinaria", "lei complementar", "decreto", "emenda constitucional"}:
         fonte = "mt" if item.get("ambito") == "mt" or item.get("id", "").startswith("mt:") else "nacional"
         orgao = ""
-    return fonte, tipo, orgao, item["data"][:4], numero[1].replace(".", "") if numero else item["numero"]
+    elif numero and (emissor := emissor_dou(item)):
+        fonte, orgao = "emissor", emissor
+    return fonte, tipo, orgao, numero[2] if numero else item["data"][:4], numero[1].replace(".", "") if numero else item["numero"]
+
+
+def emissor_dou(item):
+    numero = normalizar(item["numero"])
+    orgao = normalizar(item.get("orgao", ""))
+    emissor = numero.split(" nº ")[0]
+    if ("rfb" in emissor and "cgibs" in emissor):
+        return "rfb/cgibs"
+    if "cgibs" in emissor and "mf/" in emissor:
+        return "mf/cgibs"
+    if "cgibs" in emissor or "comite gestor do imposto sobre bens e servicos" in orgao:
+        return "cgibs"
+    if re.search(r"\brfb\b", emissor) or ("receita federal do brasil" in orgao and
+            not re.search(r"delegacia|superintendencia|alfandega|inspetoria|subsecretaria", orgao)):
+        return "rfb"
+    if "confaz" in emissor or "conselho nacional de politica fazendaria" in orgao or item["fonte"] == "CONFAZ":
+        return "confaz"
+    return None
+
+
+def integrar_publicacoes_dou(acervo, publicacoes):
+    """Incorpora metadados, preservando a fonte já exibida e a data do ato."""
+    contagem = {"novos": 0, "atualizados": 0, "duplicidades": 0, "sem_link": 0}
+    ids_anteriores = {n["id"] for n in acervo}
+    chaves = {chave_norma(n): n for n in acervo}
+    ids_dou = {p["id"]: n for n in acervo for p in n.get("dou", [])}
+    relacoes = []
+    atualizados = set()
+    for registro in sorted(publicacoes, key=lambda n: (bool(n.get("retificacaoDou")), n["data"])):
+        item = dict(registro)
+        alvo = item.pop("alvoDou", None)
+        correcao = item.pop("retificacaoDou", False)
+        publicacao = item["dou"][0]
+        referencia = publicacao["id"]
+        anterior = ids_dou.get(referencia) or chaves.get(chave_norma(item))
+        if anterior:
+            contagem["duplicidades"] += 1
+            referencias = anterior.setdefault("dou", [])
+            vinculo = next((p for p in referencias if p["id"] == referencia), None)
+            if vinculo is None:
+                referencias.append(publicacao)
+                atualizados.add(anterior["id"])
+            elif not vinculo.get("url") and publicacao.get("url"):
+                vinculo.update(url=publicacao["url"])
+                atualizados.add(anterior["id"])
+        else:
+            if correcao:
+                # Preserva uma correção mesmo quando a norma de origem ainda não está no acervo.
+                item["tipo"] = publicacao["natureza"].title()
+                item["numero"] = item["tipo"] + " de " + item["numero"]
+            if not item.get("url"):
+                contagem["sem_link"] += 1
+            acervo.append(item)
+            chaves[chave_norma(item)] = item
+            anterior = item
+            contagem["novos"] += 1
+        ids_dou[referencia] = anterior
+        if alvo:
+            relacoes.append((anterior, alvo))
+    for origem, (tipo, especie, numero, ano, emissor) in relacoes:
+        identidade = {"tipo": especie, "numero": f"{emissor or especie} nº {numero}/{ano}",
+                      "data": ano, "fonte": "Diário Oficial da União"}
+        destino = chaves.get(chave_norma(identidade))
+        if not destino or destino["id"] == origem["id"]:
+            continue
+        existentes = origem.setdefault("relacoes", [])
+        if not any(r["tipo"] == tipo and r.get("destino") == destino["id"] for r in existentes):
+            existentes.append({"tipo": tipo, "destino": destino["id"], "descricao": "Vínculo indicado no texto publicado no DOU."})
+            atualizados.add(origem["id"])
+    contagem["atualizados"] = len(atualizados & ids_anteriores)
+    if contagem["novos"]:
+        acervo.sort(key=lambda item: item["data"], reverse=True)
+    return contagem
 
 
 def acrescentar_normas(acervo, candidatas):
     candidatas = list(candidatas)
     ids = {item.get("id"): item for item in acervo}
     chaves = {chave_norma(item): item for item in acervo}
-    urls = {item["url"].replace("://www.", "://").split("#")[0] for item in acervo}
+    urls = {item["url"].replace("://www.", "://").split("#")[0] for item in acervo if item.get("url") and not item.get("dou")}
     aliases = {item["id"]: chaves[chave_norma(item)]["id"] for item in candidatas
                if item["id"] not in ids and chave_norma(item) in chaves}
     destinos = set(ids) | {item["id"] for item in candidatas}
