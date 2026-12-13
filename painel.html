@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meu dia | Kanban</title>
+<style>
+  :root { color-scheme: dark; font-family: "Segoe UI", system-ui, sans-serif; background: #101017; color: #f3f2fa; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at top left, #29213e, transparent 650px); }
+  main { width: min(1440px, 100% - 36px); margin: auto; padding: clamp(24px, 5vw, 64px) 0; }
+  header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; margin-bottom: 24px; }
+  h1 { font-size: clamp(2.7rem, 6vw, 4.8rem); line-height: 1; letter-spacing: -.065em; margin: 0; }
+  .relogio { padding: 12px 16px; border-radius: 14px; background: #252038; border: 1px solid #49405c; }
+  #hora { display: block; font-size: 1.6rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+  #data { color: #c7bfd9; font-size: .85rem; }
+  form { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; padding: 16px; margin-bottom: 20px; background: #1b1926; border: 1px solid #393448; border-radius: 16px; }
+  form label { display: grid; gap: 6px; font-size: .9rem; }
+  .titulo { flex: 1 1 230px; }
+  input, button { font: inherit; }
+  input:not([type=checkbox]), button { min-height: 42px; border-radius: 9px; padding: 8px 12px; }
+  input:not([type=checkbox]) { width: 100%; color: inherit; background: #12111a; border: 1px solid #514961; }
+  form .urgencia { display: flex; align-items: center; min-height: 42px; cursor: pointer; }
+  input[type=checkbox] { accent-color: #c9b6ff; width: 17px; height: 17px; }
+  button { color: inherit; background: #292638; border: 1px solid #4a435a; cursor: pointer; }
+  button:hover:not(:disabled) { filter: brightness(1.25); }
+  button:disabled { opacity: .4; cursor: default; }
+  form button { background: #ccbbff; color: #201630; border-color: transparent; font-weight: 700; }
+  :focus-visible { outline: 2px solid #dfcaff; outline-offset: 3px; }
+  #aviso { color: #ffc2cb; }
+  #quadro { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; align-items: start; }
+  .coluna { --cor: #baa6ff; min-height: 230px; min-width: 0; background: #191824; border: 1px solid #383447; border-top: 3px solid var(--cor); border-radius: 15px; padding: 12px; }
+  .coluna[data-etapa=fazendo] { --cor: #82baff; }
+  .coluna[data-etapa=aguardando] { --cor: #efbd70; }
+  .coluna[data-etapa=concluido] { --cor: #7bd7ac; }
+  .coluna.destino { background: #262239; outline: 2px dashed var(--cor); outline-offset: -5px; }
+  h2 { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 1rem; margin: 2px 0 13px; }
+  .total { color: var(--cor); background: #282536; border-radius: 20px; padding: 3px 8px; font-size: .82rem; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .vazia { color: #ada5bf; font-size: .88rem; margin: 12px 0; }
+  .cartao { background: #232131; border: 1px solid #454055; border-radius: 11px; padding: 12px; cursor: grab; }
+  .cartao.arrastando { opacity: .45; }
+  .cartao.urgente { background: #351f28; border-color: #a65149; border-left: 4px solid #ff846c; }
+  .cartao h3 { font-size: 1rem; margin: 0 0 8px; overflow-wrap: anywhere; }
+  .prazo { color: #c7bfd9; font-size: .84rem; margin: 0; }
+  .etiquetas { display: flex; flex-wrap: wrap; gap: 5px; }
+  .etiqueta { margin-top: 8px; padding: 3px 7px; border-radius: 6px; font-size: .78rem; font-weight: 600; }
+  .etiqueta:empty, .etiqueta[hidden] { display: none; }
+  .alerta-urgente { color: #ffd0bd; background: #643322; }
+  .hoje { color: #ffe3ab; background: #4b3619; }
+  .atrasada { color: #ffced6; background: #542636; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 12px; }
+  .acoes button { min-height: 34px; padding: 4px 8px; }
+  .apagar { margin-left: auto; color: #ffc2cb; font-size: .82rem; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  @media (max-width: 1000px) { #quadro { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 580px) { #quadro { grid-template-columns: 1fr; } .coluna { min-height: 130px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Meu dia</h1>
+    <div class="relogio" aria-label="Hora local">
+      <time id="hora"></time>
+      <div id="data"></div>
+    </div>
+  </header>
+  <form id="formulario">
+    <label class="titulo">Título<input name="titulo" type="text" required maxlength="200" autocomplete="off"></label>
+    <label>Data de vencimento ou realização<input name="vencimento" type="date" required></label>
+    <label class="urgencia"><input name="urgente" type="checkbox"> Urgente</label>
+    <button type="submit">Adicionar tarefa</button>
+  </form>
+  <p id="aviso" role="alert" hidden></p>
+  <div id="estado" class="sr-only" role="status"></div>
+  <div id="quadro" aria-label="Quadro Kanban"></div>
+</main>
+<script>
+  const chave = 'meu-dia-tarefas-v1';
+  const etapas = [
+    { id: 'a-fazer', nome: 'A fazer' },
+    { id: 'fazendo', nome: 'Fazendo' },
+    { id: 'aguardando', nome: 'Aguardando' },
+    { id: 'concluido', nome: 'Concluído' }
+  ];
+  const formulario = document.querySelector('#formulario');
+  const campoTitulo = formulario.elements.titulo;
+  const quadro = document.querySelector('#quadro');
+  const aviso = document.querySelector('#aviso');
+  const estado = document.querySelector('#estado');
+  const hora = document.querySelector('#hora');
+  const data = document.querySelector('#data');
+  const formatoHora = new Intl.DateTimeFormat('pt-BR', { timeStyle: 'medium' });
+  const formatoData = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'full' });
+  const cartoes = new Map();
+  let tarefas = [];
+  let tarefaArrastada = null;
+  let diaAtual = '';
+
+  function mostrarAviso(mensagem) {
+    aviso.textContent = mensagem;
+    aviso.hidden = false;
+  }
+
+  try {
+    const salvas = JSON.parse(localStorage.getItem(chave) ?? '[]');
+    tarefas = salvas.filter(tarefa => typeof tarefa?.texto === 'string').map(tarefa => ({
+      texto: tarefa.texto,
+      vencimento: /^\d{4,}-\d{2}-\d{2}$/.test(tarefa.vencimento ?? '') ? tarefa.vencimento : '',
+      urgente: tarefa.urgente === true,
+      etapa: etapas.some(etapa => etapa.id === tarefa.etapa)
+        ? tarefa.etapa : (tarefa.concluida ? 'concluido' : 'a-fazer')
+    }));
+  } catch {
+    mostrarAviso('Não foi possível carregar as tarefas salvas.');
+  }
+
+  function salvar() {
+    try {
+      localStorage.setItem(chave, JSON.stringify(tarefas));
+      aviso.hidden = true;
+    } catch {
+      mostrarAviso('O navegador não conseguiu salvar as alterações.');
+    }
+  }
+
+  function dataLocal(agora) {
+    const mes = String(agora.getMonth() + 1).padStart(2, '0');
+    const dia = String(agora.getDate()).padStart(2, '0');
+    return [agora.getFullYear(), mes, dia].join('-');
+  }
+
+  function atualizarPrazo(tarefa, etiqueta) {
+    const prazo = tarefa.vencimento.replaceAll('-', '');
+    const hoje = diaAtual.replaceAll('-', '');
+    const acompanhaPrazo = prazo && tarefa.etapa !== 'concluido';
+    const atrasada = acompanhaPrazo && Number(prazo) < Number(hoje);
+    const venceHoje = acompanhaPrazo && prazo === hoje;
+    etiqueta.className = 'etiqueta';
+    etiqueta.textContent = '';
+    if (atrasada || venceHoje) {
+      etiqueta.classList.add(atrasada ? 'atrasada' : 'hoje');
+      etiqueta.textContent = atrasada ? 'Prazo vencido' : 'Vence hoje';
+    }
+  }
+
+  function atualizarRelogio() {
+    const agora = new Date();
+    hora.textContent = formatoHora.format(agora);
+    hora.dateTime = hora.textContent;
+    const dia = dataLocal(agora);
+    if (dia !== diaAtual) {
+      diaAtual = dia;
+      data.textContent = formatoData.format(agora);
+      cartoes.forEach(({ etiqueta }, tarefa) => atualizarPrazo(tarefa, etiqueta));
+    }
+  }
+
+  const colunas = etapas.map((etapa, indice) => {
+    const coluna = document.createElement('section');
+    coluna.className = 'coluna';
+    coluna.dataset.etapa = etapa.id;
+    const titulo = document.createElement('h2');
+    titulo.id = 'etapa-' + etapa.id;
+    titulo.textContent = etapa.nome;
+    coluna.setAttribute('aria-labelledby', titulo.id);
+    const total = document.createElement('span');
+    total.className = 'total';
+    titulo.append(total);
+    const lista = document.createElement('ul');
+    const vazia = document.createElement('p');
+    vazia.className = 'vazia';
+    vazia.textContent = 'Sem tarefas';
+    coluna.append(titulo, lista, vazia);
+    quadro.append(coluna);
+
+    coluna.addEventListener('dragover', evento => {
+      if (!tarefaArrastada || tarefaArrastada.etapa === etapa.id) return;
+      evento.preventDefault();
+      evento.dataTransfer.dropEffect = 'move';
+      coluna.classList.add('destino');
+    });
+    coluna.addEventListener('dragleave', evento => {
+      if (!coluna.contains(evento.relatedTarget)) coluna.classList.remove('destino');
+    });
+    coluna.addEventListener('drop', evento => {
+      evento.preventDefault();
+      if (tarefaArrastada) mover(tarefaArrastada, indice);
+      limparArraste();
+    });
+    return { coluna, lista, total, vazia };
+  });
+
+  function limparArraste() {
+    if (tarefaArrastada) cartoes.get(tarefaArrastada)?.cartao.classList.remove('arrastando');
+    tarefaArrastada = null;
+    colunas.forEach(({ coluna }) => coluna.classList.remove('destino'));
+  }
+
+  function atualizarTotais() {
+    colunas.forEach(({ lista, total, vazia }) => {
+      total.textContent = lista.childElementCount;
+      vazia.hidden = lista.childElementCount > 0;
+    });
+  }
+
+  function posicionar(tarefa) {
+    const indice = etapas.findIndex(etapa => etapa.id === tarefa.etapa);
+    const { cartao, voltar, avancar, etiqueta } = cartoes.get(tarefa);
+    voltar.disabled = indice === 0;
+    avancar.disabled = indice === etapas.length - 1;
+    voltar.title = etapas[indice - 1] ? 'Mover para ' + etapas[indice - 1].nome : 'Primeira coluna';
+    avancar.title = etapas[indice + 1] ? 'Mover para ' + etapas[indice + 1].nome : 'Última coluna';
+    voltar.setAttribute('aria-label', voltar.title + ' — ' + tarefa.texto);
+    avancar.setAttribute('aria-label', avancar.title + ' — ' + tarefa.texto);
+    atualizarPrazo(tarefa, etiqueta);
+    colunas[indice].lista.append(cartao);
+  }
+
+  function mover(tarefa, indice, botao) {
+    const destino = etapas[indice];
+    if (!destino || tarefa.etapa === destino.id) return;
+    tarefa.etapa = destino.id;
+    // Registra a mesma ordem exibida no quadro para a próxima abertura.
+    tarefas = tarefas.filter(item => item !== tarefa);
+    tarefas.push(tarefa);
+    posicionar(tarefa);
+    salvar();
+    atualizarTotais();
+    estado.textContent = tarefa.texto + ' movida para ' + destino.nome + '.';
+    if (botao) {
+      const { voltar, avancar } = cartoes.get(tarefa);
+      (botao.disabled ? (botao === voltar ? avancar : voltar) : botao).focus();
+    }
+  }
+
+  function adicionarCartao(tarefa) {
+    const cartao = document.createElement('li');
+    cartao.className = tarefa.urgente ? 'cartao urgente' : 'cartao';
+    cartao.draggable = true;
+    const titulo = document.createElement('h3');
+    titulo.textContent = tarefa.texto;
+    const prazo = document.createElement('p');
+    prazo.className = 'prazo';
+    if (tarefa.vencimento) {
+      const dataPrazo = document.createElement('time');
+      dataPrazo.dateTime = tarefa.vencimento;
+      dataPrazo.textContent = tarefa.vencimento.split('-').reverse().join('/');
+      prazo.append(dataPrazo);
+    } else {
+      prazo.textContent = 'Sem data';
+    }
+    const etiquetas = document.createElement('div');
+    etiquetas.className = 'etiquetas';
+    if (tarefa.urgente) {
+      const urgente = document.createElement('span');
+      urgente.className = 'etiqueta alerta-urgente';
+      urgente.textContent = 'Urgente';
+      etiquetas.append(urgente);
+    }
+    const etiqueta = document.createElement('span');
+    etiquetas.append(etiqueta);
+    const acoes = document.createElement('div');
+    acoes.className = 'acoes';
+    const voltar = document.createElement('button');
+    voltar.type = 'button';
+    voltar.textContent = '←';
+    const avancar = document.createElement('button');
+    avancar.type = 'button';
+    avancar.textContent = '→';
+    const apagar = document.createElement('button');
+    apagar.type = 'button';
+    apagar.className = 'apagar';
+    apagar.textContent = 'Apagar';
+    apagar.setAttribute('aria-label', 'Apagar tarefa: ' + tarefa.texto);
+    acoes.append(voltar, avancar, apagar);
+    cartao.append(titulo, prazo, etiquetas, acoes);
+
+    voltar.addEventListener('click', () => mover(tarefa, etapas.findIndex(etapa => etapa.id === tarefa.etapa) - 1, voltar));
+    avancar.addEventListener('click', () => mover(tarefa, etapas.findIndex(etapa => etapa.id === tarefa.etapa) + 1, avancar));
+    apagar.addEventListener('click', () => {
+      const vizinho = cartao.nextElementSibling ?? cartao.previousElementSibling;
+      tarefas = tarefas.filter(item => item !== tarefa);
+      cartoes.delete(tarefa);
+      cartao.remove();
+      salvar();
+      atualizarTotais();
+      estado.textContent = tarefa.texto + ' apagada.';
+      (vizinho?.querySelector('.apagar') ?? campoTitulo).focus();
+    });
+    cartao.addEventListener('dragstart', evento => {
+      tarefaArrastada = tarefa;
+      evento.dataTransfer.effectAllowed = 'move';
+      evento.dataTransfer.setData('text/plain', tarefa.texto);
+      cartao.classList.add('arrastando');
+    });
+    cartao.addEventListener('dragend', limparArraste);
+
+    cartoes.set(tarefa, { cartao, voltar, avancar, etiqueta });
+    posicionar(tarefa);
+  }
+
+  formulario.addEventListener('submit', evento => {
+    evento.preventDefault();
+    const texto = campoTitulo.value.trim();
+    if (!texto) {
+      campoTitulo.value = '';
+      campoTitulo.reportValidity();
+      return;
+    }
+    const tarefa = {
+      texto,
+      vencimento: formulario.elements.vencimento.value,
+      urgente: formulario.elements.urgente.checked,
+      etapa: etapas[0].id
+    };
+    tarefas.push(tarefa);
+    adicionarCartao(tarefa);
+    salvar();
+    atualizarTotais();
+    estado.textContent = texto + ' adicionada em A fazer.';
+    formulario.reset();
+    campoTitulo.focus();
+  });
+
+  atualizarRelogio();
+  tarefas.forEach(adicionarCartao);
+  atualizarTotais();
+  setInterval(atualizarRelogio, 1000);
+</script>
+</body>
+</html>

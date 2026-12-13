@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hub Tributário</title>
+  <script>
+    try { if (localStorage.getItem('hub-tema') === 'claro') document.documentElement.dataset.tema = 'claro'; } catch {}
+  </script>
+  <link rel="stylesheet" href="hub.css">
+  <script src="data/radar-local.js" defer></script>
+  <script src="hub.js" defer></script>
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="largura topo">
+      <a class="marca" href="#kanban"><span aria-hidden="true">▦</span> Hub Tributário</a>
+      <nav class="navegacao" aria-label="Menu principal">
+        <a href="#kanban" data-area="kanban">Kanban</a>
+        <a href="#noticias" data-area="radar">Radar Tributário</a>
+      </nav>
+      <div class="relogio"><time id="hora" aria-label="Hora local"></time><span id="data-atual"></span></div>
+      <button type="button" id="tema"></button>
+    </div>
+  </header>
+  <main class="largura">
+    <p id="erro" role="alert" hidden></p>
+    <p id="mensagem" role="status" class="sr-only"></p>
+    <section id="area-kanban" aria-labelledby="titulo-kanban">
+      <div class="titulo-area">
+        <h1 id="titulo-kanban">Kanban</h1>
+        <div class="linha ferramentas">
+          <input id="buscar-tarefas" type="search" placeholder="Buscar tarefas…" aria-label="Buscar tarefas">
+          <details class="menu-backup">
+            <summary>Backup</summary>
+            <div class="opcoes-backup">
+              <button type="button" id="exportar">Exportar JSON</button>
+              <button type="button" id="importar">Importar JSON</button>
+            </div>
+          </details>
+          <input id="backup" type="file" accept=".json,application/json" hidden>
+        </div>
+      </div>
+      <form id="criacao-rapida" class="barra criacao">
+        <label class="campo-tarefa">Tarefa<input name="titulo" placeholder="Digite uma tarefa…" required maxlength="200"></label>
+        <label class="campo-detalhes">Descrição / Detalhes<input name="descricao" placeholder="Observações (opcional)"></label>
+        <label>Coluna<select name="etapa" id="etapa-rapida"></select></label>
+        <label>Data<input name="vencimento" type="date"></label>
+        <label class="marcar"><input name="urgente" type="checkbox"> Urgente</label>
+        <button type="submit" class="primario">Adicionar</button>
+        <button type="button" id="colar-lote">Colar Lista (Lote)</button>
+      </form>
+      <div class="linha filtros" id="filtros" role="group" aria-label="Filtros de tarefas">
+          <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filtro="urgente" aria-pressed="false">Urgentes</button>
+          <button type="button" data-filtro="prazo" aria-pressed="false">Vencendo hoje / atrasados</button>
+      </div>
+      <div id="quadro" aria-label="Colunas do Kanban"></div>
+    </section>
+    <section id="area-radar" aria-labelledby="titulo-radar" hidden>
+      <div class="titulo-area"><h1 id="titulo-radar">Radar Tributário</h1></div>
+      <nav class="abas" aria-label="Seções do Radar">
+        <a href="#noticias">Notícias</a>
+        <a href="#reforma">Legislação Tributária</a>
+      </nav>
+      <div id="noticias" hidden>
+        <div class="barra busca-noticias">
+          <label class="busca-com-icone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg>
+            <input id="buscar-noticias" type="search" placeholder="Buscar notícias por título, assunto ou fonte..." aria-label="Buscar notícias por título, assunto ou fonte">
+          </label>
+          <label>Período <select id="periodo-noticias">
+            <option value="">Todas</option><option value="7">Últimos 7 dias</option>
+            <option value="15">Últimos 15 dias</option><option value="30">Últimos 30 dias</option>
+            <option value="60">Últimos 60 dias</option>
+          </select></label>
+          <label>Publicação <select id="dia-noticias"></select></label>
+        </div>
+        <div class="linha detalhes-radar">
+          <p id="total-noticias" class="metadados" role="status"></p>
+          <time id="atualizacao-radar" class="metadados"></time>
+        </div>
+        <div id="lista-noticias" class="noticias"></div>
+        <button id="mais-noticias" class="mais-noticias" type="button" hidden>Carregar mais</button>
+      </div>
+      <div id="reforma" hidden>
+        <div class="barra">
+          <input id="buscar-normas" type="search" placeholder="Buscar por norma ou assunto…" aria-label="Buscar normas">
+        </div>
+        <div id="tipos-norma" class="linha filtros chips" role="group" aria-label="Tipos de ato"></div>
+        <div id="lista-normas" class="normas"></div>
+      </div>
+    </section>
+  </main>
+  <dialog id="cores-coluna" aria-labelledby="titulo-cores">
+    <form method="dialog">
+      <h2 id="titulo-cores">Cor da coluna</h2>
+      <div id="paleta-coluna" class="linha" aria-label="Cores predefinidas"></div>
+      <label>Cor personalizada <input id="cor-personalizada" type="color"></label>
+      <div class="linha">
+        <button id="restaurar-cor" type="button">Restaurar padrão</button>
+        <button id="aplicar-cor" type="button" class="primario">Aplicar cor</button>
+        <button>Fechar</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="lote" aria-labelledby="titulo-lote">
+    <form id="form-lote">
+      <h2 id="titulo-lote">Colar Lista (Lote)</h2>
+      <label>Uma tarefa por linha
+        <textarea name="linhas" rows="7" required placeholder="Revisar apuração hoje (urgente)&#10;Conferir notas amanhã&#10;Preparar relatório 18/12/2026"></textarea>
+      </label>
+      <p class="metadados">Cada linha vira um cartão na coluna selecionada. A data da criação rápida vale para as linhas sem data.</p>
+      <div class="acoes-editor">
+        <button type="button" id="cancelar-lote">Cancelar</button>
+        <button type="submit" class="primario">Adicionar tarefas</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="editor" aria-labelledby="titulo-editor">
+    <form id="form-tarefa">
+      <h2 id="titulo-editor"></h2>
+      <label>Título<input name="titulo" required maxlength="200"></label>
+      <label>Descrição ou anotações<textarea name="descricao" rows="4"></textarea></label>
+      <div class="campos">
+        <label>Data de vencimento ou realização<input name="vencimento" type="date"></label>
+        <label>Coluna<select name="etapa" id="etapa-tarefa"></select></label>
+        <label>Categoria<input name="categoria" list="categorias" maxlength="60"></label>
+        <label class="urgencia"><input name="urgente" type="checkbox"> Urgente</label>
+      </div>
+      <datalist id="categorias"><option value="Tributário"><option value="Reforma"><option value="Geral"></datalist>
+      <div class="acoes-editor">
+        <button type="button" id="excluir" class="perigo">Apagar</button>
+        <button type="button" id="cancelar">Cancelar</button>
+        <button type="submit" class="primario">Salvar tarefa</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

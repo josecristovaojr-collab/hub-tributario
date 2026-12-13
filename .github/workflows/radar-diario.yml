@@ -1,0 +1,73 @@
+name: Radar Tributário diário
+
+on:
+  schedule:
+    - cron: '30 5 * * *'
+      timezone: America/Cuiaba
+    - cron: '15 12 * * *'
+      timezone: America/Cuiaba
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: radar-diario-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Testar regras de coleta e preservação do acervo
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Atualizar notícias, legislação e proposições
+        if: github.event_name != 'push'
+        run: python3 scripts/atualizar_radar.py
+      - name: Validar o acervo e a cópia local
+        run: python3 scripts/atualizar_radar.py --validar
+      - name: Publicar atualização no repositório
+        if: github.event_name != 'push'
+        run: |
+          if git diff --quiet -- data/radar.json data/radar-local.js; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/radar.json data/radar-local.js
+          git commit -m "Atualiza histórico do Radar Tributário"
+          git pull --rebase
+          python3 scripts/atualizar_radar.py --validar
+          git push
+      - name: Preparar somente arquivos públicos do Hub
+        if: vars.PUBLICAR_RADAR_PAGES == 'true'
+        run: |
+          mkdir -p site/data
+          cp index.html painel.html hub.css hub.js site/
+          cp data/radar.json data/radar-local.js site/data/
+      - uses: actions/upload-pages-artifact@v4
+        if: vars.PUBLICAR_RADAR_PAGES == 'true'
+        with:
+          path: site
+
+  publicar-pages:
+    needs: atualizar
+    if: vars.PUBLICAR_RADAR_PAGES == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.implantacao.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: implantacao
