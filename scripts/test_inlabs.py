@@ -72,7 +72,7 @@ class InlabsTest(unittest.TestCase):
             ler_zip(b"<html>Login</html>", "2026-12-13", "DO1", Counter())
         arquivo = BytesIO()
         with ZipFile(arquivo, "w") as zipado:
-            zipado.writestr("a.xml", xml("LEI Nº 81, DE 13 DE DEZEMBRO DE 2026", "Estabelece obrigações fiscais."))
+            zipado.writestr("a.xml", xml("LEI Nº 81, DE 13 DE DEZEMBRO DE 2026", "Estabelece obrigações acessórias do ICMS."))
             zipado.writestr("b.xml", b"<html>login</html>")
         estatisticas = Counter()
         self.assertEqual(len(ler_zip(arquivo.getvalue(), "2026-12-13", "DO1", estatisticas)), 1)
@@ -124,9 +124,15 @@ class InlabsTest(unittest.TestCase):
                 "coletar_inlabs.build_opener", return_value=cliente), redirect_stdout(StringIO()):
             itens, resultado = coletar("teste@example.invalid", "senha", data, 1, hashes)
             itens_repetidos, repetido = coletar("teste@example.invalid", "senha", data, 1, hashes)
-        self.assertEqual((len(itens), resultado["processados"], resultado["ausentes"]), (2, 2, 4))
+            itens_historicos, historico = coletar("teste@example.invalid", "senha", data, 1, hashes,
+                                                 historico=True, secoes=("DO1", "DO1E"))
+            _, retomada = coletar("teste@example.invalid", "senha", data, 1, hashes,
+                                  historico=True, secoes=("DO1", "DO1E"))
+        self.assertEqual((len(itens), resultado["processados"], resultado["nao_localizados_http404"]), (2, 2, 4))
         self.assertEqual((len(itens_repetidos), repetido["inalterados"]), (0, 2))
-        self.assertEqual(set(hashes), set(zipados))
+        self.assertEqual((len(itens_historicos), historico["arquivos_ja_concluidos"]), (0, 2))
+        self.assertEqual(retomada["dias_ja_concluidos"], 1)
+        self.assertEqual(set(hashes), {*zipados, f"lote:{data}:DO1,DO1E"})
 
 
 if __name__ == "__main__":

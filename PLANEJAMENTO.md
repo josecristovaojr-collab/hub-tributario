@@ -1,0 +1,641 @@
+# Planejamento do Hub Tributário
+
+## Ordem atual de desenvolvimento
+
+1. Consolidação da Legislação Tributária.
+2. Radar Tributário e Radar Agro, com coleta, componentes e estado de leitura compartilhados. A validação da revisão legislativa em produção libera este bloco enquanto os lotes históricos seguem de forma independente.
+3. Kanban Inteligente, após validação do bloco dos radares pelo Junior.
+4. Central de Cotações e Clima.
+5. Infraestrutura integrada de login, sincronização, gerenciamento de fontes, diretrizes e registro de problemas.
+6. Validação geral.
+
+As especificações e os registros históricos abaixo permanecem como referência. Newsletter e YouTube ficam para uma fase futura. A área de prazos tributários e o arquivamento de tarefas ficam fora do escopo. O projeto mantém o nome Hub Tributário, a arquitetura gratuita e o verde predominante com detalhes amarelos.
+
+## Situação da implementação
+
+### Etapa 1.3 — DOU via INLabs
+
+- **Publicado e testado em produção** — Etapa autenticada com Secrets restritos, coleta móvel de sete dias nos três horários existentes, lotes manuais retroativos, processamento de XML/ZIP em memória e cache de impressões dos arquivos. Referências do DOU são agregadas à norma existente quando a identidade é verificável, inclusive em retificações e republicações. As demais fontes seguem disponíveis quando o INLabs falha.
+- **Primeiro lote** — Entre 30/11 e 13/12/2026, a autenticação funcionou e 49 ZIPs das seções 1, 2 e 3 e respectivas extras foram processados. Dos 37.499 documentos lidos, 945 foram selecionados pelo filtro, gerando 885 registros, 7 atualizações e 60 ocorrências conciliadas sem duplicar registros. O site serviu 977 documentos e quatro projetos às 17h46 de 13/12/2026, no horário de Cuiabá. Os 16 testes passaram. [Execução no GitHub Actions](https://github.com/josecristovaojr-collab/hub-tributario/actions/runs/49167537686)
+- **Pendências de validação** — O filtro incluiu atos administrativos de pessoal em uma amostra da seção 2. Os 945 itens são candidatos classificados pelo coletor. Houve 36 respostas rejeitadas como ZIP/XML, sem confirmação de que correspondiam a edições indisponíveis. Nenhum suplemento foi identificado neste lote. Permanecem a revisão da pertinência temática, os lotes históricos adicionais e a observação das execuções agendadas com INLabs.
+
+### Complemento da Etapa 1.2
+
+- **Publicado** — Catálogo com 77 documentos e quatro proposições, preservando o acervo anterior. As faixas exibem dez Atos Conjuntos e quinze Atos Técnicos Conjuntos da consulta ao CGIBS. As relações documentais têm seções expansíveis para alterações e documentos relacionados. Foram vinculados os três decretos modificadores do Decreto nº 12.955/2026, as duas leis modificadoras da LC nº 214/2025 e as duas resoluções modificadoras da Resolução CGIBS nº 6/2026.
+- **Validado** — Extração real das 25 entradas dos dois catálogos de atos, além de quatro entradas do catálogo de regulamentos do CGIBS, entre elas a Portaria Conjunta nº 7/2026. O acervo passou pelos testes de integridade. Oito testes Python passaram, e o JavaScript confirmou as contagens de relações das três normas-base.
+- **Parcial** — Normas do Planalto e da Receita Federal, documentos selecionados do Portal da NF-e, SVRS e NFS-e, cartilha do CGIBS, manual do Split Payment e manual da Duimp. Os atos técnicos nº 13 e nº 14 já estão vinculados aos seus pacotes oficiais. O inventário de cada documento aprovado pelos 15 atos e de cada versão continua pendente. A consulta direta ao Planalto falhou no teste do coletor. O teste de páginas oficiais da Receita, Fazenda e CGIBS também não retornou novos textos normativos para importação.
+- **Teste em produção** — A execução manual passou nos oito testes, reconheceu as 25 entradas dos catálogos de atos do CGIBS e duas notas da NFS-e, preservou o acervo e concluiu a implantação. O endereço público serviu os 81 registros legislativos e as 46 notícias com atualização de 13/12/2026 às 17h09 em Cuiabá. [Execução no GitHub Actions](https://github.com/josecristovaojr-collab/hub-tributario/actions/runs/49163890975)
+- **Pendente** — Percorrer integralmente as fontes técnicas e os históricos de notícias, validar a integração do Sistema Normas e do CONFAZ, ampliar a descoberta automática e a conferência retrospectiva. O DOU segue como fonte complementar. O INLabs fica como possibilidade futura.
+
+- **Publicado e validado** — Sub-abas Nacional e Mato-Grossense, pesquisa por termos, filtros múltiplos por espécie, faixas, subfaixas temáticas abertas e histórico de versões para documentos selecionados. Workflow da branch `main` configurado para 05h30, 12h15 e 18h00 no horário de Cuiabá.
+- **Parcial** — 53 registros legislativos, incluindo quatro projetos, com documentos de 1966 a 2026 e um recorte da Reforma Tributária de 2023 a 2026. Dois extratores novos validados com fontes reais: índice técnico da NFS-e e índice de decretos do IOMAT. O IOMAT forneceu um decreto de ICMS na amostra histórica de 2025. O acervo mantém links oficiais, e a confirmação de vigência e efeitos depende de cada documento.
+- **Teste em produção** — Em 13/12/2026, os seis testes automatizados passaram. O disparo manual adicionou uma notícia e preservou 49 normas e quatro projetos. O site passou a servir o acervo atualizado às 16h31 em Cuiabá após reexecução da etapa de implantação. [Execução no GitHub Actions](https://github.com/josecristovaojr-collab/hub-tributario/actions/runs/49159740192)
+- **Pendente na etapa 1** — Ampliar o levantamento nacional e mato-grossense, completar a verificação de vigência, alterações e revogações, e validar a coleta regular e extra do DOU. O portal federal devolveu HTML sem os metadados esperados. A coleta automática dos demais portais técnicos e a primeira execução no novo horário das 18h00 ainda precisam de validação.
+- **Demais etapas** — Aguardam a validação da Legislação Tributária.
+
+# PARTE I — REGISTRAR O PLANEJAMENTO GERAL
+
+Crie um arquivo denominado PLANEJAMENTO.md na raiz do projeto, registrando todas as funcionalidades abaixo. Ele deverá servir como referência permanente para as próximas etapas de desenvolvimento.
+
+## 1. Premissas gerais
+
+- Manter o nome Hub Tributário.
+- Preservar os modos claro e escuro.
+- Manter a paleta verde existente, acrescentando amarelo dourado (#E8B931), amarelo suave (#FFF3CD) e amarelo intenso (#D49A16).
+- Priorizar interfaces compactas, intuitivas, responsivas e sem excesso de informações.
+- Manter GitHub Pages e GitHub Actions.
+- Priorizar soluções gratuitas, sem contratação de serviços ou APIs pagas sem autorização.
+- Atualizações automáticas às 05h30, 12h15 e 18h00, horário de Cuiabá.
+- Preservar os dados anteriores e o histórico das informações.
+
+## 2. Legislação Tributária
+
+- Sub-abas Nacional e Mato-Grossense.
+- Filtros individuais por espécie documental, com seleção múltipla.
+- Constituição Federal, CTN e Constituição Estadual.
+- Biblioteca de legislação fundamental, independentemente do ano de publicação.
+- Acervo da Reforma Tributária desde 2023.
+- Legislação estadual tributária relevante, independentemente do ano.
+- Separação visual por faixas horizontais, com subfaixas na legislação mato-grossense.
+- Notas técnicas, informes técnicos, cartilhas, manuais e orientações oficiais.
+- Histórico de versões, vigência e produção de efeitos.
+- Projetos legislativos e respectivas movimentações.
+- Pesquisa textual abrangente, sem filtros temáticos adicionais.
+- Favoritos, compartilhamento, conteúdos relacionados e integração com Kanban.
+- Consulta diária às fontes oficiais federais e estaduais.
+
+## 3. Radar Tributário
+
+- Robô parametrizado com critérios contextuais de relevância tributária e fiscal.
+- Priorizar Reforma Tributária, agronegócio, cooperativas e Mato Grosso, sem incluir notícias gerais do agro desprovidas de interesse tributário ou fiscal.
+- Layout híbrido único: uma notícia principal, duas menores ao lado e demais notícias em lista horizontal.
+- Ordem cronológica decrescente, inclusive nos destaques.
+- Separação mensal, mantendo a data individual de cada publicação.
+- Imagens originais, título, breve descrição, fonte e data.
+- Acesso ao portal original, sem reprodução integral das matérias.
+- Busca textual e filtros compactos por assunto, período e fonte.
+- Botões Todas, Não lidas, Ler depois e Favoritas, com contadores discretos e ícones.
+- Marcação automática como lida ao abrir a notícia, permitindo desfazer manualmente.
+- Retirada automática da lista Ler depois ao abrir a notícia, permitindo adicioná-la novamente.
+- Marcação coletiva como lida.
+- Favoritos permanentes até remoção manual.
+- Compartilhamento e cópia do link.
+- Envio ao Kanban com título, descrição e link.
+- Conteúdos relacionados em seção expansível, somente quando houver relação fundamentada.
+- Identificação de duplicidades e preservação de abordagens distintas.
+- Carregamento progressivo das notícias.
+
+## 4. Kanban Inteligente
+
+Preservar as cinco colunas, suas cores personalizáveis e funcionalidades existentes.
+
+Implementar:
+
+- Etiquetas personalizáveis, com cores, criação, edição, exclusão e filtros múltiplos.
+- Etiquetas iniciais: FAMATO, ADVOCACIA, REINO, VIDA, ESTUDOS e LEITURAS.
+- Marcação individual de Foco, com ícone de alvo.
+- Marcação de Urgente, com bandeira vermelha.
+- Utilizar o termo Prazo em toda a interface.
+- Ordenação automática: todas as tarefas com prazo em ordem cronológica; urgência como desempate para prazos iguais; depois urgentes sem prazo; por último, tarefas sem prazo e sem urgência.
+- Destaque vermelho para atrasadas.
+- Contadores e filtros clicáveis: Todas, Foco, Urgentes, Atrasadas, Prazo de hoje e Próximos 7 dias.
+- Foco permanece até desmarcação, com opção de limpar todos os focos.
+- Seleção múltipla de cartões.
+- Exclusão coletiva com confirmação única.
+- Edição coletiva de etiquetas, prazos, foco, urgência e coluna.
+- Desfazer exclusão e lixeira recuperável por 30 dias.
+- Histórico individual de criação, movimentação, conclusão, reabertura e alterações.
+- Checklist interno.
+- Links clicáveis.
+- Pesquisa instantânea.
+- Duplicação de cartões.
+- Modo compacto, tela cheia e expansão/recolhimento de descrições.
+
+Não criar arquivamento. Tarefas concluídas permanecem na coluna Concluído e podem ser reabertas.
+
+Aprimorar a funcionalidade Colar em Lote Inteligente:
+
+- Interpretar tarefas individuais ou organizadas por grupos.
+- Reconhecer etiquetas, mesmo sem símbolos específicos.
+- Reconhecer hashtags, barras, hífens, asteriscos, emojis e numeração.
+- Identificar prazo, urgência e foco, independentemente da ordem.
+- Interpretar datas completas, abreviadas e expressões naturais como hoje, amanhã, sexta-feira e daqui a 15 dias.
+- Preservar descrições, observações, links e itens de checklist.
+- Sugerir criação de etiquetas desconhecidas.
+- Permitir escolher a coluna de destino.
+- Apresentar prévia editável antes da criação dos cartões.
+- Sinalizar interpretações ambíguas, sem inventar informações.
+
+Utilizar inteligência baseada em regras locais, sem necessidade de API paga.
+
+## 5. Radar Agro
+
+Criar uma nova aba principal com as mesmas funcionalidades e identidade visual das notícias do Radar Tributário.
+
+- Notícias nacionais do agronegócio, com prioridade para Mato Grosso.
+- Fontes iniciais: IMEA, CEPEA, Globo Rural, Compre Rural, Canal Rural, Terra Viva, Agro Hoje, Notícias Agrícolas, CNA, FAMATO, CONAB, MAPA, EMBRAPA e outras pertinentes.
+- Notícias sobre produção, mercado, política agrícola, economia, tecnologia e demais assuntos agropecuários.
+- Um mesmo registro pode aparecer nos dois radares quando pertinente, compartilhando o estado de leitura, favoritos e Ler depois.
+- Cotações e clima em área lateral compacta no computador.
+- No celular, apresentar essas informações acima das notícias, de forma compacta e recolhível.
+- Permitir configurar produtos, fontes, praças e municípios por meio de engrenagem discreta.
+- Priorizar referências mato-grossenses, sem excluir informações nacionais.
+- Previsão meteorológica, temperatura, probabilidade de chuva e alertas relevantes.
+- Página interna para previsão detalhada.
+- Não inserir mapa permanente na tela principal.
+
+## 6. Central de Cotações
+
+Criar página interna acessível pelo Radar Agro.
+
+- Base histórica própria em arquivos JSON leves, armazenados no GitHub.
+- Coleta automatizada de informações de terceiros, respeitando permissões de utilização.
+- Importação de históricos disponibilizados pelas fontes, quando possível.
+- Preservação diária das cotações coletadas.
+- Fontes iniciais: IMEA, CEPEA, CONAB, Notícias Agrícolas, Banco Central e outras fontes confiáveis.
+- Produto, preço, unidade, praça, fonte, data de referência e link original.
+- Indicadores como soja, milho, algodão, boi gordo, bezerro, leite, dólar e outros disponíveis.
+- Seleção dos principais produtos por botões com pequenos ícones.
+- Filtros por produto, praça, fonte e período.
+- Gráficos de evolução de preços.
+- Comparação entre indicadores efetivamente comparáveis.
+- Tabelas e exportação de dados.
+- Sinalização de informações desatualizadas.
+- Acesso à fonte original.
+- Não gerar valores fictícios nem preencher lacunas com estimativas.
+- Carregamento seletivo dos arquivos históricos, evitando lentidão.
+
+## 7. Login, sincronização e segurança
+
+- Manter os conteúdos públicos do Radar disponíveis.
+- Criar acesso pessoal autenticado.
+- Sincronizar Kanban, etiquetas, históricos, favoritos, leituras, preferências e relatos entre dispositivos.
+- Avaliar solução gratuita, como Supabase, antes da implementação.
+- Implementar regras efetivas de acesso aos dados privados.
+- Preservar e migrar os dados existentes no localStorage mediante confirmação.
+- Nunca armazenar tarefas, backups, credenciais ou informações privadas no repositório público.
+
+## 8. Gerenciamento e automação
+
+Criar uma engrenagem discreta para gerenciamento unificado das fontes.
+
+- Adicionar, editar, testar, habilitar e desabilitar fontes.
+- Classificar fontes por Radar Tributário, Radar Agro, Legislação e Documentação Técnica.
+- Inicialmente apresentar todas as opções assinaladas ao cadastrar uma fonte, permitindo desmarcá-las.
+- Identificar RSS, APIs e páginas públicas disponíveis.
+- Registrar última consulta, resultados e falhas por fonte.
+- Distinguir ausência de novidades de falha na coleta.
+- Permitir atualização manual autenticada.
+- Manter diretrizes parametrizadas e personalizáveis para cada radar.
+- Preservar a publicação automática no GitHub Pages.
+- Garantir validação, identificação de duplicidades e recuperação de falhas previstas.
+- Não permitir alterações autônomas no código sem supervisão.
+
+Criar um botão geral e discreto para Relatar problema ou sugerir melhoria.
+
+- Registrar descrição, data, situação e informações técnicas pertinentes.
+- Preservar os relatos de maneira privada.
+- Permitir consulta, atualização da situação e exportação para análise no ChatGPT ou Codex.
+
+## 9. Funcionalidades futuras
+
+Registrar, mas não implementar nesta fase:
+
+- Newsletter automatizada.
+- Aba independente de vídeos do YouTube.
+
+Não implementar área de prazos tributários nem arquivamento de tarefas.
+
+# PARTE II — EXECUTAR SOMENTE A ETAPA 1: LEGISLAÇÃO TRIBUTÁRIA
+
+Após registrar o planejamento completo, execute exclusivamente os aprimoramentos da Legislação Tributária.
+
+## 1. Organização visual
+
+Dentro da aba Legislação Tributária, crie duas sub-abas:
+
+- Nacional;
+- Mato-Grossense.
+
+Ambas devem seguir o mesmo padrão visual.
+
+Utilize filtros individuais em pílulas clicáveis, permitindo selecionar Todos ou múltiplas espécies documentais.
+
+Na legislação nacional, contemple:
+
+Constituição Federal, Código Tributário Nacional, Emenda Constitucional, Lei Complementar, Lei Ordinária, Decreto, Ato Conjunto, Ato Técnico Conjunto, Resolução, Portaria, Instrução Normativa, Convênio ICMS, Ajuste SINIEF, Protocolo ICMS, Ato COTEPE, Nota Técnica, Informe Técnico, Cartilhas e Manuais, Orientações Oficiais e Projetos de Lei.
+
+Na legislação mato-grossense, utilize as espécies efetivamente pertinentes, incluindo Constituição Estadual e Regimento Interno.
+
+Ao selecionar Todos, exiba os documentos separados por faixas horizontais identificando cada espécie documental.
+
+Ao selecionar múltiplos filtros, mantenha as respectivas seções separadas.
+
+Na legislação mato-grossense, acrescente subfaixas dentro das espécies, quando pertinentes, como ICMS, FETHAB, ITCD, IPVA, benefícios fiscais, CONDEPRODEMAT e regimes especiais.
+
+Não transforme essas subfaixas em menus, páginas independentes ou grandes cartões com desenhos. Mantenha as seções abertas e os documentos visíveis.
+
+Ordene os documentos do mais recente ao mais antigo dentro de cada seção.
+
+Mantenha a pesquisa textual abrangente, sem acrescentar filtros temáticos.
+
+## 2. Acervo nacional
+
+Inclua a Constituição Federal, o Código Tributário Nacional, a Lei Kandir, a LC 123/2006 e demais normas tributárias fundamentais.
+
+Realize levantamento histórico abrangente da Reforma Tributária desde 2023, incluindo legislação, projetos, regulamentações, notas técnicas, informes técnicos, cartilhas, manuais e orientações oficiais.
+
+Dê especial atenção aos documentos sobre notas de débito e crédito, NF-e, NFC-e, CT-e, NFS-e e demais documentos fiscais eletrônicos, eventos fiscais, CNPJ alfanumérico, CST, cClassTrib, CFOP, créditos presumidos, split payment e apuração assistida.
+
+Consulte os portais oficiais do Planalto, Receita Federal, CGIBS, Ministério da Fazenda, CONFAZ, Diário Oficial da União, Câmara, Senado, Portal Nacional da NF-e, SVRS e Portal Nacional da NFS-e.
+
+Preserve versões anteriores dos documentos técnicos, destacando a versão atual.
+
+## 3. Acervo mato-grossense
+
+Inclua, após confirmação oficial:
+
+- Constituição do Estado de Mato Grosso.
+- Lei nº 7.098/1998 e Regulamento do ICMS, Decreto nº 2.212/2014, incluindo seus anexos.
+- Lei nº 7.263/2000 e regulamentação do FETHAB.
+- LC nº 631/2019 e legislação relacionada aos benefícios fiscais.
+- Legislação, regimento interno e resoluções do CONDEPRODEMAT.
+- Normas sobre PRODEIC, PRODER e outros programas pertinentes.
+- Legislação e regulamentos do ITCD e IPVA.
+- Legislação sobre taxas estaduais, incluindo TACIN.
+- Processo administrativo tributário.
+- Regimes especiais, exportação, diferimentos e obrigações acessórias.
+- Outras normas tributárias estaduais relevantes.
+
+Não limite esse acervo ao ano de 2023.
+
+Consulte SEFAZ-MT, Normativa MT, SEDEC, Assembleia Legislativa e Diário Oficial de Mato Grosso.
+
+Confirme numeração, ementa, vigência, alterações e endereço oficial de cada documento. Priorize textos consolidados.
+
+## 4. Coleta, validação e publicação
+
+Amplie os scripts existentes para consultar efetivamente as fontes legislativas e técnicas.
+
+Inclua o Diário Oficial da União, edições extras e Diário Oficial de Mato Grosso.
+
+Configure a terceira atualização diária às 18h00, mantendo as anteriores das 05h30 e 12h15, no horário de Cuiabá.
+
+Diferencie normas vigentes, efeitos futuros, documentos revogados, projetos legislativos e publicações meramente orientativas.
+
+Preserve o acervo anterior, elimine duplicidades e mantenha links oficiais.
+
+Implemente o levantamento histórico em etapas, se necessário, respeitando os limites do GitHub Actions.
+
+Não invente dados nem informe que uma fonte foi integrada sem testar efetivamente sua coleta.
+
+Aplique pontualmente os novos tons amarelos, preservando o restante da identidade visual.
+
+Teste a interface, pesquisa, filtros múltiplos, faixas, subfaixas, histórico de versões, links, scripts e compatibilidade com dispositivos móveis.
+
+Respeite as confirmações previstas no AGENTS.md para publicação.
+
+## 5. Relatório de conclusão
+
+Ao terminar, informe objetivamente:
+
+- Arquivos alterados;
+- Funcionalidades implementadas;
+- Quantidade de documentos por categoria;
+- Cobertura histórica alcançada;
+- Fontes efetivamente integradas;
+- Fontes indisponíveis ou pendentes;
+- Testes realizados;
+- Situação da publicação e automação.
+
+Atualize o PLANEJAMENTO.md identificando o que foi concluído, o que está parcial e o que permanece pendente.
+
+Não avance automaticamente para as demais etapas. Aguarde a validação desta implementação.
+
+# COMPLEMENTO À ETAPA 1.2 — METODOLOGIA DE RASTREAMENTO DA REFORMA TRIBUTÁRIA
+
+Ajuste a estratégia de levantamento histórico da legislação e documentação da Reforma Tributária.
+
+As instruções deste complemento prevalecem sobre eventuais disposições divergentes do comando anterior.
+
+## 1. Delimitação do levantamento histórico
+
+Quando solicitamos o levantamento histórico desde 2023, estamos nos referindo principalmente à Reforma Tributária do Consumo, abrangendo todos os setores econômicos.
+
+Não é necessário recuperar indiscriminadamente toda a legislação tributária brasileira publicada desde 2023.
+
+O objetivo é reconstruir o histórico normativo, regulamentar, técnico e orientativo da Reforma Tributária, desde a EC 132/2023 até a data atual.
+
+Preserve a biblioteca tributária fundamental anterior a 2023, a legislação mato-grossense e o acompanhamento futuro das demais normas tributárias e fiscais relevantes.
+
+## 2. Metodologia prioritária
+
+Utilize três estratégias complementares:
+
+### A. Rastreamento das normas fundamentais
+
+Parta dos textos oficiais das principais normas da Reforma Tributária.
+
+Analise seus textos originais, versões compiladas, referências legislativas, anotações de alterações, inclusões, revogações, promulgações de dispositivos anteriormente vetados e remissões regulamentares.
+
+A partir dessas referências, localize e cadastre individualmente cada norma relacionada.
+
+Utilize expressões presentes nos textos oficiais, como:
+
+- Redação dada por;
+- Incluído por;
+- Revogado por;
+- Regulamentado por;
+- Vide;
+- Produção de efeitos;
+- Promulgação de partes vetadas.
+
+Diferencie relações legislativas efetivas de simples referências a outras normas.
+
+### B. Rastreamento dos catálogos oficiais
+
+Percorra integralmente os catálogos especializados da Reforma Tributária existentes nos portais da Receita Federal, CGIBS, Ministério da Fazenda, CONFAZ e documentação fiscal eletrônica.
+
+Recupere os documentos relacionados à Reforma Tributária, inclusive aqueles que não utilizam expressamente IBS, CBS ou Reforma Tributária em seus títulos.
+
+### C. Rastreamento das notícias e comunicados oficiais
+
+Consulte o histórico de notícias e comunicados oficiais publicados desde 2023 pela Receita Federal, Ministério da Fazenda, CGIBS, CONFAZ e demais órgãos responsáveis.
+
+Utilize as notícias oficiais para identificar:
+
+- Publicação de novas normas;
+- Alterações legislativas;
+- Novas notas e informes técnicos;
+- Novas cartilhas e manuais;
+- Atualizações de versões;
+- Orientações operacionais;
+- Cronogramas de implantação;
+- Documentos e tabelas técnicas.
+
+Siga os links e referências existentes nas notícias até localizar os documentos oficiais correspondentes.
+
+As notícias serão instrumentos de descoberta e poderão aparecer como conteúdos relacionados, mas não deverão substituir a norma ou o documento técnico na biblioteca legislativa.
+
+## 3. Base inicial de normas previamente identificadas
+
+Utilize obrigatoriamente as seguintes referências como ponto de partida da pesquisa:
+
+### Emenda Constitucional
+
+EC 132/2023:
+https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
+
+### Leis Complementares
+
+LC 214/2025 — texto original com anotações:
+https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+
+LC 214/2025 — texto compilado:
+https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm
+
+LC 227/2026:
+https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm
+
+LC 235/2026:
+https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm
+
+A LC 235/2026, em seu art. 6º, promove alterações na LC 214/2025. Identifique todos os dispositivos afetados.
+
+Identifique também eventuais outras leis que tenham alterado ou regulamentado a Reforma Tributária.
+
+### Regulamento da CBS
+
+Decreto 12.955/2026:
+https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm
+
+Decretos modificadores já identificados:
+
+Decreto 13.075/2026:
+https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13075.htm
+
+Decreto 13.133/2026:
+https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13133.htm
+
+Decreto 13.194/2026:
+https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm
+
+Verifique outras alterações eventualmente existentes no texto oficial e nos índices de decretos do Planalto.
+
+### Regulamento do IBS
+
+- Resolução CGIBS nº 6/2026;
+- Resolução CGIBS nº 13/2026;
+- Resolução CGIBS nº 23/2026.
+
+Fonte:
+https://cgibs.gov.br/regulamentos
+
+Identifique outras alterações, retificações ou regulamentações complementares.
+
+### Portarias
+
+- Portaria RFB nº 501/2024;
+- Portaria RFB nº 549/2025;
+- Portaria Conjunta MF/CGIBS nº 7/2026.
+
+Fonte:
+https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/legislacao/principais-marcos-regulatorios/
+
+### Atos Conjuntos
+
+O catálogo oficial consultado em 13/12/2026 apresenta atos numerados de 1 a 10, considerando os respectivos anos de publicação.
+
+https://cgibs.gov.br/atos-conjuntos
+
+Recupere todos os atos efetivamente publicados, com suas datas, ementas e links individuais.
+
+### Atos Técnicos Conjuntos
+
+O catálogo oficial consultado em 13/12/2026 apresenta atos numerados de 1 a 15 em 2026.
+
+https://cgibs.gov.br/atos-tecnicos-conjuntos
+
+Recupere todos os documentos e utilize os atos de aprovação como índices para localizar as notas técnicas, informes, versões, manuais e demais documentos por eles aprovados.
+
+Não limite a coleta às numerações acima. Inclua novas publicações e quaisquer outros atos identificados nas fontes oficiais.
+
+## 4. Fontes oficiais prioritárias
+
+Integre e percorra sistematicamente:
+
+Receita Federal — Reforma Tributária:
+https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo
+
+Receita Federal — Sistema Normas:
+https://normas.receita.fazenda.gov.br/
+
+CGIBS — Legislação:
+https://cgibs.gov.br/legislacoes
+
+CGIBS — Resoluções:
+https://cgibs.gov.br/resolucoes
+
+CGIBS — Regulamentos:
+https://cgibs.gov.br/regulamentos
+
+CGIBS — Atos Conjuntos:
+https://cgibs.gov.br/atos-conjuntos
+
+CGIBS — Atos Técnicos Conjuntos:
+https://cgibs.gov.br/atos-tecnicos-conjuntos
+
+CGIBS — Portarias Conjuntas:
+https://cgibs.gov.br/portarias-conjuntas
+
+CGIBS — Cartilhas:
+https://cgibs.gov.br/cartilhas
+
+CGIBS — Mapa do site:
+https://www.cgibs.gov.br/mapa-do-site
+
+Ministério da Fazenda — Reforma Tributária:
+https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria
+
+Portal Nacional da NF-e:
+https://www.nfe.fazenda.gov.br/
+
+SVRS:
+https://dfe-portal.svrs.rs.gov.br/
+
+NFS-e — Documentação técnica RTC:
+https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc
+
+CONFAZ:
+https://www.confaz.fazenda.gov.br/
+
+Descubra, dentro desses portais, as páginas específicas de notícias, comunicados, cartilhas, manuais, guias, perguntas e respostas, orientações, tabelas e documentação técnica.
+
+Preserve o acompanhamento dos projetos legislativos na Câmara e no Senado e das fontes estaduais já definidas.
+
+## 5. Relacionamento entre normas
+
+Amplie a estrutura de dados para registrar relações documentais verificadas, como:
+
+- Altera;
+- Alterada por;
+- Regulamenta;
+- Regulamentada por;
+- Revoga;
+- Retifica;
+- Complementa;
+- Aprova documentação técnica;
+- Possui versão posterior;
+- Notícia oficial relacionada.
+
+Na interface, preserve as sub-abas e faixas existentes.
+
+Acrescente discretamente, nos documentos pertinentes, uma seção expansível denominada Alterações legislativas, com quantidade de alterações, número da norma modificadora, data, descrição objetiva e link oficial.
+
+Inclua também a possibilidade de consultar legislação e documentação relacionada.
+
+Exemplo obrigatório:
+
+Decreto 12.955/2026:
+- Decreto 13.075/2026;
+- Decreto 13.133/2026;
+- Decreto 13.194/2026;
+- Outras alterações efetivamente identificadas.
+
+LC 214/2025:
+- LC 227/2026;
+- LC 235/2026;
+- Outras alterações efetivamente identificadas.
+
+Resolução CGIBS 6/2026:
+- Resolução CGIBS 13/2026;
+- Resolução CGIBS 23/2026;
+- Outras alterações efetivamente identificadas.
+
+Cada norma modificadora deverá permanecer cadastrada individualmente na sua respectiva faixa documental.
+
+Não duplicar registros em razão das relações entre documentos.
+
+## 6. DOU e INLabs como fontes complementares
+
+Não condicione a conclusão do levantamento histórico à integração do INLabs.
+
+Não é necessário solicitar cadastro, senha ou contratação de serviço neste momento.
+
+Priorize as fontes especializadas, os textos compilados e os comunicados oficiais.
+
+Mantenha o DOU como fonte complementar de confirmação e descoberta de novas publicações, utilizando os mecanismos gratuitos acessíveis.
+
+Registre a integração do INLabs como uma possibilidade futura de reforço da cobertura, caso seja necessário.
+
+Não declare que a cobertura do Diário Oficial é integral enquanto essa integração não estiver efetivamente validada.
+
+## 7. Monitoramento permanente
+
+Execute as consultas diariamente às 05h30, 12h15 e 18h00, horário de Cuiabá.
+
+O robô deverá monitorar tanto as páginas de legislação quanto as páginas de notícias e comunicados oficiais.
+
+Quando for publicado um documento novo, localizar seu texto oficial, classificá-lo e incorporá-lo automaticamente ao acervo.
+
+Quando houver alteração de uma norma existente, cadastrar a norma modificadora, atualizar as relações legislativas e identificar a mudança no texto oficial compilado.
+
+Quando houver nova versão de nota técnica, informe ou manual, atualizar o documento preservando as versões anteriores.
+
+Realize conferências periódicas dos catálogos completos para recuperar eventuais publicações não identificadas nas consultas diárias.
+
+## 8. Validação e relatório
+
+Compare o resultado da coleta com os catálogos oficiais.
+
+Confirme especialmente a presença de todos os Atos Conjuntos, Atos Técnicos Conjuntos, resoluções, principais leis, decretos modificadores, cartilhas, manuais e notas técnicas identificados.
+
+Verifique se os registros estão efetivamente sendo exibidos nos filtros e nas faixas corretas, evitando que documentos existentes na base permaneçam invisíveis por erro de classificação.
+
+Apresente relatório de cobertura por fonte, documentos incorporados, alterações legislativas identificadas, testes executados e lacunas remanescentes.
+
+Atualize o PLANEJAMENTO.md com essa metodologia.
+
+Mantenha as demais instruções da Etapa 1.2 que não conflitem com este complemento.
+
+Preserve a gratuidade, a arquitetura existente e o funcionamento do Hub.
+
+Não avance para a Etapa 2 sem validação.
+
+## Etapa 1.4 — Revisão local em 13/12/2026
+
+Foram classificados os 977 documentos do retrato público. A proposta local preservou 113, incluindo os 77 do acervo previamente verificado com os mesmos identificadores. O filtro identificou 851 irrelevantes e 13 duvidosos. Nenhuma relação existente ficou sem destino. As notícias do retrato público foram preservadas integralmente.
+
+O acervo local ficou com 117 documentos e seis proposições após cadastrar quatro documentos da DeRE v1.4.0 e os PLPs 300/2026 e 342/2026. O Ato Técnico Conjunto nº 13 aponta para o manual, os leiautes, as tabelas e as regras de validação, com link ao catálogo dos XSD. O Ato Técnico Conjunto nº 15 aponta para a NT 008 da NFS-e já cadastrada. Os Atos Técnicos Conjuntos nº 13 a 15 constam da biblioteca. Ainda é necessário completar o vínculo do nº 14 com as versões e documentos individuais dos portais técnicos.
+
+| Espécie | Quantidade local |
+| --- | ---: |
+| Ato Técnico Conjunto | 15 |
+| Ato Declaratório Executivo | 14 |
+| Portaria | 13 |
+| Decreto | 10 |
+| Ato Conjunto | 10 |
+| Resolução | 8 |
+| Lei Ordinária | 8 |
+| Lei Complementar | 7 |
+| Nota Técnica | 5 |
+| Cartilhas e Manuais | 5 |
+| Ato COTEPE | 4 |
+| Documentação Técnica | 3 |
+| Orientações Oficiais | 3 |
+| Instrução Normativa | 3 |
+| Retificação | 2 |
+| Medida Provisória | 2 |
+| Emenda Constitucional, Regimento Interno, Constituição Estadual, Constituição Federal e Código Tributário Nacional | 1 de cada |
+
+A trilha de reclassificação está em `revisao-local/auditoria.json`, junto ao retrato original, em pasta ignorada pelo Git. Foram mantidas, por exemplo, a IN RFB nº 2.352/2026, a Portaria Interministerial MF/MS nº 83/2026 e a retificação do Convênio ICMS nº 129/2026. Ficaram fora da proposta as designações da Receita na Seção 2 e a Portaria MF nº 314/2026, que designa representante em reunião do CONFAZ.
+
+O primeiro lote público contém registros do INLabs de 30/11 a 11/12/2026. A cobertura integral desse intervalo permanece por confirmar. A janela inicial de 120 dias, de 16/08 a 13/12/2026, inclusive, aguarda execução autenticada com as novas regras. Reprocessar primeiro o lote anterior e voltar às 36 respostas rejeitadas, registrando separadamente falhas de conexão, autenticação, HTML inesperado, HTTP 404, ZIP inválido e XML inválido. Confirmar edição inexistente ou ainda indisponível somente com evidência do portal. Manter a agenda de Cuiabá às 05h30, 12h15 e 18h00 e a janela ordinária de sete dias.
+
+CGIBS, Portal da NFS-e, Câmara e Senado sustentaram a conferência documental desta revisão. A integração já existente com Planalto, Receita, Fazenda, CONFAZ e fontes estaduais permanece configurada. Os índices de Ajustes SINIEF, Protocolos ICMS e Atos COTEPE do CONFAZ não puderam ser lidos nesta sessão. Permanecem pendentes a ampliação desses catálogos, a cobertura integral das versões de todos os DF-e e a auditoria dos catálogos históricos da Reforma desde 2023.
+
+O teste local do acervo verifica identificadores, relações, versões e igualdade entre JSON e JavaScript. A validação do novo workflow, os lotes autenticados e o teste do GitHub Pages em desktop e celular aguardam autorização de publicação. A Etapa 2 aguarda validação do Junior.
+
+### Conferência para a publicação
+
+A publicação e os lotes históricos foram autorizados no comando de aceleração. Na conferência dos 13 casos duvidosos, o Ato Declaratório nº 31/2026 voltou à biblioteca por ratificar convênios ICMS. Os outros 12 ficaram fora da proposta. Uma amostra reproduzível de 27 exclusões, distribuída pelos motivos do filtro, manteve as decisões verificadas. A versão proposta para publicação contém 118 documentos e seis projetos.

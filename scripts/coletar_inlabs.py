@@ -18,7 +18,8 @@ import xml.etree.ElementTree as ET
 from zipfile import BadZipFile, ZipFile
 from zoneinfo import ZoneInfo
 
-from atualizar_legislacao import ASSUNTO, TITULO, data_ato, normalizar
+from atualizar_legislacao import TITULO, data_ato, normalizar
+from relevancia_tributaria import classificar
 
 
 ORIGEM = "https://inlabs.in.gov.br"
@@ -34,12 +35,6 @@ TIPOS = {
     "ajuste sinief": "Ajuste SINIEF", "protocolo icms": "Protocolo ICMS", "ato cotepe": "Ato COTEPE",
     "ato declaratorio": "Ato Declaratório", "ato declaratorio executivo": "Ato Declaratório Executivo",
 }
-FISCAL = re.compile(
-    r"\b(?:aduaneir\w*|fiscais?|reforma do consumo|simples nacional|nfs-?e|nf-?e|itcmd|ipi|irpj|"
-    r"csll|cfop|cclasstrib|split payment|beneficios? fiscais|obrigacoes? acessorias)\b"
-)
-EXCLUIR = re.compile(r"\b(?:extrato de contrato|edital de licitacao|aviso de licitacao|"
-                     r"designa|exonera|nomeia|aposentadoria|redistribuicao de cargo)\b")
 RELACOES = {"altera": "altera", "revoga": "revoga", "regulamenta": "regulamenta", "retifica": "retifica"}
 
 
@@ -102,7 +97,7 @@ def identidade_titulo(titulo, ano):
     return TIPOS[especie["tipo"]], numero, str(ano), emissor
 
 
-def interpretar_xml(conteudo, dia, secao):
+def interpretar_xml(conteudo, dia, secao, auditoria=None):
     if re.search(br"<!\s*(?:DOCTYPE|ENTITY)\b", conteudo, re.I):
         raise ValueError("Declaração XML não permitida")
     raiz = ET.fromstring(conteudo)
@@ -120,10 +115,14 @@ def interpretar_xml(conteudo, dia, secao):
         datetime.fromisoformat(data)
         publicacao = "retificação" if "retificac" in especie else "republicação" if "republicac" in especie else ""
         descricao = ementa or corpo[:800]
-        amostra = normalizar(" ".join((titulo, descricao, corpo[:8000], orgao)))
-        if not descricao or EXCLUIR.search(normalizar(titulo + " " + meta.get("artType", ""))) or not (
-            ASSUNTO.search(amostra) or FISCAL.search(amostra)
-        ):
+        identificador = meta.get("id", "") or meta.get("idMateria", "")
+        if not re.fullmatch(r"[0-9]{1,30}", identificador):
+            identificador = sha256((titulo + data + orgao + corpo).encode()).hexdigest()[:24]
+        titulo_classificacao = " ".join((meta.get("artType", ""), titulo))
+        decisao = classificar(titulo_classificacao, ementa, corpo, orgao, meta.get("pubName") or secao)
+        if auditoria is not None:
+            auditoria.append({"id": identificador, "data": data, "secao": meta.get("pubName") or secao, **decisao})
+        if not descricao or decisao["resultado"] != "relevante":
             yield None
             continue
         ident = identidade_titulo(titulo, data[:4])
@@ -134,9 +133,6 @@ def interpretar_xml(conteudo, dia, secao):
                 data_ato_alvo = data_ato(trecho[:220])
                 if data_ato_alvo or alvo["ano"]:
                     ident = identidade_titulo(trecho, (data_ato_alvo or data)[:4])
-        identificador = meta.get("id", "") or meta.get("idMateria", "")
-        if not re.fullmatch(r"[0-9]{1,30}", identificador):
-            identificador = sha256((titulo + data + orgao + corpo).encode()).hexdigest()[:24]
         url = referencia_certificada(meta.get("pdfPage", ""))
         if not ident and not publicacao:
             yield None
@@ -162,7 +158,7 @@ def interpretar_xml(conteudo, dia, secao):
         yield item
 
 
-def ler_zip(conteudo, dia, secao, estatisticas):
+def ler_zip(conteudo, dia, secao, estatisticas, auditoria=None):
     itens = []
     with ZipFile(BytesIO(conteudo)) as arquivo:
         xmls = [info for info in arquivo.infolist() if info.filename.lower().endswith(".xml") and not info.is_dir()]
@@ -172,7 +168,7 @@ def ler_zip(conteudo, dia, secao, estatisticas):
             try:
                 if info.file_size > MAX_XML:
                     raise ValueError("XML acima do limite")
-                for item in interpretar_xml(arquivo.read(info), dia, secao):
+                for item in interpretar_xml(arquivo.read(info), dia, secao, auditoria):
                     estatisticas["processados"] += 1
                     if item:
                         itens.append(item)
@@ -181,7 +177,8 @@ def ler_zip(conteudo, dia, secao, estatisticas):
     return itens
 
 
-def coletar(email, senha, inicio, dias, hashes, limite_segundos=510):
+def coletar(email, senha, inicio, dias, hashes, limite_segundos=510, auditoria=None,
+            historico=False, secoes=SECOES):
     estatisticas = Counter()
     registros = []
     cookies = CookieJar()
@@ -206,6 +203,9 @@ def coletar(email, senha, inicio, dias, hashes, limite_segundos=510):
     autenticado = False
     for intervalo in range(dias):
         dia = (inicio - timedelta(days=intervalo)).isoformat()
+        if historico and hashes.get(f"lote:{dia}:{','.join(secoes)}") == "concluido":
+            estatisticas["dias_ja_concluidos"] += 1
+            continue
         if monotonic() > prazo:
             break
         indice = ORIGEM + "/index.php?" + urlencode({"p": dia})
@@ -230,11 +230,19 @@ def coletar(email, senha, inicio, dias, hashes, limite_segundos=510):
             print("INLabs: autenticação bem-sucedida.")
             autenticado = True
         # Inclui os arquivos documentados e qualquer variante anunciada no índice.
-        arquivos = list(dict.fromkeys([*(f"{dia}-{secao}.zip" for secao in SECOES), *arquivos_listados(html, dia)]))
+        arquivos = list(dict.fromkeys([
+            *(f"{dia}-{secao}.zip" for secao in secoes),
+            *(nome for nome in arquivos_listados(html, dia) if nome[len(dia) + 1:len(dia) + 4].upper() in secoes),
+        ]))
+        resultados_dia = 0
         for nome in arquivos:
             if monotonic() > prazo:
                 break
             secao = nome[len(dia) + 1:-4]
+            if historico and nome in hashes:
+                resultados_dia += 1
+                estatisticas["arquivos_ja_concluidos"] += 1
+                continue
             url = indice + "&" + urlencode({"dl": nome})
             try:
                 pedido = Request(url, headers={"origem": "736372697074"})
@@ -243,6 +251,11 @@ def coletar(email, senha, inicio, dias, hashes, limite_segundos=510):
                         print("INLabs: sessão expirada durante o download.")
                         return registros, estatisticas
                     conteudo = resposta.read(MAX_ZIP + 1)
+                inicio_resposta = conteudo.lstrip()[:4096].lower()
+                if inicio_resposta.startswith((b"<!doctype html", b"<html")):
+                    estatisticas["respostas_html"] += 1
+                    print(f"INLabs {dia} {secao}: resposta HTML inesperada; edição pendente de verificação.")
+                    continue
                 if len(conteudo) > MAX_ZIP or not conteudo.startswith(b"PK"):
                     raise ValueError("Resposta não é um ZIP válido ou excede o limite")
                 estatisticas["downloads"] += 1
@@ -250,13 +263,15 @@ def coletar(email, senha, inicio, dias, hashes, limite_segundos=510):
                 if hashes.get(nome) == assinatura:
                     estatisticas["inalterados"] += 1
                     print(f"INLabs {dia} {secao}: arquivo idêntico, já processado.")
+                    resultados_dia += 1
                     continue
                 anteriores = estatisticas["xml_invalidos"]
                 processados = estatisticas["processados"]
-                itens = ler_zip(conteudo, dia, secao, estatisticas)
+                itens = ler_zip(conteudo, dia, secao, estatisticas, auditoria)
                 registros.extend(itens)
                 if estatisticas["xml_invalidos"] == anteriores:
                     hashes[nome] = assinatura
+                    resultados_dia += 1
                 estatisticas["tributarios"] += len(itens)
                 print(f"INLabs {dia} {secao}: ZIP recebido, {estatisticas['processados'] - processados} publicação(ões), "
                       f"{len(itens)} tributária(s), {estatisticas['xml_invalidos'] - anteriores} XML(s) inválido(s).")
@@ -265,8 +280,8 @@ def coletar(email, senha, inicio, dias, hashes, limite_segundos=510):
                     print(f"INLabs {dia} {secao}: acesso recusado (HTTP {erro.code}).")
                     return registros, estatisticas
                 if erro.code == 404:
-                    estatisticas["ausentes"] += 1
-                    print(f"INLabs {dia} {secao}: edição ainda não disponível.")
+                    estatisticas["nao_localizados_http404"] += 1
+                    print(f"INLabs {dia} {secao}: arquivo não localizado (HTTP 404).")
                 else:
                     estatisticas["falhas_download"] += 1
                     print(f"INLabs {dia} {secao}: falha de download (HTTP {erro.code}).")
@@ -276,6 +291,8 @@ def coletar(email, senha, inicio, dias, hashes, limite_segundos=510):
             except (BadZipFile, ValueError):
                 estatisticas["arquivos_invalidos"] += 1
                 print(f"INLabs {dia} {secao}: falha de interpretação do ZIP/XML.")
+        if historico and resultados_dia == len(arquivos):
+            hashes[f"lote:{dia}:{','.join(secoes)}"] = "concluido"
     if monotonic() > prazo:
         print("INLabs: limite de tempo do lote atingido; resultados parciais preservados.")
     return registros, estatisticas
@@ -287,6 +304,8 @@ def main():
     parser.add_argument("--cache", type=Path, required=True)
     parser.add_argument("--dias", type=int, choices=range(7, 22), default=7)
     parser.add_argument("--offset", type=int, choices=range(121), default=0)
+    parser.add_argument("--historico", action="store_true")
+    parser.add_argument("--auditoria", type=Path)
     args = parser.parse_args()
     args.saida.write_text("[]\n", encoding="utf-8")
     email = os.environ.get("INLABS_EMAIL")
@@ -301,10 +320,18 @@ def main():
     except (OSError, ValueError):
         hashes = {}
     inicio = datetime.now(ZoneInfo("America/Cuiaba")).date() - timedelta(days=args.offset)
-    registros, estatisticas = coletar(email, senha, inicio, args.dias, hashes)
+    auditoria = []
+    secoes = ("DO1", "DO1E") if args.historico else SECOES
+    registros, estatisticas = coletar(email, senha, inicio, args.dias, hashes, auditoria=auditoria,
+                                     historico=args.historico, secoes=secoes)
+    if args.auditoria:
+        args.auditoria.write_text(json.dumps(auditoria, ensure_ascii=False), encoding="utf-8")
     args.saida.write_text(json.dumps(registros, ensure_ascii=False), encoding="utf-8")
     args.cache.write_text(json.dumps(dict(sorted(hashes.items())[-1500:])), encoding="utf-8")
     print("INLabs totais: " + json.dumps(estatisticas, ensure_ascii=False, sort_keys=True))
+    print("INLabs classificação: " + json.dumps(Counter(
+        item["resultado"] + ":" + item["motivo"] for item in auditoria
+    ), ensure_ascii=False, sort_keys=True))
 
 
 if __name__ == "__main__":

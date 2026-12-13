@@ -20,6 +20,10 @@ on:
         description: Dias entre hoje e o início do lote, de 0 a 120
         type: number
         default: 0
+      modo_historico:
+        description: Examinar a Seção 1 e as edições extras do período
+        type: boolean
+        default: false
 
 permissions: {}
 
@@ -45,8 +49,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: ${{ runner.temp }}/hub-inlabs-hashes.json
-          key: inlabs-${{ hashFiles('scripts/coletar_inlabs.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: inlabs-${{ hashFiles('scripts/coletar_inlabs.py') }}-
+          key: inlabs-${{ hashFiles('scripts/coletar_inlabs.py', 'scripts/relevancia_tributaria.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: inlabs-${{ hashFiles('scripts/coletar_inlabs.py', 'scripts/relevancia_tributaria.py') }}-
       - name: Consultar e interpretar edições do INLabs
         id: inlabs
         if: github.event_name != 'push'
@@ -56,11 +60,16 @@ jobs:
           INLABS_PASSWORD: ${{ secrets.INLABS_PASSWORD }}
           HUB_INLABS_DIAS: ${{ inputs.dias_inlabs || 7 }}
           HUB_INLABS_OFFSET: ${{ inputs.offset_inlabs || 0 }}
+          HUB_INLABS_HISTORICO: ${{ inputs.modo_historico }}
         run: |
+          argumentos=()
+          if [[ "$HUB_INLABS_HISTORICO" == true ]]; then
+            argumentos+=(--historico)
+          fi
           python3 scripts/coletar_inlabs.py \
             --saida "$RUNNER_TEMP/hub-inlabs-registros.json" \
             --cache "$RUNNER_TEMP/hub-inlabs-hashes.json" \
-            --dias "$HUB_INLABS_DIAS" --offset "$HUB_INLABS_OFFSET"
+            --dias "$HUB_INLABS_DIAS" --offset "$HUB_INLABS_OFFSET" "${argumentos[@]}"
           if test -f "$RUNNER_TEMP/hub-inlabs-hashes.json"; then
             echo "hashes=true" >> "$GITHUB_OUTPUT"
           fi
@@ -88,7 +97,7 @@ jobs:
         continue-on-error: true
         with:
           path: ${{ runner.temp }}/hub-inlabs-hashes.json
-          key: inlabs-${{ hashFiles('scripts/coletar_inlabs.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          key: inlabs-${{ hashFiles('scripts/coletar_inlabs.py', 'scripts/relevancia_tributaria.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Preparar somente arquivos públicos do Hub
         if: vars.PUBLICAR_RADAR_PAGES == 'true'
         run: |

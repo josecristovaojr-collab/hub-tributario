@@ -23,6 +23,8 @@ NOTICIAS_RTC = (
     "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria",
     RAIZ_RECEITA_RTC + "/ultimas-noticias",
     "https://www.cgibs.gov.br/comunicados-oficiais",
+    "https://www.cgibs.gov.br/noticias",
+    "https://www.gov.br/nfse/pt-br/noticias",
 )
 MESES = "janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro".split()
 ASSUNTO = re.compile(r"\b(tribut\w*|ibs|cbs|icms|irpf|impostos?|cnpj|cofins|pis|fethab|itcd|ipva|tacin|prodeic|credito fiscal|simples nacional)\b")
@@ -215,6 +217,25 @@ def ato_planalto(html, endereco):
     return None
 
 
+def artigos_rtc(itens, endereco):
+    origem = urlsplit(endereco)
+    for tag, titulo, links in itens:
+        if tag not in {"h2", "h3", "h4"} or not re.search(
+            r"reforma tributaria|documentacao tecnica|nota tecnica|\b(?:ibs|cbs|dere|nfs-e)\b",
+            normalizar(titulo),
+        ):
+            continue
+        for link in links:
+            url = urljoin(endereco, link)
+            partes = urlsplit(url)
+            if partes.scheme != "https" or partes.hostname != origem.hostname or url == endereco:
+                continue
+            if partes.hostname == "www.gov.br" and "/noticias/" in partes.path:
+                yield url
+            elif partes.hostname == "www.cgibs.gov.br" and re.fullmatch(r"/[a-z0-9-]+", partes.path):
+                yield url
+
+
 def atos_rastreados_rtc():
     bases = {
         LEI_IBS_CBS: "federal:lei-complementar:2025:214",
@@ -223,23 +244,18 @@ def atos_rastreados_rtc():
     evidencias = {}
     for endereco in (*bases, *NOTICIAS_RTC):
         try:
-            itens = blocos(ler(endereco, "text/html"))
+            itens = [(endereco, blocos(ler(endereco, "text/html")))]
             if endereco not in bases:
-                artigos = dict.fromkeys(
-                    urljoin(endereco, link) for tag, titulo, links in itens
-                    if tag in {"h2", "h3", "h4"} and re.search(r"reforma tributaria|\b(?:ibs|cbs|dere)\b", normalizar(titulo))
-                    for link in links if "/assuntos/noticias/" in urlsplit(urljoin(endereco, link)).path
-                    and urlsplit(urljoin(endereco, link)).hostname == "www.gov.br"
-                )
+                artigos = dict.fromkeys(artigos_rtc(itens[0][1], endereco))
                 for artigo in list(artigos)[:4]:
                     try:
-                        itens.extend(blocos(ler(artigo, "text/html")))
+                        itens.append((artigo, blocos(ler(artigo, "text/html"))))
                     except (OSError, ValueError) as erro:
                         print(f"Falha ao ler comunicado RTC {artigo}: {erro}", file=sys.stderr)
             candidatos = 0
-            for _, trecho, links in itens:
+            for origem, (_, trecho, links) in ((origem, bloco) for origem, blocos_origem in itens for bloco in blocos_origem):
                 for link in links:
-                    url = urljoin(endereco, link).split("#", 1)[0]
+                    url = urljoin(origem, link).split("#", 1)[0]
                     partes = urlsplit(url)
                     if partes.hostname not in {"www.planalto.gov.br", "planalto.gov.br"} or partes.scheme != "https":
                         continue
@@ -376,6 +392,8 @@ def atos_iomat(html, endereco):
 
 
 def atos_dou(html):
+    from relevancia_tributaria import classificar
+
     trecho = re.search(r'<script\b[^>]*\bid=["\']params["\'][^>]*>(.*?)</script>', html, re.S)
     if not trecho:
         raise ValueError("índice da edição indisponível ou em formato desconhecido")
@@ -383,7 +401,9 @@ def atos_dou(html):
         titulo = item.get("title") or ""
         ementa = item.get("content") or ""
         caminho = item.get("urlTitle") or ""
-        if not re.fullmatch(r"[\w.-]+", caminho) or not ASSUNTO.search(normalizar(ementa)):
+        if not re.fullmatch(r"[\w.-]+", caminho):
+            continue
+        if classificar(titulo, ementa, secao="DO1")["resultado"] != "relevante":
             continue
         ato = dados_ato(titulo, ementa, f"https://www.in.gov.br/web/dou/-/{caminho}", "Diário Oficial da União", "federal")
         if ato:
