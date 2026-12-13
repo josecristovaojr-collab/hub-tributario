@@ -1,6 +1,103 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-13": [
+      {
+        "data": "2026-12-13",
+        "fonte": "ConJur",
+        "titulo": "Iniciativas de prevenção fazem TST reduzir condenação de cooperativa por homofobia",
+        "resumo": "A 1ª Turma do Tribunal Superior do Trabalho manteve a responsabilidade de uma cooperativa por situações de homofobia vividas por um engenheiro, mas reduziu de R$ 100 mil para R$ 10 mil a indenização por danos morais.…",
+        "url": "https://conjur.com.br/2026-dez-13/iniciativas-de-prevencao-fazem-tst-reduzir-condenacao-de-cooperativa-por-homofobia/",
+        "id": "02a45a5eb83fd47208f22e31",
+        "canonico": "https://conjur.com.br/2026-dez-13/iniciativas-de-prevencao-fazem-tst-reduzir-condenacao-de-cooperativa-por-homofobia/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/10/man-with-flag-lgbt-colors-hand-scaled.jpg"
+      }
+    ],
+    "2026-12-12": [
+      {
+        "data": "2026-12-12",
+        "fonte": "Agência Brasil",
+        "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
+        "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto (PIB). A…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+        "id": "71ade8a14b16599ba6500d94",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal"
+      },
+      {
+        "data": "2026-12-12",
+        "fonte": "Agência Brasil",
+        "titulo": "Primeira fábrica de tratores da agricultura familiar ficará em Maricá",
+        "resumo": "O município de Maricá (RJ) recebeu a pedra fundamental da primeira fábrica de tratores dedicada à agricultura familiar no Brasil no início do mês. A ideia é que o novo maquinário seja ajustado às pequenas propriedades.…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
+        "id": "847bc7dd5aabb314a5fb9502",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica"
+      },
+      {
+        "data": "2026-12-12",
+        "fonte": "Portal Contábeis",
+        "titulo": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
+        "resumo": "Estudos apontam avanços e desafios na preparação para a Reforma Tributária , com contratos, créditos e sistemas entre as prioridades. Leia mais em https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-…",
+        "url": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
+        "id": "a4902cbbfa7228da57f05fb8",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74550-cf22fc3bc30c88361293ac6fe5425212.jpg"
+      }
+    ],
+    "2026-12-11": [
+      {
+        "data": "2026-12-11",
+        "fonte": "Portal Contábeis",
+        "titulo": "Dirbi 2027 terá 38 novos itens a partir de janeiro",
+        "resumo": "Dirbi 2027 terá 38 novos itens obrigatórios, incluindo incentivos regionais, benefícios à inovação e regimes especiais adaptados à CBS . Leia mais em https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-…",
+        "url": "https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
+        "id": "eea3ad2de5ffe19c1c1a282d",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74649-d6298401712c8bdbb6849f363d6ab690.jpg"
+      },
+      {
+        "data": "2026-12-11",
+        "fonte": "Portal Contábeis",
+        "titulo": "MS sanciona Refis 2026 para ICMS e ITCD",
+        "resumo": "Programa oferece descontos de até 90% em multas e juros e permite parcelamento de débitos em até 60 vezes. Leia mais em https://www.contabeis.com.br/noticias/81739/ms-sanciona-refis-2026-para-icms-e-itcd/",
+        "url": "https://www.contabeis.com.br/noticias/81739/ms-sanciona-refis-2026-para-icms-e-itcd/",
+        "id": "86dfef0258232bdcac02ebf3",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74653-8b2526270bf16078e9b3fd07093a08d5.jpg"
+      },
+      {
+        "data": "2026-12-11",
+        "fonte": "Portal Contábeis",
+        "titulo": "CBS em 2027: CNS pede ao STF respeito à noventena",
+        "resumo": "CNS pede prazo de 90 dias após a publicação da norma que fixa a alíquota da CBS . Entenda a discussão constitucional e o que depende de decisão do STF. Leia mais em https://www.contabeis.com.br/noticias/81718/cbs-…",
+        "url": "https://www.contabeis.com.br/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
+        "id": "17d4c6fd6f0e673de387c57b",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74632-26fce7f9042ac1dc1eb5cf3297aaa2f3.jpg"
+      },
+      {
+        "data": "2026-12-11",
+        "fonte": "Portal Contábeis",
+        "titulo": "CBS em 2028: TCU homologa metodologia da alíquota",
+        "resumo": "TCU homologa metodologia da CBS para 2028 e do redutor de compras públicas. Cálculo será realizado em 2027; percentual será fixado pelo Senado. Leia mais em https://www.contabeis.com.br/noticias/81715/cbs-em-2028-tcu-…",
+        "url": "https://www.contabeis.com.br/noticias/81715/cbs-em-2028-tcu-homologa-metodologia-da-aliquota/",
+        "id": "9393b7c90ae9f18e71d5932f",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74629-987f01fbfdd5e3865a6c7ca29810f4ad.jpg"
+      },
+      {
+        "data": "2026-12-11",
+        "fonte": "JOTA",
+        "titulo": "CNS pede ao Supremo adiamento e noventena para a CBS em 2027",
+        "resumo": "A cobrança integral do novo tributo está prevista para 1º de janeiro de 2027",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/cns-pede-ao-supremo-adiamento-e-noventena-para-a-cbs-em-2027",
+        "id": "5df9f1278c7d6eb8d1979d79",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/stf-adiamento-reforma-tributaria-150x150.jpg"
+      },
+      {
+        "data": "2026-12-11",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Liberadas novas APIs para Apuração de CBS",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs",
+        "resumo": "Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas",
+        "id": "d00674781908615bca1da99c",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs"
+      }
+    ],
     "2026-12-08": [
       {
         "data": "2026-12-08",
@@ -14,6 +111,34 @@ window.radarLocal = {
           "Dividendos"
         ],
         "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
+      },
+      {
+        "data": "2026-12-08",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal prorroga até domingo consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+        "resumo": "As contribuições poderão ser encaminhadas até domingo (13/12)",
+        "id": "0318a61237f346a4aaa8a130",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
+      },
+      {
+        "data": "2026-12-08",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal amplia opções de negociação e simplifica procedimentos da transação tributária",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria",
+        "resumo": "Novas medidas trazem mais flexibilidade para quitar débitos e regularizar a situação fiscal, ampliam o alcance da negociação e fortalecem a segurança dos acordos",
+        "id": "2e9fcca26ddbf2afc37fa0d0",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria"
+      },
+      {
+        "data": "2026-12-08",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria",
+        "resumo": "Em Brasília, o secretário Robinson Barreirinhas e o assessor do ministro da Fazenda João Nobre apresentaram a criadores de conteúdo os efeitos esperados da Reforma, como cashback de cerca de R$ 10 bilhões para a…",
+        "id": "bf4942e20adefc8274fa95bf",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria",
+        "imagem": "https://live.staticflickr.com/65535/55694219727_6b4fd8b2e6_c.jpg"
       }
     ],
     "2026-12-07": [
@@ -37,6 +162,24 @@ window.radarLocal = {
         ],
         "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria/nota-fiscal2-de-servico-eletronica-site.jpg/@@images/7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg",
         "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
+      },
+      {
+        "data": "2026-12-07",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
+        "resumo": "A partir desta segunda-feira, 7/12, a NFS-e inclui aluguéis e condomínios. Calculadora oficial faz a conta dos novos tributos",
+        "id": "6122b50c44669b92cc6defc5",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria"
+      },
+      {
+        "data": "2026-12-07",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
+        "resumo": "Contrato prevê a organização do concurso público com 146 vagas para auditor fiscal e analista tributário; próxima etapa será a elaboração do edital e o planejamento das fases do concurso",
+        "id": "269c495334b7ffd8f42475a8",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira"
       }
     ],
     "2026-12-04": [
@@ -344,6 +487,17 @@ window.radarLocal = {
         "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/julho/receita-federal-gera-o-primeiro-cnpj-em-formato-alfanumerico"
       }
     ],
+    "2026-07-20": [
+      {
+        "data": "2026-07-20",
+        "fonte": "Receita Federal",
+        "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
+        "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
+        "id": "23b41b3f3bbaab2354724575",
+        "canonico": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico"
+      }
+    ],
     "2026-01-14": [
       {
         "data": "2026-01-14",
@@ -597,8 +751,8 @@ window.radarLocal = {
       "movimentacao": "2026-12-08",
       "assunto": "Propõe ajustes no IBS e na CBS para produtores rurais, cooperativas, insumos agropecuários e obrigações acessórias.",
       "casa": "Câmara dos Deputados",
-      "situacao": "Apresentado à Mesa",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2662753",
+      "situacao": "Apresentação de Proposição",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662753",
       "codigo": 2662753,
       "numeroApi": 337,
       "anoApi": 2026
@@ -624,21 +778,27 @@ window.radarLocal = {
       "movimentacao": "2026-10-27",
       "assunto": "Propõe ajustar o crédito presumido de estoque de medicamentos na transição para IBS e CBS.",
       "casa": "Câmara dos Deputados",
-      "situacao": "Aguardando despacho do Presidente da Câmara",
+      "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649050",
       "codigo": 2649050,
       "numeroApi": 274,
       "anoApi": 2026
-    }
-  ],
-  "atualizadoEm": "2026-12-09T03:05:30Z",
-  "projetosPendentes": [
+    },
     {
       "id": "camara:PLP:2026:330",
       "tipo": "PLP",
       "numeroApi": 330,
       "anoApi": 2026,
-      "casa": "Câmara dos Deputados"
+      "casa": "Câmara dos Deputados",
+      "codigo": 2662080,
+      "data": "2026-12-03",
+      "movimentacao": "2026-12-03",
+      "numero": "PLP nº 330/2026",
+      "assunto": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025 para manutenção do adequado tratamento tributário às cooperativas de crédito.",
+      "situacao": "Aguardando Autorização do Despacho",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662080"
     }
-  ]
+  ],
+  "atualizadoEm": "2026-12-13T17:59:19+00:00",
+  "projetosPendentes": []
 };
