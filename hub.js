@@ -523,7 +523,7 @@ const tamanhoPagina = 12;
 let limiteNoticias = tamanhoPagina;
 let indiceNoticias = [];
 const tiposNorma = [
-  'Constituição Federal', 'Código Tributário Nacional', 'Emenda Constitucional', 'Lei Complementar',
+  'Constituição Federal', 'Código Tributário Nacional', 'Emenda Constitucional', 'Lei Complementar', 'Medida Provisória',
   'Lei Ordinária', 'Decreto', 'Ato Conjunto', 'Ato Técnico Conjunto', 'Resolução', 'Portaria',
   'Instrução Normativa', 'Convênio ICMS', 'Ajuste SINIEF', 'Protocolo ICMS', 'Ato COTEPE',
   'Nota Técnica', 'Informe Técnico', 'Cartilhas e Manuais', 'Orientações Oficiais', 'Projetos de Lei'
@@ -637,7 +637,56 @@ function ambitoNorma(norma) {
   return norma.ambito ?? (/^mt:/.test(norma.id) || ['SEFAZ-MT', 'ALMT', 'IOMAT', 'SEDEC-MT'].includes(norma.fonte) ? 'mt' : 'nacional');
 }
 
-function cartaoNorma(norma, titulo) {
+const nomesRelacao = {
+  altera: ['Altera', 'Alterada por'],
+  regulamenta: ['Regulamenta', 'Regulamentada por'],
+  revoga: ['Revoga', 'Revogada por'],
+  retifica: ['Retifica', 'Retificada por'],
+  complementa: ['Complementa', 'Complementada por'],
+  aprova: ['Aprova documentação técnica', 'Aprovada por'],
+  sucede: ['Versão posterior de', 'Possui versão posterior'],
+  remete: ['Faz referência a', 'Referenciada por'],
+  noticia: ['Notícia oficial relacionada', 'Documento relacionado']
+};
+
+function indiceRelacoesNormas(documentos) {
+  const registros = new Map(documentos.map(norma => [norma.id, norma]));
+  const indice = new Map();
+  function adicionar(origem, alvo, relacao, inversa) {
+    const lista = indice.get(origem.id) ?? [];
+    lista.push({ alvo, descricao: relacao.descricao, rotulo: nomesRelacao[relacao.tipo][Number(inversa)],
+      alteracao: inversa && ['altera', 'revoga', 'retifica'].includes(relacao.tipo) });
+    indice.set(origem.id, lista);
+  }
+  for (const norma of documentos) {
+    for (const relacao of norma.relacoes ?? []) {
+      if (!Object.hasOwn(nomesRelacao, relacao.tipo)) continue;
+      const destino = registros.get(relacao.destino);
+      if (destino) {
+        adicionar(norma, destino, relacao, false);
+        adicionar(destino, norma, relacao, true);
+      } else if (relacao.url && relacao.numero) {
+        adicionar(norma, relacao, relacao, false);
+      }
+    }
+  }
+  return indice;
+}
+
+function detalhesRelacoes(relacoes, titulo) {
+  const detalhes = elemento('details', null, 'versoes-norma');
+  const itens = elemento('ul');
+  for (const { alvo, descricao, rotulo } of relacoes) {
+    const item = elemento('li');
+    item.append(linkExterno(alvo.url, alvo.numero));
+    item.append(elemento('p', [rotulo, alvo.data && dataBR(alvo.data), descricao].filter(Boolean).join(' · '), 'metadados'));
+    itens.append(item);
+  }
+  detalhes.append(elemento('summary', titulo + ' (' + relacoes.length + ')'), itens);
+  return detalhes;
+}
+
+function cartaoNorma(norma, titulo, relacoes) {
     const projeto = Boolean(norma.casa);
     const cartao = elemento('article', null, projeto ? 'norma projeto' : 'norma');
     cartao.append(
@@ -653,6 +702,7 @@ function cartaoNorma(norma, titulo) {
     if (norma.efeitos) cartao.append(elemento('p', norma.efeitos, 'metadados'));
     cartao.append(linkExterno(norma.url, projeto ? 'Acompanhar proposição' : 'Fonte oficial · ' + norma.fonte));
     if (projeto && norma.normaGerada) cartao.append(linkExterno(norma.normaGerada, ' · Norma resultante'));
+    for (const texto of norma.textosOficiais ?? []) cartao.append(linkExterno(texto.url, texto.rotulo));
     if (norma.versoes?.length) {
       const historico = elemento('details', null, 'versoes-norma');
       const versoes = elemento('ul');
@@ -664,6 +714,10 @@ function cartaoNorma(norma, titulo) {
       historico.append(elemento('summary', 'Histórico de versões'), versoes);
       cartao.append(historico);
     }
+    const alteracoes = relacoes.filter(relacao => relacao.alteracao);
+    const relacionados = relacoes.filter(relacao => !relacao.alteracao);
+    if (alteracoes.length) cartao.append(detalhesRelacoes(alteracoes, 'Alterações legislativas'));
+    if (relacionados.length) cartao.append(detalhesRelacoes(relacionados, 'Legislação e documentação relacionada'));
     return cartao;
 }
 
@@ -672,7 +726,9 @@ function renderizarNormas() {
   const termos = normalizar(buscar('#buscar-normas').value).split(/\s+/).filter(Boolean);
   const ativos = selecoesNormas[ambitoNormas];
   const grupos = new Map(rotulosNormas().map(rotulo => [normalizar(rotulo), { rotulo, documentos: [] }]));
-  const documentos = [...dadosRadar.normas, ...(dadosRadar.projetos ?? [])]
+  const acervo = [...dadosRadar.normas, ...(dadosRadar.projetos ?? [])];
+  const relacoes = indiceRelacoesNormas(acervo);
+  const documentos = acervo
     .filter(norma => ambitoNorma(norma) === ambitoNormas)
     .sort((a, b) => b.data.localeCompare(a.data));
   let total = 0;
@@ -701,7 +757,7 @@ function renderizarNormas() {
     for (const [tema, normas] of assuntos) {
       if (tema) secao.append(elemento('h3', tema, 'subfaixa-norma'));
       const grade = elemento('div', null, 'normas');
-      grade.append(...normas.map(norma => cartaoNorma(norma, tema ? 'h4' : 'h3')));
+      grade.append(...normas.map(norma => cartaoNorma(norma, tema ? 'h4' : 'h3', relacoes.get(norma.id) ?? [])));
       secao.append(grade);
     }
     lista.append(secao);

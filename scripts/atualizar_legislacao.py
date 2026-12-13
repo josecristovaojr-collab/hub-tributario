@@ -13,11 +13,22 @@ SENADO = "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes"
 NFS_E = "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc"
 IOMAT = "https://iomat.mt.gov.br/legislacao/diario_oficial"
 DOU = "https://www.in.gov.br/leiturajornal"
+PLANALTO = "https://www.planalto.gov.br/ccivil_03/"
+MARCOS_RTC = ("https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/"
+              "reforma-tributaria-do-consumo/legislacao/principais-marcos-regulatorios/")
+REGULAMENTO_CBS = PLANALTO + "_ato2023-2026/2026/decreto/d12955.htm"
+LEI_IBS_CBS = PLANALTO + "leis/lcp/lcp214.htm"
+RAIZ_RECEITA_RTC = MARCOS_RTC.split("/legislacao/", 1)[0]
+NOTICIAS_RTC = (
+    "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria",
+    RAIZ_RECEITA_RTC + "/ultimas-noticias",
+    "https://www.cgibs.gov.br/comunicados-oficiais",
+)
 MESES = "janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro".split()
 ASSUNTO = re.compile(r"\b(tribut\w*|ibs|cbs|icms|irpf|impostos?|cnpj|cofins|pis|fethab|itcd|ipva|tacin|prodeic|credito fiscal|simples nacional)\b")
 TITULO = re.compile(
     r"(?P<tipo>ato tecnico conjunto|ato conjunto|resolucao|portaria(?: conjunta)?|"
-    r"lei complementar|lei|decreto|convenio icms|ajuste sinief|protocolo icms|ato cotepe|instrucao normativa)"
+    r"emenda constitucional|medida provisoria|lei complementar|lei|decreto|convenio icms|ajuste sinief|protocolo icms|ato cotepe|instrucao normativa)"
     r"\s*(?P<orgao>[^0-9,;]{0,65}?)\s*(?:n[o°.]?\s*)?"
     r"(?P<numero>\d[\d.]*)\s*(?:/\s*(?P<ano>\d{2,4}))?\s*(?=,|\s|$)"
 )
@@ -46,7 +57,7 @@ class BlocosHTML(HTMLParser):
         self.blocos = []
 
     def handle_starttag(self, tag, attrs):
-        if tag in {"h1", "h2", "h3", "h4", "p", "tr", "li"}:
+        if tag in {"h1", "h2", "h3", "h4", "p", "tr", "li", "dt", "dd"}:
             bloco = (tag, [], [])
             self.abertos.append(bloco)
             self.blocos.append(bloco)
@@ -110,7 +121,7 @@ def dados_ato(titulo, ementa, link, fonte, escopo):
         filtro = {"lei": "Lei ordinária", "resolucao": "Resolução",
                   "convenio icms": "Convênio ICMS", "ajuste sinief": "Ajuste SINIEF",
                   "protocolo icms": "Protocolo ICMS", "ato cotepe": "Ato COTEPE",
-                  "instrucao normativa": "Instrução normativa"}.get(tipo, tipo.capitalize())
+                  "medida provisoria": "Medida Provisória", "instrucao normativa": "Instrução normativa"}.get(tipo, tipo.capitalize())
     prefixo = filtro if not orgao else orgao.upper()
     host = urlsplit(link).hostname
     if not host or urlsplit(link).scheme != "https":
@@ -129,21 +140,144 @@ def atos_cgibs(html, endereco):
             continue
         descricao = None
         link = None
+        documentos = {}
         for subtag, texto, links in itens[indice + 1:]:
             if subtag.startswith("h"):
                 break
             for alvo in links:
                 candidato = urljoin(endereco, alvo)
-                if urlsplit(candidato).hostname in {"cgibs.gov.br", "www.cgibs.gov.br", "admin.cgibs.gov.br"} and (
-                    urlsplit(candidato).path.lower().endswith(".pdf") or "/upload/arquivos/" in candidato
-                ):
-                    link = link or candidato
+                partes = urlsplit(candidato)
+                if partes.hostname in {"cgibs.gov.br", "www.cgibs.gov.br", "admin.cgibs.gov.br"} and partes.scheme == "https":
+                    if partes.path.lower().endswith(".pdf"):
+                        link = link or candidato
+                    elif partes.path.lower().endswith(".zip") and texto:
+                        documentos[candidato] = texto
             if subtag == "p" and re.match(r"^(dispõe|altera|aprova|institui|regulamenta|estabelece|define|designa|formaliza|reconhece|autoriza|prorroga|divulga|revoga)\b", texto, re.I):
                 descricao = descricao or texto
         if link and descricao:
             ato = dados_ato(titulo, descricao, link, "CGIBS", "cgibs")
             if ato:
+                alteracao = re.match(
+                    r"^(altera|revoga|retifica)\s+(?:a|o)\s+(resolucao cgibs|ato conjunto rfb/cgibs)"
+                    r"\s*n[o.]?\s*(\d+)\s*,\s*de\s+(\d{1,2}\s+de\s+[a-z]+\s+de\s+\d{4})",
+                    normalizar(descricao)
+                )
+                if alteracao:
+                    verbo, especie, numero, quando = alteracao.groups()
+                    ano = data_ato(quando)[:4]
+                    grupo = "resolucao" if especie == "resolucao cgibs" else "ato-conjunto:rfb-cgibs"
+                    ato["relacoes"] = [{"tipo": verbo, "destino": f"cgibs:{grupo}:{ano}:{numero}",
+                                        "descricao": descricao}]
+                if documentos:
+                    ato.setdefault("relacoes", []).extend(
+                        {"tipo": "aprova", "numero": nome, "url": url,
+                         "descricao": "Pacote técnico disponibilizado no catálogo oficial."}
+                        for url, nome in documentos.items()
+                    )
                 yield ato
+
+
+def atos_marcos_receita(html, endereco):
+    itens = blocos(html)
+    for indice, (tag, titulo, links) in enumerate(itens[:-1]):
+        if tag != "dt" or not links or itens[indice + 1][0] != "dd":
+            continue
+        link = urljoin(endereco, links[0])
+        if urlsplit(link).hostname not in {"www.gov.br", "www.planalto.gov.br", "planalto.gov.br",
+                                          "normas.receita.fazenda.gov.br", "normasinternet2.receita.fazenda.gov.br",
+                                          "cgibs.gov.br", "www.cgibs.gov.br", "www.in.gov.br"}:
+            continue
+        if not TITULO.match(normalizar(titulo)):
+            continue
+        # Os marcos publicados como páginas de encaminhamento não substituem a íntegra.
+        if urlsplit(link).hostname == "www.gov.br":
+            continue
+        ato = dados_ato(titulo.split(" — ", 1)[0], itens[indice + 1][1], link, "Receita Federal", "rtc")
+        if ato:
+            yield ato
+
+
+def ato_planalto(html, endereco):
+    """Extrai identificação e ementa do quadro inicial do texto oficial."""
+    itens = blocos(html)
+    for indice, (tag, titulo, _) in enumerate(itens):
+        if tag not in {"p", "h1", "h2"} or not TITULO.match(normalizar(titulo)):
+            continue
+        data = data_ato(normalizar(titulo))
+        if not data:
+            continue
+        ementa = next((texto for proxima, texto, _ in itens[indice + 1:indice + 30]
+                       if proxima == "p" and re.match(
+                           r"^(altera|regulamenta|institui|delega|dispõe|estabelece)\b", texto, re.I)), None)
+        if ementa:
+            return dados_ato(titulo, ementa, endereco, "Planalto", "federal")
+    return None
+
+
+def atos_rastreados_rtc():
+    bases = {
+        LEI_IBS_CBS: "federal:lei-complementar:2025:214",
+        REGULAMENTO_CBS: "federal:decreto:2026:12955",
+    }
+    evidencias = {}
+    for endereco in (*bases, *NOTICIAS_RTC):
+        try:
+            itens = blocos(ler(endereco, "text/html"))
+            if endereco not in bases:
+                artigos = dict.fromkeys(
+                    urljoin(endereco, link) for tag, titulo, links in itens
+                    if tag in {"h2", "h3", "h4"} and re.search(r"reforma tributaria|\b(?:ibs|cbs|dere)\b", normalizar(titulo))
+                    for link in links if "/assuntos/noticias/" in urlsplit(urljoin(endereco, link)).path
+                    and urlsplit(urljoin(endereco, link)).hostname == "www.gov.br"
+                )
+                for artigo in list(artigos)[:4]:
+                    try:
+                        itens.extend(blocos(ler(artigo, "text/html")))
+                    except (OSError, ValueError) as erro:
+                        print(f"Falha ao ler comunicado RTC {artigo}: {erro}", file=sys.stderr)
+            candidatos = 0
+            for _, trecho, links in itens:
+                for link in links:
+                    url = urljoin(endereco, link).split("#", 1)[0]
+                    partes = urlsplit(url)
+                    if partes.hostname not in {"www.planalto.gov.br", "planalto.gov.br"} or partes.scheme != "https":
+                        continue
+                    if url in bases or not re.search(r"/(?:d\d+|lcp\d+|mpv\d+)\.htm$", partes.path, re.I):
+                        continue
+                    if endereco in bases:
+                        marcador = re.search(r"(redacao dada|incluido|revogado|alterado|retificado)\s+pel[oa]", normalizar(trecho))
+                        if not marcador:
+                            continue
+                        # Uma remissão ao pé do dispositivo não comprova alteração de toda norma ali citada.
+                        # Exige que o número no marcador coincida com o do link.
+                        numero = re.search(r"\d+(?=\.htm$)", partes.path)[0]
+                        texto_ato = re.search(r"pel[oa]\s+(?:decreto|lei complementar)\s+n[o.]?\s*([\d.]+)",
+                                              normalizar(trecho[marcador.start():]))
+                        if not texto_ato or texto_ato[1].rstrip(".").replace(".", "") != numero:
+                            continue
+                        evidencias[url] = (bases[endereco], "Vínculo identificado nas anotações do texto oficial.")
+                    else:
+                        # Portais de notícias atuam como índices. Só entra o texto normativo ligado e
+                        # confirmado como pertinente pela sua identificação e ementa.
+                        evidencias.setdefault(url, (None, ""))
+                    candidatos += 1
+                if endereco not in bases and candidatos >= 12:
+                    break
+            print(f"Rastreamento RTC {endereco}: {candidatos} referência(s) candidata(s).")
+        except (OSError, ValueError) as erro:
+            print(f"Falha no rastreamento RTC {endereco}: {erro}", file=sys.stderr)
+    for url, (destino, descricao) in list(evidencias.items())[:24]:
+        try:
+            ato = ato_planalto(ler(url, "text/html"), url)
+            if not ato or ato["data"] < "2023-12-20":
+                continue
+            if destino:
+                ato["relacoes"] = [{"tipo": "altera", "destino": destino, "descricao": descricao}]
+            elif not re.search(r"\b(?:ibs|cbs|imposto seletivo|reforma tributaria|lei complementar n[ºo]?\s*214)\b", normalizar(ato["assunto"])):
+                continue
+            yield ato
+        except (OSError, ValueError) as erro:
+            print(f"Falha ao confirmar documento RTC {url}: {erro}", file=sys.stderr)
 
 
 def atos_tabela(html, endereco, fonte, escopo):
@@ -166,7 +300,8 @@ def listar_normas(ano):
     planalto = f"https://www.planalto.gov.br/ccivil_03/_ato{ciclo}-{ciclo + 3}/{ano}/"
     fontes = {
         **{f"https://www.cgibs.gov.br/{pagina}": atos_cgibs
-           for pagina in ("atos-conjuntos", "atos-tecnicos-conjuntos", "resolucoes", "portarias", "portarias-conjuntas")},
+           for pagina in ("atos-conjuntos", "atos-tecnicos-conjuntos", "resolucoes", "regulamentos", "portarias", "portarias-conjuntas")},
+        MARCOS_RTC: atos_marcos_receita,
         planalto + f"lei/_leis{ano}.htm": lambda html, url: atos_tabela(html, url, "Planalto", "federal"),
         planalto + f"decreto/_decretos{ano}.htm": lambda html, url: atos_tabela(html, url, "Planalto", "federal"),
         "https://www.planalto.gov.br/ccivil_03/leis/lcp/quadro_lcp.htm": lambda html, url: atos_tabela(html, url, "Planalto", "federal"),
@@ -181,9 +316,12 @@ def listar_normas(ano):
             atos = list(extrair(ler(endereco, "text/html"), endereco))
             if not atos:
                 print(f"Sem atos tributários com metadados reconhecidos em {endereco}", file=sys.stderr)
+            else:
+                print(f"Fonte legislativa {endereco}: {len(atos)} registro(s) reconhecido(s).")
             yield from atos
         except (OSError, ValueError, LookupError) as erro:
             print(f"Falha na fonte legislativa {endereco}: {erro}", file=sys.stderr)
+    yield from atos_rastreados_rtc()
     hoje = date.today()
     for dia in (hoje, hoje - timedelta(days=1)):
         for secao in ("dou1", "dou1e"):
@@ -266,14 +404,30 @@ def chave_norma(item):
 
 
 def acrescentar_normas(acervo, candidatas):
+    candidatas = list(candidatas)
     ids = {item.get("id"): item for item in acervo}
-    chaves = {chave_norma(item) for item in acervo}
+    chaves = {chave_norma(item): item for item in acervo}
     urls = {item["url"].replace("://www.", "://").split("#")[0] for item in acervo}
+    aliases = {item["id"]: chaves[chave_norma(item)]["id"] for item in candidatas
+               if item["id"] not in ids and chave_norma(item) in chaves}
+    destinos = set(ids) | {item["id"] for item in candidatas}
     total = 0
     for item in candidatas:
+        if item.get("relacoes"):
+            item["relacoes"] = [
+                {**r, "destino": aliases.get(r["destino"], r["destino"])} if r.get("destino") else r
+                for r in item["relacoes"] if not r.get("destino") or r["destino"] in destinos
+            ]
         chave = chave_norma(item)
         url = item["url"].replace("://www.", "://").split("#")[0]
         anterior = ids.get(item["id"])
+        equivalente = anterior or chaves.get(chave)
+        if equivalente and item.get("relacoes"):
+            relacoes = equivalente.setdefault("relacoes", [])
+            rotas = {(r["tipo"], r.get("destino") or r.get("url")) for r in relacoes}
+            novas = [r for r in item["relacoes"] if (r["tipo"], r.get("destino") or r.get("url")) not in rotas]
+            relacoes.extend(novas)
+            total += bool(novas)
         if anterior and item.get("versoes"):
             versoes = anterior.get("versoes", [])
             nova = item["versoes"][0]
@@ -293,7 +447,7 @@ def acrescentar_normas(acervo, candidatas):
             continue
         acervo.append(item)
         ids[item["id"]] = item
-        chaves.add(chave)
+        chaves[chave] = item
         urls.add(url)
         total += 1
     if total:

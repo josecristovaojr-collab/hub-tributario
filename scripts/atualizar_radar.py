@@ -468,6 +468,20 @@ def validar(dados):
             datetime.strptime(item["movimentacao"], "%Y-%m-%d")
             if not item["casa"] or not item["situacao"] or not item["id"]:
                 raise ValueError("Dados da proposição incompletos")
+    for item in dados["normas"]:
+        chaves_relacao = set()
+        for relacao in item.get("relacoes", []):
+            tipo, destino = relacao.get("tipo"), relacao.get("destino")
+            chave = tipo, destino or relacao.get("url")
+            if (tipo not in {"altera", "regulamenta", "revoga", "retifica", "complementa", "aprova", "sucede", "remete", "noticia"}
+                    or chave in chaves_relacao
+                    or (destino and (destino not in ids or destino == item.get("id")))
+                    or (not destino and (not relacao.get("numero") or not url_valida(relacao.get("url"))))):
+                raise ValueError(f"Relação documental inválida: {item['numero']}")
+            chaves_relacao.add(chave)
+        for texto in item.get("textosOficiais", []):
+            if not texto.get("rotulo") or not url_valida(texto.get("url")):
+                raise ValueError(f"Texto oficial inválido: {item['numero']}")
     datetime.fromisoformat(dados["atualizadoEm"].replace("Z", "+00:00"))
 
 

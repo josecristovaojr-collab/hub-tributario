@@ -66,6 +66,30 @@ class RadarTest(unittest.TestCase):
                      url="https://iomat.mt.gov.br/decreto/42")
         self.assertEqual(acrescentar_normas([anterior], [outro]), 0)
 
+    def test_ato_tecnico_com_pacote_fica_na_especie_correta(self):
+        html = """<h4>ATO TÉCNICO CONJUNTO RFB/CGIBS Nº 14, DE 3 DE DEZEMBRO DE 2026</h4>
+        <p><a href="/upload/arquivos/ato.pdf">Íntegra</a></p>
+        <p>Dispõe sobre aprovação de documentação técnica.</p>
+        <p><a href="/upload/arquivos/notas.zip">Notas aprovadas</a></p>"""
+        ato, = atos_cgibs(html, "https://www.cgibs.gov.br/atos-tecnicos-conjuntos")
+        self.assertEqual(ato["tipo"], "Ato Técnico Conjunto")
+        self.assertEqual(ato["relacoes"][0]["url"], "https://www.cgibs.gov.br/upload/arquivos/notas.zip")
+
+    def test_alteracao_explicita_acrescenta_relacao_sem_duplicar_a_norma(self):
+        html = """<h4>RESOLUÇÃO CGIBS Nº 6, DE 30 DE ABRIL DE 2026</h4>
+        <p><a href="/upload/arquivos/6.pdf">Íntegra</a></p><p>Regulamenta o IBS.</p>
+        <h4>RESOLUÇÃO CGIBS Nº 23, DE 2 DE DEZEMBRO DE 2026</h4>
+        <p><a href="/upload/arquivos/23.pdf">Íntegra</a></p>
+        <p>Altera a Resolução CGIBS nº 6, de 30 de abril de 2026.</p>"""
+        base, modificadora = atos_cgibs(html, "https://www.cgibs.gov.br/regulamentos")
+        anterior = dict(modificadora)
+        anterior.pop("relacoes")
+        acervo = [base, anterior]
+        self.assertEqual(acrescentar_normas(acervo, [modificadora]), 1)
+        self.assertEqual(acrescentar_normas(acervo, [modificadora]), 0)
+        self.assertEqual(len(acervo), 2)
+        self.assertEqual(anterior["relacoes"][0]["destino"], base["id"])
+
 
 if __name__ == "__main__":
     unittest.main()

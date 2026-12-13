@@ -568,6 +568,16 @@ window.radarLocal = {
       ]
     },
     {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-sufis-cgibs-diretoria-executiva:2026:15",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA nº 15/2026",
+      "data": "2026-12-09",
+      "assunto": "Dispõe sobre a aprovação pela Secretaria Especial da Receita Federal do Brasil – RFB e pelo Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS da documentação técnica da Nota Fiscal de Serviço Eletrônica - NFS-e.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
       "id": "nfse:orientacao:2026:releases-009",
       "tipo": "Orientações Oficiais",
       "numero": "Implantação das releases 1, 2 e 3 da NT 009",
@@ -578,24 +588,54 @@ window.radarLocal = {
       "situacao": "Orientação operacional."
     },
     {
-      "id": "cgibs:ato-conjunto:2026:10",
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:10",
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 10/2026",
       "data": "2026-12-04",
-      "assunto": "Trata da postergação do recolhimento de IBS e CBS nas remessas internacionais sujeitas ao Regime de Tributação Simplificada.",
+      "assunto": "Dispõe sobre a postergação do pagamento da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS devidos na importação de bens materiais em remessas internacionais em que seja aplicado o Regime de Tributação Simplificada – RTS.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202612/08111234-ato-conjunto-rfb-cgibs-10-4-12-dou-261208-111217.pdf",
-      "situacao": "Publicado no CGIBS em 08/12/2026."
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-sufis-cgibs-diretoria-executiva:2026:14",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA nº 14/2026",
+      "data": "2026-12-03",
+      "assunto": "Dispõe sobre a aprovação da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica dos documentos fiscais que especifica.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "aprova",
+          "destino": "nfe:nota-tecnica:2025:002",
+          "descricao": "Aprova a versão 1.60 da NT 2025.002."
+        },
+        {
+          "tipo": "aprova",
+          "numero": "Acesse as NTS do Ato Tecnico Conjunto 14 2026 CGIBS (.zip 5,91 MBytes)",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073729-acesse-as-nts-do-ato-tecnico-conjunto-14-2026-cgibs.zip",
+          "descricao": "Pacote técnico disponibilizado no catálogo oficial."
+        }
+      ]
     },
     {
       "id": "cgibs:resolucao:2026:23",
       "tipo": "Resolução",
       "numero": "CGIBS nº 23/2026",
       "data": "2026-12-02",
-      "assunto": "Altera o Regulamento do IBS, incluindo disposições sobre documentos fiscais eletrônicos e DeRE.",
+      "assunto": "Altera a Resolução CGIBS nº 6, de 30 de abril de 2026, que regulamenta o Imposto sobre Bens e Serviços (IBS) e dá outras providências.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
-      "situacao": "Publicada, com regras próprias de produção de efeitos."
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "altera",
+          "destino": "cgibs:resolucao:2026:6",
+          "descricao": "Altera dispositivos do Regulamento do IBS."
+        }
+      ]
     },
     {
       "id": "federal:decreto:2026:13194",
@@ -605,7 +645,14 @@ window.radarLocal = {
       "assunto": "Altera o Decreto nº 12.955/2026, que regulamenta a CBS, incluindo ajustes de apuração e créditos.",
       "fonte": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
-      "situacao": "Publicado, com regras próprias de produção de efeitos."
+      "situacao": "Publicado, com regras próprias de produção de efeitos.",
+      "relacoes": [
+        {
+          "tipo": "altera",
+          "destino": "federal:decreto:2026:12955",
+          "descricao": "Altera, inclui e revoga dispositivos, inclusive sobre serviços financeiros e programas de fidelidade."
+        }
+      ]
     },
     {
       "id": "nfse:nota-tecnica:009",
@@ -655,20 +702,29 @@ window.radarLocal = {
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 9/2026",
       "data": "2026-12-01",
-      "assunto": "Regulamenta o Programa Nacional de Conformidade Tributária para a transição do IBS e da CBS em 2027.",
+      "assunto": "Regulamenta o Programa Nacional de Conformidade Tributária – PNCT, aplicável ao período de transição do Imposto sobre Bens e Serviços – IBS e da Contribuição Social sobre Bens e Serviços – CBS no exercício de 2027, e estabelece diretrizes para prevenção de litígios, harmonização interpretativa, autorregularização e assistência técnica à conformidade fiscal.",
       "fonte": "CGIBS",
-      "url": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
-      "id": "cgibs:ato-conjunto:2026:9"
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:9",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
-      "id": "cgibs:ato-tecnico:2026:13",
-      "tipo": "Ato conjunto",
-      "numero": "Ato Técnico RFB/SUFIS/CGIBS nº 13/2026",
+      "id": "cgibs:ato-tecnico-conjunto:rfb-sufis-cgibs-diretoria-executiva:2026:13",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA nº 13/2026",
       "data": "2026-11-30",
-      "assunto": "Aprova versões das notas técnicas dos documentos fiscais eletrônicos e da documentação da DeRE.",
+      "assunto": "Dispõe sobre a aprovação, pela Secretaria Especial da Receita Federal do Brasil e pelo Comitê Gestor do Imposto sobre Bens e Serviços, da documentação técnica dos documentos fiscais eletrônicos que especifica.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
-      "situacao": "Publicado. Datas de implantação constam do ato e das notas técnicas."
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "aprova",
+          "numero": "Acesse as NTS do Ato Tecnico Conjunto 13 2026 CGIBS RFB DFes NFSe (.zip 8,91 MBytes)",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/03140428-acesse-as-nts-do-ato-tecnico-conjunto-13-2026-cgibs-rfb-dfes-nfse.zip",
+          "descricao": "Pacote técnico disponibilizado no catálogo oficial."
+        }
+      ]
     },
     {
       "id": "federal:lc:2026:239",
@@ -691,24 +747,84 @@ window.radarLocal = {
       "situacao": "Publicada."
     },
     {
-      "id": "cgibs:ato-conjunto:2026:8",
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:8",
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 8/2026",
       "data": "2026-11-13",
-      "assunto": "Dispensa temporariamente a inscrição no CNPJ de produtores rurais pessoas físicas e transportadores autônomos de carga não contribuintes do IBS e da CBS.",
+      "assunto": "Dispõe sobre a dispensa temporária da obrigatoriedade de inscrição no cadastro com identificação única, mediante inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ, para o produtor rural pessoa física e para o transportador autônomo de carga, não contribuintes do Imposto sobre Bens e Serviços – IBS e da Contribuição Social sobre Bens e Serviços – CBS.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf",
-      "situacao": "Publicado. Dispensa prevista de 01/01/2027 a 31/12/2028."
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
-      "id": "cgibs:ato-conjunto:2026:7",
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:7",
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 7/2026",
       "data": "2026-11-11",
-      "assunto": "Altera o Ato Conjunto nº 4/2026 sobre o início da obrigatoriedade dos documentos fiscais eletrônicos do IBS e da CBS.",
+      "assunto": "Altera o Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026, que estabelece as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos de que trata o art. 112 dos regulamentos do Imposto sobre Bens e Serviços – IBS e da Contribuição Social sobre Bens e Serviços – CBS.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf",
-      "situacao": "Publicado no CGIBS em 13/11/2026."
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "altera",
+          "destino": "cgibs:ato-conjunto:rfb-cgibs:2026:4",
+          "descricao": "Altera o calendário de obrigatoriedade dos documentos fiscais eletrônicos."
+        }
+      ]
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-suana-cgibs-diretoria-executiva:2026:11",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/SUANA/CGIBS/DIRETORIA-EXECUTIVA nº 11/2026",
+      "data": "2026-11-10",
+      "assunto": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil e do Comitê Gestor do Imposto sobre Bens e Serviços da documentação técnica da Declaração Única de Importação.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/12145422-ato-tecnico-conjunto-11-duimp.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "remete",
+          "destino": "rfb:manual:2026:duimp-rtc",
+          "descricao": "Manual relacionado ao preenchimento da Duimp."
+        }
+      ]
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-suana-cgibs-diretoria-executiva:2026:12",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/SUANA/CGIBS/DIRETORIA-EXECUTIVA nº 12/2026",
+      "data": "2026-11-10",
+      "assunto": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil e do Comitê Gestor do Imposto sobre Bens e Serviços da documentação técnica da Declaração de Importação de Remessa.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/12154837-ato-tecnico-conjunto-12-dir.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "federal:mp:2026:1399",
+      "tipo": "Medida Provisória",
+      "numero": "MP nº 1.399/2026",
+      "data": "2026-11-04",
+      "assunto": "Estabelece alíquotas e normas complementares do Imposto Seletivo para o ano-calendário de 2027, em regime de implementação gradual.",
+      "fonte": "Câmara dos Deputados",
+      "url": "https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1399-4-novembro-2026-800091-norma-pe.html",
+      "relacoes": [
+        {
+          "tipo": "complementa",
+          "destino": "federal:lei-complementar:2025:214",
+          "descricao": "Norma complementar indicada no catálogo legislativo da Câmara."
+        }
+      ]
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-sufis-cgibs-diretoria-executiva:2026:10",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA nº 10/2026",
+      "data": "2026-10-29",
+      "assunto": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica dos documentos fiscais que especifica.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202610/30102301-atc-10-vf-assinado-assinado-261030-102245.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
       "id": "mt:decreto:2026:2305",
@@ -721,6 +837,32 @@ window.radarLocal = {
       "ambito": "mt",
       "tema": "Regimes especiais",
       "situacao": "Vigente desde a publicação em edição extra de 28/10/2026."
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-cgibs:2026:9",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/CGIBS nº 9/2026",
+      "data": "2026-10-20",
+      "assunto": "Dispõe sobre os trabalhos conjuntos da Secretaria Especial da Receita Federal do Brasil (RFB) e da Diretoria Executiva do Comitê de Gestor do Imposto sobre Bens e Serviços (CGIBS), destinados à implementação da reforma tributária sobre o consumo.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202610/26090508-20261019-atc-rfb-cgibs-nba-9-2026-assinado-29-as-261026-090221.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "federal:decreto:2026:13133",
+      "tipo": "Decreto",
+      "numero": "Decreto nº 13.133/2026",
+      "data": "2026-10-09",
+      "assunto": "Delega ao Ministro da Fazenda a divulgação de alíquotas da CBS sobre combustíveis e altera seu regulamento.",
+      "fonte": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13133.htm",
+      "relacoes": [
+        {
+          "tipo": "altera",
+          "destino": "federal:decreto:2026:12955",
+          "descricao": "Altera o art. 471, III, e o art. 476. Revoga o art. 477."
+        }
+      ]
     },
     {
       "id": "cgibs:comunicado:2026:dere",
@@ -743,24 +885,189 @@ window.radarLocal = {
       "situacao": "Publicada no DOU em 05/10/2026, conforme o CGIBS."
     },
     {
-      "id": "cgibs:ato-conjunto:2026:5",
+      "id": "cgibs:ato-tecnico-conjunto:rfb-cgibs:2026:8",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/CGIBS nº 8/2026",
+      "data": "2026-09-29",
+      "assunto": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica dos documentos fiscais que especifica.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202610/01120217-nfe-nfc-cte-notas-faturas-e-demais-atc-rfb-sufis-cgibs-diretoria-executiva-n-8-de-29-de-setembro-de-2026.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-cgibs:2026:6",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/CGIBS nº 6/2026",
+      "data": "2026-09-28",
+      "assunto": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil – RFB e do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS da documentação técnica da Declaração de Regimes Específicos – DeRE.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202610/01120219-dere-atc-rfb-sufis-cgibs-diretoria-executiva-n-6-de-28-de-setembro-de-2026.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-cgibs:2026:7",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/CGIBS nº 7/2026",
+      "data": "2026-09-28",
+      "assunto": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil – RFB e do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS da documentação técnica dos documentos fiscais que especifica.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202610/01120218-nfse-e-nfsevia-atc-rfb-sufis-cgibs-diretoria-executiva-n-7-de-28-de-setembro-de-2026.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "aprova",
+          "destino": "nfse:nota-tecnica:009",
+          "descricao": "Aprova a versão 1.01 da NT 009."
+        }
+      ]
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-cgibs:2026:5",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/CGIBS nº 5/2026",
+      "data": "2026-09-22",
+      "assunto": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica que especifica referente a procedimentos e padrões operacionais aplicáveis à Plataforma Pública do Split Payment.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/24094106-ato-tecnico-conjunto-5-rfb-cgibs-assinado-assinado.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-cgibs:2026:3",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/CGIBS nº 3/2026",
+      "data": "2026-09-02",
+      "assunto": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica da Declaração de Regimes Específicos - DeRE.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/04223716-ato-tecnico-conjunto-n-3-dere.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:6",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 6/2026",
+      "data": "2026-08-28",
+      "assunto": "Dispõe sobre a dispensa da obrigatoriedade de inscrição no cadastro com identificação única, mediante inscrição no Cadastro Nacional de Pessoas Jurídicas – CNPJ, e de emissão dos documentos fiscais de que tratam os Regulamentos da Contribuição sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202608/28193542-ade-rfb-cgibs-n-6-28-8-2026-com-paragrafo-unico-assinado.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-cgibs:2026:4",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/CGIBS nº 4/2026",
+      "data": "2026-08-28",
+      "assunto": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica que especifica referente a procedimentos e padrões operacionais aplicáveis à Plataforma Pública do Split Payment.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/08090150-minuta-ato-tecnico-conjunto-nba-4-split-assinado-assinado-assinado-1.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "federal:lei-complementar:2026:235",
+      "tipo": "Lei Complementar",
+      "numero": "LC nº 235/2026",
+      "data": "2026-08-27",
+      "assunto": "Altera a LC 214/2025 e dispõe sobre medidas relativas a combustíveis, etanol e fertilizantes.",
+      "fonte": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm",
+      "relacoes": [
+        {
+          "tipo": "altera",
+          "destino": "federal:lei-complementar:2025:214",
+          "descricao": "Art. 6º dá nova redação ao art. 82, § 11, I, e acrescenta o § 12 ao art. 174. O art. 5º, § 7º, remete separadamente ao art. 378, III."
+        }
+      ]
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-cgibs:2026:2",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/CGIBS nº 2/2026",
+      "data": "2026-08-21",
+      "assunto": "Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica dos documentos fiscais que especifica.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202608/24185346-20260821-ato-tecnico-conjunto-n-2-assinado-cgibs.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "rfb:manual:2026:duimp-rtc",
+      "tipo": "Cartilhas e Manuais",
+      "numero": "Manual da Duimp · Reforma Tributária do Consumo",
+      "data": "2026-08-19",
+      "assunto": "Orienta o preenchimento dos campos de IBS e CBS e a comprovação dos valores declarados na Duimp.",
+      "fonte": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/sistemas/duimp/rtc/reforma-tributaria-do-consumo"
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:5",
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 5/2026",
       "data": "2026-08-12",
       "assunto": "Regulamenta o Programa Nacional de Conformidade Tributária no ano de 2026.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202608/13065932-ato-conjunto-rfb-cgibs-n-c2-ba-5-2026-regulamenta-o-programa-nacional-de-conformidade-tributaria-docx-assinado.pdf",
-      "situacao": "Publicado no CGIBS em 13/08/2026."
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
-      "id": "cgibs:ato-conjunto:2026:4",
+      "id": "cgibs:ato-tecnico-conjunto:rfb-cgibs:2026:1",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/CGIBS nº 1/2026",
+      "data": "2026-07-31",
+      "assunto": "Dispõe sobre a aprovação conjunta do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e da Secretaria Especial da Receita Federal do Brasil (RFB) da documentação técnica dos documentos fiscais que especifica e ratifica a documentação técnica anteriormente disponibilizada, conforme especifica.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202608/01153321-am-ato-tecnico-conjunto-rfb-e-cgibs-ratificacao-nts-dfes-revisao-assinado.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:4",
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 4/2026",
       "data": "2026-07-30",
-      "assunto": "Estabelece cronograma de obrigatoriedade de emissão dos documentos fiscais eletrônicos do IBS e da CBS.",
+      "assunto": "Estabelece as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos de que trata o art. 112 dos regulamentos do Imposto sobre Bens e Serviços - IBS e da Contribuição sobre Bens e Serviços - CBS e dá outras providências.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf",
-      "situacao": "Publicado. Alterado pelo Ato Conjunto nº 7/2026."
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:resolucao:2026:13",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 13/2026",
+      "data": "2026-07-22",
+      "assunto": "Altera o Regulamenta o Imposto sobre Bens e Serviços (IBS) e dá outras providências.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/22121010-resolucao-cgibs-n-13-de-22-de-julho-de-2026.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "altera",
+          "destino": "cgibs:resolucao:2026:6",
+          "descricao": "Altera dispositivos do Regulamento do IBS."
+        }
+      ]
+    },
+    {
+      "id": "federal:decreto:2026:13075",
+      "tipo": "Decreto",
+      "numero": "Decreto nº 13.075/2026",
+      "data": "2026-07-21",
+      "assunto": "Altera o Regulamento da CBS quanto ao cadastro, à emissão fiscal e à produção de efeitos.",
+      "fonte": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13075.htm",
+      "relacoes": [
+        {
+          "tipo": "altera",
+          "destino": "federal:decreto:2026:12955",
+          "descricao": "Altera os arts. 105, 115 e 619 do Regulamento da CBS."
+        }
+      ]
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:3",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 3/2026",
+      "data": "2026-06-19",
+      "assunto": "Dispõe sobre a autorização conjunta do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e da Secretaria Especial da Receita Federal do Brasil (RFB) para publicação na Internet, em domínios públicos próprios do CGIBS e da RFB, da documentação técnica da Declaração de Regimes Específicos (DeRE), e ratifica suas versões preliminares.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202606/22083423-ato-conjunto-nro-3-dere.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
       "id": "mf:comunicado:2026:split-payment",
@@ -773,13 +1080,40 @@ window.radarLocal = {
       "situacao": "Orientação oficial."
     },
     {
+      "id": "cgibs:manual:2026:split",
+      "tipo": "Cartilhas e Manuais",
+      "numero": "Manual de Integração da Plataforma Pública de Split Payment",
+      "data": "2026-06-03",
+      "assunto": "Descreve a integração com a plataforma pública de Split Payment.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202606/03153733-manual-de-integracao-plataforma-publica-de-split-payment-v1.pdf"
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:2",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 2/2026",
+      "data": "2026-05-27",
+      "assunto": "Dispõe sobre a autorização conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comité Gestor do Imposto sobre Bens e Servigos (CGIBS) para publicagdo na Internet, em dominios publicos préprios da RFB e do CGIBS, do Manual de Integragdo e do Swagger da solugdo para a Plataforma Publica do Split Payment.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202606/03111600-ato-conjunto-rfb-e-cibs-2827-05-29-assinado.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
       "tipo": "Resolução",
       "numero": "CGIBS nº 6/2026",
       "data": "2026-04-30",
-      "assunto": "Aprova o Regulamento do Imposto sobre Bens e Serviços (IBS).",
+      "assunto": "Regulamenta o Imposto sobre Bens e Serviços (IBS) e dá outras providências.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf",
-      "id": "cgibs:resolucao:2026:6"
+      "id": "cgibs:resolucao:2026:6",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "regulamenta",
+          "destino": "federal:lei-complementar:2025:214",
+          "descricao": "Regulamenta o IBS."
+        }
+      ]
     },
     {
       "id": "svrs:cte:nota-tecnica:2025:001",
@@ -792,13 +1126,42 @@ window.radarLocal = {
       "situacao": "Documento técnico · versão 1.14b no catálogo oficial."
     },
     {
+      "id": "cgibs:portaria-conjunta:mf-cgibs:2026:7",
+      "tipo": "Portaria",
+      "numero": "MF/CGIBS nº 7/2026",
+      "data": "2026-04-30",
+      "assunto": "Formaliza o reconhecimento das disposições comuns à CBS e ao IBS nos respectivos regulamentos.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202604/30094136-sei-mgi-60959979-portaria-conjunta.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "complementa",
+          "destino": "federal:decreto:2026:12955",
+          "descricao": "Reconhece as disposições comuns aos regulamentos do IBS e da CBS."
+        },
+        {
+          "tipo": "complementa",
+          "destino": "cgibs:resolucao:2026:6",
+          "descricao": "Reconhece as disposições comuns aos regulamentos do IBS e da CBS."
+        }
+      ]
+    },
+    {
       "tipo": "Decreto",
       "numero": "Decreto nº 12.955/2026",
       "data": "2026-04-29",
       "assunto": "Regulamenta a Contribuição Social sobre Bens e Serviços (CBS).",
       "fonte": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
-      "id": "federal:decreto:2026:12955"
+      "id": "federal:decreto:2026:12955",
+      "relacoes": [
+        {
+          "tipo": "regulamenta",
+          "destino": "federal:lei-complementar:2025:214",
+          "descricao": "Regulamenta a CBS."
+        }
+      ]
     },
     {
       "id": "svrs:cte:nota-tecnica:2026:001",
@@ -811,22 +1174,47 @@ window.radarLocal = {
       "situacao": "Documento técnico · versão 1.01 no catálogo oficial."
     },
     {
+      "id": "cgibs:cartilha:2026:apuracao-ibs-2",
+      "tipo": "Cartilhas e Manuais",
+      "numero": "Cartilha Orientativa da Apuração do IBS · vol. 2",
+      "data": "2026-01-26",
+      "assunto": "Orienta o contribuinte na utilização do Sistema de Apuração Assistida do IBS.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202601/26155056-cartilha-apurac-a-o-do-ibs-vol-2-v1-00-20260105-docx.pdf",
+      "relacoes": [
+        {
+          "tipo": "noticia",
+          "numero": "Comunicado de lançamento da cartilha",
+          "data": "2026-01-26",
+          "url": "https://cgibs.gov.br/comite-gestor-do-ibs-lanca-cartilha-com-orientacoes-sobre-uso-do-sistema-de-apuracao-assistida-do-imposto-sobre-bens-e-servicos"
+        }
+      ]
+    },
+    {
       "tipo": "Lei complementar",
       "numero": "LC nº 227/2026",
       "data": "2026-01-13",
       "assunto": "Institui o CGIBS e disciplina o processo administrativo e a distribuição da arrecadação do IBS.",
       "fonte": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
-      "id": "federal:lei-complementar:2026:227"
+      "id": "federal:lei-complementar:2026:227",
+      "relacoes": [
+        {
+          "tipo": "altera",
+          "destino": "federal:lei-complementar:2025:214",
+          "descricao": "Altera dispositivos da LC 214/2025 e disciplina a administração do IBS."
+        }
+      ]
     },
     {
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 1/2025",
       "data": "2025-12-22",
-      "assunto": "Trata das obrigações acessórias para a apuração do IBS e da CBS em 2026.",
+      "assunto": "Dispõe sobre as obrigações acessórias exigíveis para o fornecimento de informações para apuração do Imposto sobre Bens e Serviços - IBS e da Contribuição sobre Bens e Serviços CBS no ano de 2026.",
       "fonte": "CGIBS",
-      "url": "https://cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf",
-      "id": "cgibs:ato-conjunto:2025:1"
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf",
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2025:1",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
       "id": "federal:lei:2025:15270",
@@ -860,13 +1248,41 @@ window.radarLocal = {
       "id": "rfb:portaria:2025:596"
     },
     {
+      "id": "rfb:portaria:2025:549",
+      "tipo": "Portaria",
+      "numero": "RFB nº 549/2025",
+      "data": "2025-06-13",
+      "assunto": "Institui o Piloto da Reforma Tributária do Consumo referente à CBS.",
+      "fonte": "Receita Federal",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-rfb-n-549-de-13-de-junho-de-2025-636745508"
+    },
+    {
       "tipo": "Lei complementar",
       "numero": "LC nº 214/2025",
       "data": "2025-01-16",
       "assunto": "Institui o IBS, a CBS e o Imposto Seletivo e define regras para a tributação do consumo.",
       "fonte": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm",
-      "id": "federal:lei-complementar:2025:214"
+      "id": "federal:lei-complementar:2025:214",
+      "textosOficiais": [
+        {
+          "rotulo": "Texto compilado",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm"
+        },
+        {
+          "rotulo": "Promulgação de partes vetadas",
+          "url": "https://legis.senado.leg.br/norma/40180341/publicacao/41101286"
+        }
+      ]
+    },
+    {
+      "id": "rfb:portaria:2024:501",
+      "tipo": "Portaria",
+      "numero": "RFB nº 501/2024",
+      "data": "2024-12-20",
+      "assunto": "Institui o Programa de Reforma Tributária do Consumo.",
+      "fonte": "Receita Federal",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-rfb-n-501-de-20-de-dezembro-de-2024-603881229"
     },
     {
       "id": "rfb:manual:cnpj-dv",
