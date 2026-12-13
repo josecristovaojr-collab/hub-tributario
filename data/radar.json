@@ -584,6 +584,79 @@
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11%2F12%2F2026&jornal=515&pagina=4"
     },
     {
+      "id": "inlabs:52603447",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 11/2026",
+      "data": "2026-12-11",
+      "assunto": "Dispõe sobre o procedimento específico para estimar o valor de mercado do bem imóvel na hipótese prevista nos arts. 375, § 2º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52603447",
+          "data": "2026-12-11",
+          "secao": "DO1",
+          "edicao": "233",
+          "pagina": "117",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11%2F12%2F2026&jornal=515&pagina=117"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11%2F12%2F2026&jornal=515&pagina=117"
+    },
+    {
+      "id": "inlabs:52603612",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "SRRF nº 02/2026",
+      "data": "2026-12-11",
+      "assunto": "Revoga o Ato Declaratório Executivo SRRF02 nº 4, de 24 de setembro de 2021.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 2ª Região Fiscal",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52603612",
+          "data": "2026-12-11",
+          "secao": "DO1",
+          "edicao": "233",
+          "pagina": "125",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11%2F12%2F2026&jornal=515&pagina=125"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11%2F12%2F2026&jornal=515&pagina=125"
+    },
+    {
+      "id": "inlabs:52602931",
+      "tipo": "Instrução Normativa",
+      "numero": "RFB nº 2355/2026",
+      "data": "2026-12-11",
+      "assunto": "Altera a Instrução Normativa RFB nº 2.055, de 6 de dezembro de 2021, que dispõe sobre restituição, compensação, ressarcimento e reembolso no âmbito da Secretaria Especial da Receita Federal do Brasil.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52602931",
+          "data": "2026-12-11",
+          "secao": "DO1E",
+          "edicao": "233-E",
+          "pagina": "15",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11%2F12%2F2026&jornal=612&pagina=15"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11%2F12%2F2026&jornal=612&pagina=15",
+      "relacoes": [
+        {
+          "tipo": "altera",
+          "destino": "rfb:in:2021:2055",
+          "descricao": "Vínculo indicado no texto publicado no DOU."
+        }
+      ]
+    },
+    {
       "id": "inlabs:52579625",
       "tipo": "Resolução",
       "numero": "DICOL/SUDAM nº 2042/2026",
@@ -692,6 +765,50 @@
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10%2F12%2F2026&jornal=529&pagina=11"
+    },
+    {
+      "id": "inlabs:52584068",
+      "tipo": "Portaria",
+      "numero": "GM/MPO nº 549/2026",
+      "data": "2026-12-10",
+      "assunto": "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Previdência Social; e da Defesa; de Transferências a Estados, Distrito Federal e Municípios; e de Operações Oficiais de Crédito, crédito suplementar no valor de R$ 7.653.958.715,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Planejamento e Orçamento/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52584068",
+          "data": "2026-12-10",
+          "secao": "DO1",
+          "edicao": "232",
+          "pagina": "124",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10%2F12%2F2026&jornal=515&pagina=124"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10%2F12%2F2026&jornal=515&pagina=124"
+    },
+    {
+      "id": "inlabs:52608962",
+      "tipo": "Medida Provisória",
+      "numero": "Medida Provisória nº 1407/2026",
+      "data": "2026-12-10",
+      "assunto": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para ampliar a participação das entidades esportivas no produto da arrecadação da loteria de prognósticos numéricos e destinar parcela dessa arrecadação à Agência Brasileira de Promoção Internacional do Turismo.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Atos do Poder Executivo",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52608962",
+          "data": "2026-12-10",
+          "secao": "DO1E",
+          "edicao": "232-B",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10%2F12%2F2026&jornal=601&pagina=1"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10%2F12%2F2026&jornal=601&pagina=1"
     },
     {
       "id": "nfe:nota-tecnica:2025:002",
@@ -814,6 +931,50 @@
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=515&pagina=113"
     },
     {
+      "id": "inlabs:52561248",
+      "tipo": "Portaria",
+      "numero": "SRRF nº 08/2026",
+      "data": "2026-12-09",
+      "assunto": "Disciplina o atendimento pelo Chat RFB na 8ª Região Fiscal e a composição dos integrantes da equipe, nos termos das Portarias RFB nº 90/2021 e 91/2021",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52561248",
+          "data": "2026-12-09",
+          "secao": "DO1",
+          "edicao": "231",
+          "pagina": "113",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=515&pagina=113"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=515&pagina=113"
+    },
+    {
+      "id": "inlabs:52560882",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 686/2026",
+      "data": "2026-12-09",
+      "assunto": "PORTARIA Nº 686 SVP/11, DE 17 DE NOVEMBRO DE 2026 O COMANDANTE DA 11ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pela Portaria nº 458-DGP/C Ex, de 10 de agosto de 2023, tendo em vista o cumprimento proferido nos autos do Processo Judicial nº 1000026-90.8017.4.01.3501, junto ao Juízo da Vara Federal Cível e Criminal da Seção Judiciária de Luziânia - GO, resolve: RETIFICAR a Portaria nº 7 - SSIP 11, de 8 de janeiro de 2021, publicada no Diário Oficial da União, Edição nº 8, em 13 de janeiro de 2021, referente a reforma judicial do Sd JANDERSON BARROS RODRIGUES, para a forma transcrita abaixo: Onde se lê: REFORMAR provisoriamente, a contar de 11 de setembro de 2020, JANDERSON BARROS RODRIGUES (CPF: 0*6.***.***-96), na graduação de Soldado, com proventos integrais com base n",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52560882",
+          "data": "2026-12-09",
+          "secao": "DO2",
+          "edicao": "231",
+          "pagina": "9",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=529&pagina=9"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=529&pagina=9"
+    },
+    {
       "id": "nfse:orientacao:2026:releases-009",
       "tipo": "Orientações Oficiais",
       "numero": "Implantação das releases 1, 2 e 3 da NT 009",
@@ -888,6 +1049,50 @@
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08%2F12%2F2026&jornal=515&pagina=95"
+    },
+    {
+      "id": "inlabs:52542095",
+      "tipo": "Instrução Normativa",
+      "numero": "ITI nº 40/2026",
+      "data": "2026-12-08",
+      "assunto": "Aprova o documento Atribuição de OID na ICP-Brasil - DOC-ICP-04.01.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Presidência da República/Casa Civil/Comitê Gestor da Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52542095",
+          "data": "2026-12-08",
+          "secao": "DO1",
+          "edicao": "230",
+          "pagina": "11",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08%2F12%2F2026&jornal=515&pagina=11"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08%2F12%2F2026&jornal=515&pagina=11"
+    },
+    {
+      "id": "inlabs:52556481",
+      "tipo": "Lei Complementar",
+      "numero": "Lei Complementar nº 241/2026",
+      "data": "2026-12-08",
+      "assunto": "Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Atos do Poder Legislativo",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52556481",
+          "data": "2026-12-08",
+          "secao": "DO1",
+          "edicao": "230",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08%2F12%2F2026&jornal=515&pagina=1"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08%2F12%2F2026&jornal=515&pagina=1"
     },
     {
       "id": "inlabs:52514363",
@@ -989,6 +1194,50 @@
       "dou": [
         {
           "id": "52525644",
+          "data": "2026-12-07",
+          "secao": "DO1E",
+          "edicao": "229-A",
+          "pagina": "18",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07%2F12%2F2026&jornal=600&pagina=18"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07%2F12%2F2026&jornal=600&pagina=18"
+    },
+    {
+      "id": "inlabs:52534286",
+      "tipo": "Lei Complementar",
+      "numero": "Lei Complementar nº 240/2026",
+      "data": "2026-12-07",
+      "assunto": "Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações (Fust), e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Atos do Poder Legislativo",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52534286",
+          "data": "2026-12-07",
+          "secao": "DO1",
+          "edicao": "229",
+          "pagina": "5",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07%2F12%2F2026&jornal=515&pagina=5"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07%2F12%2F2026&jornal=515&pagina=5"
+    },
+    {
+      "id": "inlabs:52526486",
+      "tipo": "Instrução Normativa",
+      "numero": "RFB nº 2353/2026",
+      "data": "2026-12-07",
+      "assunto": "Substitui o Anexo Único da Instrução Normativa RFB nº 2.198, de 17 de junho de 2024, que dispõe sobre a apresentação da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária - Dirbi.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52526486",
           "data": "2026-12-07",
           "secao": "DO1E",
           "edicao": "229-A",
@@ -1118,6 +1367,50 @@
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04%2F12%2F2026&jornal=529&pagina=9"
     },
     {
+      "id": "inlabs:52492211",
+      "tipo": "Resolução",
+      "numero": "CGF nº 186/2026",
+      "data": "2026-12-04",
+      "assunto": "Altera o Regulamento de Arrecadação das Contribuições para o Funttel, aprovado pela Resolução CGF nº 170, de 2 outubro de 2024.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério das Comunicações/Conselho Gestor do Fundo para o Desenvolvimento Tecnológico das Telecomunicações",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52492211",
+          "data": "2026-12-04",
+          "secao": "DO1E",
+          "edicao": "228-B",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04%2F12%2F2026&jornal=601&pagina=1"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04%2F12%2F2026&jornal=601&pagina=1"
+    },
+    {
+      "id": "inlabs:52507847",
+      "tipo": "Portaria",
+      "numero": "RFB nº 767/2026",
+      "data": "2026-12-04",
+      "assunto": "Altera a Portaria RFB nº 555, de 1º de julho de 2025, que dispõe sobre transação de créditos tributários em contencioso administrativo fiscal sob gestão da Secretaria Especial da Receita Federal do Brasil.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52507847",
+          "data": "2026-12-04",
+          "secao": "DO1E",
+          "edicao": "228-B",
+          "pagina": "12",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04%2F12%2F2026&jornal=601&pagina=12"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04%2F12%2F2026&jornal=601&pagina=12"
+    },
+    {
       "id": "cgibs:ato-tecnico-conjunto:rfb-sufis-cgibs-diretoria-executiva:2026:14",
       "tipo": "Ato Técnico Conjunto",
       "numero": "RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA nº 14/2026",
@@ -1203,6 +1496,94 @@
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03%2F12%2F2026&jornal=515&pagina=148"
+    },
+    {
+      "id": "inlabs:52471569",
+      "tipo": "Resolução",
+      "numero": "GECEX nº 995/2026",
+      "data": "2026-12-03",
+      "assunto": "Prorroga, por um ano, em razão de interesse público, a suspensão da exigibilidade do direito antidumping definitivo aplicado às importações brasileiras de luvas para procedimentos não cirúrgicos, originárias da China, Malásia e Tailândia.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52471569",
+          "data": "2026-12-03",
+          "secao": "DO1",
+          "edicao": "227",
+          "pagina": "8",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03%2F12%2F2026&jornal=515&pagina=8"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03%2F12%2F2026&jornal=515&pagina=8"
+    },
+    {
+      "id": "inlabs:52471575",
+      "tipo": "Resolução",
+      "numero": "GECEX nº 996/2026",
+      "data": "2026-12-03",
+      "assunto": "Altera os Anexos V e VI da Resolução Gecex nº 272, de 19 de novembro de 2021, para fins de inclusão de produtos na Lista de Exceções à Tarifa Externa Comum e na Lista de Exceções de Bens de Informática e Telecomunicações e Bens de Capital.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52471575",
+          "data": "2026-12-03",
+          "secao": "DO1",
+          "edicao": "227",
+          "pagina": "10",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03%2F12%2F2026&jornal=515&pagina=10"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03%2F12%2F2026&jornal=515&pagina=10"
+    },
+    {
+      "id": "inlabs:52474290",
+      "tipo": "Portaria",
+      "numero": "ALF/GRU nº 108/2026",
+      "data": "2026-12-03",
+      "assunto": "Disciplina as condicionantes operacionais, os limites de recepção de cargas de importação, as obrigações de prestação de informações gerenciais pelo depositário e a transmissão e a fidedignidade dos pré-alertas pelas empresas de transporte aéreo no âmbito do recinto alfandegado de código 8.91.11.01.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52474290",
+          "data": "2026-12-03",
+          "secao": "DO1",
+          "edicao": "227",
+          "pagina": "147",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03%2F12%2F2026&jornal=515&pagina=147"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03%2F12%2F2026&jornal=515&pagina=147"
+    },
+    {
+      "id": "inlabs:52485935",
+      "tipo": "Decreto",
+      "numero": "Decreto nº 13195/2026",
+      "data": "2026-12-03",
+      "assunto": "Altera o Decreto nº 6.641, de 10 de novembro de 2008, que regulamenta as atribuições da Carreira de Auditoria da Receita Federal do Brasil, composta pelos cargos de nível superior de Auditor-Fiscal da Receita Federal do Brasil e de Analista-Tributário da Receita Federal do Brasil, conforme previsão contida no § 3º do art. 6º da Lei nº 10.593, de 6 de dezembro de 2002.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Atos do Poder Executivo",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52485935",
+          "data": "2026-12-03",
+          "secao": "DO1",
+          "edicao": "227",
+          "pagina": "2",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03%2F12%2F2026&jornal=515&pagina=2"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03%2F12%2F2026&jornal=515&pagina=2"
     },
     {
       "id": "cgibs:resolucao:2026:23",
@@ -1452,6 +1833,60 @@
       ]
     },
     {
+      "id": "cgibs:resolucao:2026:24",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 24/2026",
+      "data": "2026-12-02",
+      "assunto": "Dispõe sobre o procedimento das licitações e contratações do Comitê Gestor do Imposto sobre Bens e Serviços, autoriza a delegação de competência para a ordenação de despesas, e dá outras providências.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165955-resolucao-cgibs-n-24-2026.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "inlabs:52448080",
+      "tipo": "Resolução",
+      "numero": "Resolução nº 988/2026",
+      "data": "2026-12-02",
+      "assunto": "1107. Dessa forma, conclui-se que, embora as importações das demais origens tenham constituído fator concorrencial presente no mercado brasileiro, seu reduzido grau de penetração e sua evolução relativamente estável ao longo do período analisado indicam que não possuem relevância suficiente para explicar, por si sós, o dano observado, de modo que os efeitos delas decorrentes não podem ser confundidos com os efeitos causados pelas importações objeto da investigação. Assim, não se atribui às importações das demais origens o dano causado à indústria doméstica, mantendo-se íntegro o nexo de causalidade entre as importações investigadas e o dano apurado. 7.2.2 Do impacto de eventuais processos de liberalização das importações sobre os preços domésticos 1108. Conforme detalhado no item 2.1.1. de",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52448080",
+          "data": "2026-12-02",
+          "secao": "DO1",
+          "edicao": "226",
+          "pagina": "52",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02%2F12%2F2026&jornal=515&pagina=52"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02%2F12%2F2026&jornal=515&pagina=52"
+    },
+    {
+      "id": "inlabs:52443261",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 605/2026",
+      "data": "2026-12-02",
+      "assunto": "PORTARIA Nº 605 SVP/11, DE 19 DE OUTUBRO DE 2026 O COMANDANTE DA 11ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pelo Chefe do Departamento-Geral do Pessoal, por meio da Portaria nº 458-DGP/C Ex, de 10 de agosto de 2023, e de acordo com o art. 7º do Decreto nº 10.750, de 19 de julho de 2021, e tendo em vista o cumprimento de decisão judicial proferida nos autos do Processo nº.0003177-60.1998.4.01.3400, tramitado perante a 13ª Vara Federal Cível da SJDF, resolve: REFORMAR DEFINITIVAMENTE O Sd ARIVELTO RICARDO DOS SANTOS (Idt 112250287-3), com proventos integrais correspondentes a graduação que possuía na ativa (soldado), a contar de 06 de janeiro de 1997, com fundamento nos artigos Art 104, inciso II do Art 106, Inciso V do Art 108 e Art 109 da Lei nº 6.880, todos da Lei n",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52443261",
+          "data": "2026-12-02",
+          "secao": "DO2",
+          "edicao": "226",
+          "pagina": "10",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02%2F12%2F2026&jornal=529&pagina=10"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02%2F12%2F2026&jornal=529&pagina=10"
+    },
+    {
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 9/2026",
       "data": "2026-12-01",
@@ -1559,6 +1994,28 @@
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01%2F12%2F2026&jornal=529&pagina=40"
+    },
+    {
+      "id": "inlabs:52416256",
+      "tipo": "Portaria",
+      "numero": "SNTEP/MME nº 3269/2026",
+      "data": "2026-12-01",
+      "assunto": "Portaria SNTEP/MME Nº 3.269, DE 27 DE novembro DE 2026 A SECRETÁRIA NACIONAL DE TRANSIÇÃO ENERGÉTICA E PLANEJAMENTO DO MINISTÉRIO DE MINAS E ENERGIA, no uso da competência que lhe foi delegada pelo art. 1º, inciso III, da Portaria GM/MME nº 692, de 5 de outubro de 2022, tendo em vista o disposto nos arts. 3º-A, inciso II, e 26, inciso III, da Lei nº 9.427, de 26 de dezembro de 1996, no art. 21, § 2º, do Decreto nº 7.246, de 28 de julho de 2010, na Portaria GM/MME nº 596, de 19 de outubro de 2011, na Portaria Normativa GM/MME nº 87, de 30 de outubro de 2024 e no Processo nº 48340.005203/2026-13, resolve: Art. 1º Fica autorizada a Nova Energia Comercializadora S.A., CNPJ nº 11.182.210/0001-64, a importar energia elétrica objeto de Contrato de Comercialização de Energia no Ambiente de Contrat",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52416256",
+          "data": "2026-12-01",
+          "secao": "DO1",
+          "edicao": "225",
+          "pagina": "150",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01%2F12%2F2026&jornal=515&pagina=150"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01%2F12%2F2026&jornal=515&pagina=150"
     },
     {
       "id": "cgibs:ato-tecnico-conjunto:rfb-sufis-cgibs-diretoria-executiva:2026:13",
@@ -1716,6 +2173,48 @@
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F11%2F2026&jornal=515&pagina=50"
     },
     {
+      "id": "cgibs:resolucao:2026:21",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 21/2026",
+      "data": "2026-11-30",
+      "assunto": "Altera o Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, institui a Comissão de Ética, estabelece regras provisórias para seu funcionamento e define sua missão inaugural.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/30153546-resolucao-21-2026-cgibs-comissao-de-etica.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:resolucao:2026:22",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 22/2026",
+      "data": "2026-11-30",
+      "assunto": "Dispõe, em caráter provisório, sobre a competência para autorização de alterações orçamentárias e abertura de créditos suplementares no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, e disciplina os procedimentos de formalização, execução e publicidade dos respectivos atos, enquanto não aprovado o Regimento Estrutural Interno.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/30153545-resolucao-22-2026-cgibs-alteracoes-orcamentarias-v2.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "inlabs:52396666",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "CORAT nº 95/2026",
+      "data": "2026-11-30",
+      "assunto": "Divulga a Agenda Tributária do mês de dezembro de 2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Arrecadação, Cadastros e Atendimento/Coordenação-Geral de Administração do Crédito Tributário",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52396666",
+          "data": "2026-11-30",
+          "secao": "DO1",
+          "edicao": "224",
+          "pagina": "51",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F11%2F2026&jornal=515&pagina=51"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F11%2F2026&jornal=515&pagina=51"
+    },
+    {
       "id": "federal:lc:2026:239",
       "tipo": "Lei complementar",
       "numero": "LC nº 239/2026",
@@ -1736,6 +2235,16 @@
       "situacao": "Publicada."
     },
     {
+      "id": "cgibs:resolucao:2026:20",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 20/2026",
+      "data": "2026-11-17",
+      "assunto": "Dispõe sobre a tipologia, a finalidade, a competência, a elaboração, a aprovação, a expedição, o registro e a publicidade dos atos e instrumentos formais no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS .",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/17165820-resoluc-a-o-cgibs-n-20-de-17-de-novembro-de-2026.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
       "id": "cgibs:ato-conjunto:rfb-cgibs:2026:8",
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 8/2026",
@@ -1743,6 +2252,16 @@
       "assunto": "Dispõe sobre a dispensa temporária da obrigatoriedade de inscrição no cadastro com identificação única, mediante inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ, para o produtor rural pessoa física e para o transportador autônomo de carga, não contribuintes do Imposto sobre Bens e Serviços – IBS e da Contribuição Social sobre Bens e Serviços – CBS.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:resolucao:2026:19",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 19/2026",
+      "data": "2026-11-12",
+      "assunto": "Dispõe, em caráter provisório, sobre a ordenação das despesas decorrentes das contratações e a delegação de competência para o seu exercício, e sobre o procedimento das licitações e contratações do Comitê Gestor do Imposto sobre Bens e Serviços.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/12101846-resolucao-cgibs-n-19-de-12-de-novembro-de-2026.pdf",
       "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
@@ -2059,6 +2578,26 @@
       ]
     },
     {
+      "id": "cgibs:resolucao:2026:12",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 12/2026",
+      "data": "2026-07-17",
+      "assunto": "Dispõe sobre as Diretrizes para a Elaboração da Proposta Orçamentária do Comitê Gestor do Imposto sobre Bens e Serviços para o exercício financeiro de 2027 e dá outras providências.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/20110450-resolucao-cgibs-n-12-de-17-de-julho-de-2026-diretrizes-para-elaboracao-do-orcamento-do-cgibs-2027.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:resolucao:2026:11",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 11/2026",
+      "data": "2026-06-30",
+      "assunto": "Dispõe, em caráter provisório, sobre a adoção subsidiária do marco regulamentar federal de licitações e contratações e sobre as competências instrutória e decisória dos processos de contratação do CGIBS, e dá outras providências.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/01163901-resolucao-cgibs-n-11-de-30-de-junho-de-2026-adocao-do-marco-regulatorio-de-licitacoes.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
       "id": "cgibs:ato-conjunto:rfb-cgibs:2026:3",
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 3/2026",
@@ -2066,6 +2605,16 @@
       "assunto": "Dispõe sobre a autorização conjunta do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e da Secretaria Especial da Receita Federal do Brasil (RFB) para publicação na Internet, em domínios públicos próprios do CGIBS e da RFB, da documentação técnica da Declaração de Regimes Específicos (DeRE), e ratifica suas versões preliminares.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202606/22083423-ato-conjunto-nro-3-dere.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:resolucao:2026:9",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 9/2026",
+      "data": "2026-06-10",
+      "assunto": "Altera as Resoluções CGIBS nº 1, de 23 de fevereiro de 2026, que institui Comissões de Trabalho de caráter transitório no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, define suas competências, estabelece regras de funcionamento e dá outras providências, e nº 4, de 8 de abril de 2026, que aprova o Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202606/17170454-resolucao-cgibs-n-9-de-10-de-junho-de-2026-altera-o-regimento-procedimental-1.pdf",
       "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
@@ -2095,6 +2644,26 @@
       "assunto": "Dispõe sobre a autorização conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comité Gestor do Imposto sobre Bens e Servigos (CGIBS) para publicagdo na Internet, em dominios publicos préprios da RFB e do CGIBS, do Manual de Integragdo e do Swagger da solugdo para a Plataforma Publica do Split Payment.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202606/03111600-ato-conjunto-rfb-e-cibs-2827-05-29-assinado.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:resolucao:2026:8",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 8/2026",
+      "data": "2026-05-26",
+      "assunto": "Institui o Sistema Eletrônico de Informações – SEI como sistema oficial de processo eletrônico interno no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202605/26184150-resolucao-cgibs-n-8-de-2026-3.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:resolucao:2026:7",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 7/2026",
+      "data": "2026-05-18",
+      "assunto": "Dispõe sobre as Diretrizes para a Elaboração da Proposta Orçamentária do Comitê Gestor do Imposto sobre Bens e Serviços para o exercício financeiro de 2026 e dá outras providências.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202606/15121804-19123917-2026-05-18-min-resoluc-ao-diretrizes-orc-amento-cg-ct-tes-alterada-versa-o3-2-l.pdf",
       "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
@@ -2147,6 +2716,23 @@
       ]
     },
     {
+      "id": "cgibs:resolucao:2026:5",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 5/2026",
+      "data": "2026-04-30",
+      "assunto": "Altera a Resolução CGIBS nº 4, de 8 de abril de 2026, para dispor sobre a estrutura organizacional mínima do CGIBS e sobre a eleição e o provimento do cargo de Diretor Executivo.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202604/30221158-resolucao-cgibs-n-5-de-30-de-abril-de-2026.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "altera",
+          "destino": "cgibs:resolucao:2026:4",
+          "descricao": "Altera a Resolução CGIBS nº 4, de 8 de abril de 2026, para dispor sobre a estrutura organizacional mínima do CGIBS e sobre a eleição e o provimento do cargo de Diretor Executivo."
+        }
+      ]
+    },
+    {
       "tipo": "Decreto",
       "numero": "Decreto nº 12.955/2026",
       "data": "2026-04-29",
@@ -2174,6 +2760,26 @@
       ]
     },
     {
+      "id": "cgibs:resolucao:2026:4",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 4/2026",
+      "data": "2026-04-08",
+      "assunto": "Aprova o Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202604/13174441-resolucao-cgibs-n-4-de-8-de-abril-de-2026-regimento-interno-procedimental.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:resolucao:2026:2",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 2/2026",
+      "data": "2026-03-10",
+      "assunto": "Dispõe sobre o processo de eleição do Presidente e dos Vice-Presidentes do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, nos termos das Leis Complementares nº 214, de 16 de janeiro de 2025, e nº 227, de 13 de janeiro de 2026.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202603/11173106-resolucao-cgibs-n-2-de-10-de-marco-de-2026-regimento-eleitoral.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
       "id": "svrs:cte:nota-tecnica:2026:001",
       "tipo": "Nota Técnica",
       "numero": "NT 2026.001 · Vinculação de pagamento no CT-e",
@@ -2182,6 +2788,16 @@
       "fonte": "SVRS",
       "url": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
       "situacao": "Documento técnico · versão 1.01 no catálogo oficial."
+    },
+    {
+      "id": "cgibs:resolucao:2026:1",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 1/2026",
+      "data": "2026-02-23",
+      "assunto": "Institui Comissões de Trabalho de caráter transitório no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, define suas competências, estabelece regras de funcionamento e dá outras providências.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202602/27102250-resoluc-a-o-csibs-n-1-de-23-de-fevereiro-de-2026-assinatura.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
       "id": "cgibs:cartilha:2026:apuracao-ibs-2",
@@ -2528,7 +3144,7 @@
       "data": "2026-11-11",
       "movimentacao": "2026-12-09",
       "assunto": "Propõe alterar a LC nº 214/2025 para ampliar o diferimento do IBS e da CBS às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura entre contribuintes do regime regular e preservar os créditos do fornecedor.",
-      "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652977"
     },
     {
@@ -2599,6 +3215,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-13T22:17:16+00:00",
+  "atualizadoEm": "2026-12-13T22:35:12+00:00",
   "projetosPendentes": []
 }
