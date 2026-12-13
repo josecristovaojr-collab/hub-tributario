@@ -11,6 +11,16 @@ window.radarLocal = {
         "id": "02a45a5eb83fd47208f22e31",
         "canonico": "https://conjur.com.br/2026-dez-13/iniciativas-de-prevencao-fazem-tst-reduzir-condenacao-de-cooperativa-por-homofobia/",
         "imagem": "https://conjur.com.br/wp-content/uploads/2026/10/man-with-flag-lgbt-colors-hand-scaled.jpg"
+      },
+      {
+        "data": "2026-12-13",
+        "fonte": "ConJur",
+        "titulo": "Reforma tributária: fúria arrecadatória e legitimidade democrática",
+        "resumo": "Às vésperas do encerramento de 2026, o poder público continua a promover alterações normativas destinadas à implantação de uma das mais profundas reformas tributárias da história republicana brasileira. Em 2 de…",
+        "url": "https://conjur.com.br/2026-dez-13/reforma-tributaria-entre-a-furia-arrecadatoria-e-a-legitimidade-democratica/",
+        "id": "643cd8313b5dba23e71d85a3",
+        "canonico": "https://conjur.com.br/2026-dez-13/reforma-tributaria-entre-a-furia-arrecadatoria-e-a-legitimidade-democratica/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/07/reforma-tributaria-final-scaled-1.jpg"
       }
     ],
     "2026-12-12": [
@@ -1137,6 +1147,6 @@ window.radarLocal = {
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662080"
     }
   ],
-  "atualizadoEm": "2026-12-13T17:59:19+00:00",
+  "atualizadoEm": "2026-12-13T20:31:38+00:00",
   "projetosPendentes": []
 };
