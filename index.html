@@ -9,7 +9,8 @@
   </script>
   <link rel="stylesheet" href="hub.css">
   <script src="data/radar-local.js" defer></script>
-  <script src="hub.js" defer></script>
+  <script src="kanban-modelo.js?v=2" defer></script>
+  <script src="hub.js?v=kanban2" defer></script>
 </head>
 <body>
   <header class="cabecalho">
@@ -33,28 +34,49 @@
         <div class="linha ferramentas">
           <input id="buscar-tarefas" type="search" placeholder="Buscar tarefas…" aria-label="Buscar tarefas">
           <details class="menu-backup">
-            <summary>Backup</summary>
+            <summary>Configurações</summary>
             <div class="opcoes-backup">
+              <button type="button" id="gerir-etiquetas">Etiquetas</button>
+              <button type="button" id="abrir-lixeira">Lixeira</button>
               <button type="button" id="exportar">Exportar JSON</button>
               <button type="button" id="importar">Importar JSON</button>
             </div>
           </details>
           <input id="backup" type="file" accept=".json,application/json" hidden>
+          <button type="button" id="compactar-kanban" aria-pressed="false">Compacto</button>
+          <button type="button" id="tela-kanban" aria-pressed="false">Tela cheia</button>
         </div>
       </div>
       <form id="criacao-rapida" class="barra criacao">
         <label class="campo-tarefa">Tarefa<input name="titulo" placeholder="Digite uma tarefa…" required maxlength="200"></label>
         <label class="campo-detalhes">Descrição / Detalhes<input name="descricao" placeholder="Observações (opcional)"></label>
         <label>Coluna<select name="etapa" id="etapa-rapida"></select></label>
-        <label>Data<input name="vencimento" type="date"></label>
+        <label>Prazo<input name="vencimento" type="date"></label>
         <label class="marcar"><input name="urgente" type="checkbox"> Urgente</label>
         <button type="submit" class="primario">Adicionar</button>
-        <button type="button" id="colar-lote">Colar Lista (Lote)</button>
+        <button type="button" id="colar-lote">Colagem inteligente</button>
       </form>
       <div class="linha filtros" id="filtros" role="group" aria-label="Filtros de tarefas">
-          <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filtro="todos" aria-pressed="true">Todas</button>
+          <button type="button" data-filtro="foco" aria-pressed="false">Foco de Hoje</button>
           <button type="button" data-filtro="urgente" aria-pressed="false">Urgentes</button>
-          <button type="button" data-filtro="prazo" aria-pressed="false">Vencendo hoje / atrasados</button>
+          <button type="button" data-filtro="atraso" aria-pressed="false">Atrasadas</button>
+          <button type="button" data-filtro="hoje" aria-pressed="false">Vencem hoje</button>
+          <button type="button" data-filtro="semana" aria-pressed="false">Próximos 7 dias</button>
+      </div>
+      <div class="linha ferramentas-kanban">
+        <details><summary>Filtrar etiquetas</summary><div id="filtro-etiquetas" class="linha"></div></details>
+        <button type="button" id="limpar-filtros">Limpar filtros</button>
+        <button type="button" id="limpar-foco">Limpar foco</button>
+        <button type="button" id="modo-selecao" aria-pressed="false">Selecionar cartões</button>
+        <button type="button" id="desfazer-lixeira" hidden>Desfazer exclusão</button>
+      </div>
+      <div class="linha" id="acoes-selecao" hidden>
+        <span id="total-selecao" role="status"></span>
+        <button type="button" id="selecionar-visiveis">Selecionar visíveis</button>
+        <button type="button" id="desmarcar-visiveis">Desmarcar todas</button>
+        <button type="button" id="editar-selecao">Editar seleção</button>
+        <button type="button" id="excluir-selecao">Mover seleção à lixeira</button>
       </div>
       <div id="quadro" aria-label="Colunas do Kanban"></div>
     </section>
@@ -121,14 +143,15 @@
   </dialog>
   <dialog id="lote" aria-labelledby="titulo-lote">
     <form id="form-lote">
-      <h2 id="titulo-lote">Colar Lista (Lote)</h2>
-      <label>Uma tarefa por linha
-        <textarea name="linhas" rows="7" required placeholder="Revisar apuração hoje (urgente)&#10;Conferir notas amanhã&#10;Preparar relatório 18/12/2026"></textarea>
+      <h2 id="titulo-lote">Colagem inteligente</h2>
+      <label>Texto com tarefas
+        <textarea name="linhas" rows="6" placeholder="FAMATO&#10;- Revisar apuração — urgente, amanhã."></textarea>
       </label>
-      <p class="metadados">Cada linha vira um cartão na coluna selecionada. A data da criação rápida vale para as linhas sem data.</p>
+      <div class="linha"><label>Coluna padrão<select id="etapa-lote"></select></label><button type="button" id="interpretar-lote">Gerar prévia</button><button type="button" id="novo-item-lote">Adicionar item à prévia</button></div>
+      <div id="previa-lote"></div>
       <div class="acoes-editor">
         <button type="button" id="cancelar-lote">Cancelar</button>
-        <button type="submit" class="primario">Adicionar tarefas</button>
+        <button type="submit" class="primario" id="confirmar-lote" disabled>Confirmar importação</button>
       </div>
     </form>
   </dialog>
@@ -138,18 +161,22 @@
       <label>Título<input name="titulo" required maxlength="200"></label>
       <label>Descrição ou anotações<textarea name="descricao" rows="4"></textarea></label>
       <div class="campos">
-        <label>Data de vencimento ou realização<input name="vencimento" type="date"></label>
+        <label>Prazo<input name="vencimento" type="date"></label>
         <label>Coluna<select name="etapa" id="etapa-tarefa"></select></label>
-        <label>Categoria<input name="categoria" list="categorias" maxlength="60"></label>
         <label class="urgencia"><input name="urgente" type="checkbox"> Urgente</label>
+        <label class="marcar"><input name="foco" type="checkbox"> Foco de Hoje</label>
       </div>
-      <datalist id="categorias"><option value="Tributário"><option value="Reforma"><option value="Geral"></datalist>
+      <fieldset><legend>Etiquetas</legend><div id="editor-etiquetas" class="linha"></div></fieldset>
+      <label>Links e referências, um endereço por linha<textarea name="links" rows="2"></textarea></label>
+      <details id="editor-subtarefas"><summary>Checklist</summary><div id="itens-checklist"></div><button type="button" id="adicionar-checklist">Adicionar subtarefa</button></details>
+      <details id="editor-historico"><summary>Histórico e datas</summary><div id="itens-historico"></div></details>
       <div class="acoes-editor">
-        <button type="button" id="excluir" class="perigo">Apagar</button>
+        <button type="button" id="excluir" class="perigo">Mover à lixeira</button>
         <button type="button" id="cancelar">Cancelar</button>
         <button type="submit" class="primario">Salvar tarefa</button>
       </div>
     </form>
   </dialog>
+  <dialog id="gerencia-kanban" aria-labelledby="titulo-gerencia"><h2 id="titulo-gerencia"></h2><div id="conteudo-gerencia"></div><form method="dialog"><button>Fechar</button></form></dialog>
 </body>
 </html>

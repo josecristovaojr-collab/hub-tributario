@@ -56,50 +56,84 @@ function dataBR(data) {
   return data.split('-').reverse().join('/');
 }
 
-function lerTarefas(dados) {
-  const lista = Array.isArray(dados) ? dados : dados?.tarefas;
-  if (!Array.isArray(lista)) throw new Error('Lista de tarefas ausente.');
-  return lista.map(tarefa => {
-    if (typeof tarefa?.texto !== 'string' || !tarefa.texto.trim()) throw new Error('Título inválido.');
-    return {
-      texto: tarefa.texto,
-      descricao: typeof tarefa.descricao === 'string' ? tarefa.descricao : '',
-      categoria: typeof tarefa.categoria === 'string' ? tarefa.categoria : '',
-      vencimento: /^\d{4}-\d{2}-\d{2}$/.test(tarefa.vencimento) ? tarefa.vencimento : '',
-      etapa: etapas.some(([id]) => id === tarefa.etapa)
-        ? tarefa.etapa : (tarefa.concluida ? 'concluido' : 'a-fazer'),
-      urgente: tarefa.urgente === true
-    };
-  });
-}
 
-try {
-  const salvas = localStorage.getItem(chaveTarefas) ?? localStorage.getItem('meu-dia-tarefas-v1');
-  if (salvas !== null) tarefas = lerTarefas(JSON.parse(salvas));
-} catch {
-  avisar('Não foi possível carregar as tarefas salvas.');
-}
+const chaveKanban = 'hub-kanban-v2';
+let etiquetasKanban = [];
+let lixeiraKanban = [];
+let preferenciasKanban = { compacto: false };
+let falhaKanban = false;
+let snapshotKanban = null;
+const etiquetasFiltradas = new Set();
+const selecionadas = new Set();
+let modoSelecao = false;
+let ultimaExclusao = [];
+let listaVisivel = [];
+let checklistEditor = [];
+let origemEditor = null;
 
 function lerCores(dados) {
   return Object.fromEntries(etapas.map(([id]) => [id, dados?.[id]])
     .filter(([, cor]) => typeof cor === 'string' && /^#[0-9a-f]{6}$/i.test(cor)));
 }
 
-try { coresColunas = lerCores(JSON.parse(localStorage.getItem(chaveCores))); } catch {}
-
-function salvar(proximas, cores = null) {
-  try {
-    if (cores) localStorage.setItem(chaveCores, JSON.stringify(cores));
-    localStorage.setItem(chaveTarefas, JSON.stringify(proximas));
-  } catch {
-    if (cores) {
-      try { localStorage.setItem(chaveCores, JSON.stringify(coresColunas)); } catch {}
+try {
+  const salvo = localStorage.getItem(chaveKanban);
+  snapshotKanban = salvo;
+  if (salvo !== null) {
+    const dados = JSON.parse(salvo);
+    if (dados?.versao !== 2 || !Array.isArray(dados.etiquetas) || !Array.isArray(dados.lixeira)) throw new Error();
+    if (dados.etiquetas.some(e => typeof e?.id !== 'string' || typeof e.nome !== 'string')) throw new Error();
+    etiquetasKanban = dados.etiquetas;
+    tarefas = Kanban.migrar(dados.tarefas, etiquetasKanban);
+    lixeiraKanban = Kanban.migrar(dados.lixeira, etiquetasKanban)
+      .filter(item => Date.parse(item.excluidaEm) + 30 * 86400000 > Date.now());
+    preferenciasKanban = { ...preferenciasKanban, ...dados.preferencias };
+    coresColunas = lerCores(dados.coresColunas);
+    if (lixeiraKanban.length !== dados.lixeira.length) salvar(tarefas);
+  } else {
+    const chaveAnterior = localStorage.getItem(chaveTarefas) === null ? 'meu-dia-tarefas-v1' : chaveTarefas;
+    const anterior = localStorage.getItem(chaveAnterior);
+    const cores = localStorage.getItem(chaveCores);
+    tarefas = Kanban.migrar(anterior === null ? [] : JSON.parse(anterior), etiquetasKanban);
+    coresColunas = lerCores(JSON.parse(cores));
+    if (anterior !== null || cores !== null) {
+      const copia = 'hub-kanban-copia-migracao-v1';
+      if (localStorage.getItem(copia) === null) localStorage.setItem(copia, JSON.stringify({ chaveAnterior, anterior, cores }));
+      if (!salvar(tarefas)) throw new Error();
     }
-    avisar('O navegador não conseguiu salvar as tarefas. Verifique o armazenamento e tente novamente.');
+  }
+} catch {
+  falhaKanban = true;
+  avisar('A migração do Kanban precisa de revisão. A versão anterior está preservada no navegador.');
+}
+
+function salvar(proximas, cores = null, extra = {}) {
+  if (falhaKanban) {
+    avisar('As gravações estão suspensas porque os dados salvos precisam de revisão.');
+    return false;
+  }
+  const dados = {
+    versao: 2, tarefas: proximas, etiquetas: extra.etiquetas ?? etiquetasKanban,
+    lixeira: extra.lixeira ?? lixeiraKanban, coresColunas: cores ?? coresColunas,
+    preferencias: extra.preferencias ?? preferenciasKanban
+  };
+  try {
+    if (localStorage.getItem(chaveKanban) !== snapshotKanban) {
+      avisar('O Kanban mudou em outra guia. Recarregue a página antes de salvar.');
+      return false;
+    }
+    const serializado = JSON.stringify(dados);
+    localStorage.setItem(chaveKanban, serializado);
+    snapshotKanban = serializado;
+  } catch {
+    avisar('O navegador não conseguiu salvar o Kanban. Confira o armazenamento.');
     return false;
   }
   tarefas = proximas;
-  if (cores) coresColunas = cores;
+  etiquetasKanban = dados.etiquetas;
+  lixeiraKanban = dados.lixeira;
+  coresColunas = dados.coresColunas;
+  preferenciasKanban = dados.preferencias;
   avisar('');
   return true;
 }
@@ -110,24 +144,13 @@ function prazo(tarefa) {
   return tarefa.vencimento === hoje ? 'hoje' : '';
 }
 
-function prioridade(tarefa) {
-  const situacao = prazo(tarefa);
-  if (tarefa.urgente) return situacao === 'atrasado' ? 0 : situacao === 'hoje' ? 1 : 2;
-  return situacao === 'atrasado' ? 3 : situacao === 'hoje' ? 4 : tarefa.vencimento ? 5 : 6;
-}
-
-function compararTarefas(a, b) {
-  if (a.etapa === 'concluido') return 0;
-  return prioridade(a) - prioridade(b)
-    || (a.vencimento || '9999-99-99').localeCompare(b.vencimento || '9999-99-99');
-}
 
 function atualizarRelogio() {
   const agora = new Date();
   const hora = buscar('#hora');
   hora.textContent = fmtHora.format(agora);
   hora.dateTime = hora.textContent;
-  const dia = dataLocal(agora);
+  const dia = Kanban.dia(agora);
   if (dia === hoje) return;
   hoje = dia;
   buscar('#data-atual').textContent = fmtData.format(agora);
@@ -152,27 +175,111 @@ buscar('#tema').addEventListener('click', () => {
 });
 atualizarTema();
 
-function abrirEditor(tarefa) {
+
+function botaoKanban(rotulo, acao, simbolo = rotulo) {
+  const b = elemento('button', simbolo);
+  b.type = 'button';
+  b.title = rotulo;
+  b.setAttribute('aria-label', rotulo);
+  b.addEventListener('click', acao);
+  return b;
+}
+
+function campoEtiqueta(destino, ids = [], grupo = etiquetasKanban) {
+  destino.replaceChildren(...grupo.map(e => {
+    const label = elemento('label', null, 'opcao-etiqueta');
+    const input = elemento('input');
+    input.type = 'checkbox';
+    input.value = e.id;
+    input.checked = ids.includes(e.id);
+    label.style.setProperty('--cor-etiqueta', e.cor);
+    label.append(input, document.createTextNode(e.nome));
+    return label;
+  }));
+}
+
+function colherEtiquetas(destino) {
+  return [...destino.querySelectorAll('input:checked')].map(x => x.value);
+}
+
+function opcoesEtapa(campo, valor) {
+  campo.replaceChildren(...etapas.map(([id, nome]) => new Option(nome, id)));
+  campo.value = valor || 'a-fazer';
+}
+
+function atualizarChecklistEditor() {
+  const caixa = buscar('#itens-checklist');
+  caixa.replaceChildren(...checklistEditor.map((item, i) => {
+    const linha = elemento('div', null, 'linha linha-checklist');
+    const feito = elemento('input');
+    feito.type = 'checkbox';
+    feito.checked = item.feita;
+    feito.setAttribute('aria-label', 'Concluir subtarefa ' + (i + 1));
+    feito.addEventListener('change', () => { item.feita = feito.checked; });
+    const campo = elemento('input');
+    campo.value = item.texto;
+    campo.placeholder = 'Subtarefa';
+    campo.setAttribute('aria-label', 'Texto da subtarefa ' + (i + 1));
+    campo.addEventListener('input', () => { item.texto = campo.value; });
+    const moverItem = destino => {
+      [checklistEditor[i], checklistEditor[destino]] = [checklistEditor[destino], checklistEditor[i]];
+      atualizarChecklistEditor();
+    };
+    const subir = botaoKanban('Subir subtarefa', () => moverItem(i - 1), '↑');
+    const descer = botaoKanban('Descer subtarefa', () => moverItem(i + 1), '↓');
+    subir.disabled = i === 0;
+    descer.disabled = i === checklistEditor.length - 1;
+    linha.append(feito, campo, subir, descer, botaoKanban('Remover subtarefa', () => {
+      checklistEditor.splice(i, 1);
+      atualizarChecklistEditor();
+    }, '×'));
+    return linha;
+  }));
+}
+
+buscar('#adicionar-checklist').addEventListener('click', () => {
+  checklistEditor.push({ id: Kanban.uid(), texto: '', feita: false });
+  atualizarChecklistEditor();
+  buscar('#itens-checklist').lastElementChild?.querySelector('input[type=text], input:not([type])')?.focus();
+});
+
+function abrirEditor(tarefa, origem = null) {
   emEdicao = tarefa;
+  origemEditor = origem;
   formulario.reset();
-  buscar('#titulo-editor').textContent = 'Editar tarefa';
+  buscar('#titulo-editor').textContent = tarefa ? 'Editar tarefa' : 'Enviar ao Kanban';
+  buscar('#excluir').hidden = !tarefa;
   const campos = formulario.elements;
-  campos.titulo.value = tarefa?.texto ?? '';
-  campos.descricao.value = tarefa?.descricao ?? '';
+  campos.titulo.value = tarefa?.texto ?? origem?.titulo ?? '';
+  campos.descricao.value = tarefa?.descricao ?? origem?.descricao ?? '';
   campos.vencimento.value = tarefa?.vencimento ?? '';
   campos.etapa.value = tarefa?.etapa ?? 'a-fazer';
-  campos.categoria.value = tarefa?.categoria ?? '';
+  campos.links.value = (tarefa?.links ?? (origem?.url ? [origem.url] : [])).join('\n');
   campos.urgente.checked = tarefa?.urgente ?? false;
+  campos.foco.checked = tarefa?.foco ?? false;
+  campoEtiqueta(buscar('#editor-etiquetas'), tarefa?.etiquetas);
+  checklistEditor = (tarefa?.checklist ?? []).map(item => ({ ...item }));
+  atualizarChecklistEditor();
+  buscar('#editor-subtarefas').open = false;
+  buscar('#editor-historico').hidden = !tarefa;
+  buscar('#editor-historico').open = false;
+  const autor = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'short', timeStyle: 'short', timeZone: 'America/Cuiaba' });
+  const formatar = data => Number.isFinite(Date.parse(data)) ? autor.format(new Date(data)) : 'Sem registro';
+  const lista = buscar('#itens-historico');
+  lista.replaceChildren();
+  if (tarefa) {
+    for (const [rotulo, data] of [['Criação', tarefa.criadaEm], ['Última alteração', tarefa.alteradaEm], ['Conclusão', tarefa.concluidaEm]]) {
+      lista.append(elemento('p', rotulo + ' · ' + formatar(data)));
+    }
+    for (const evento of [...tarefa.historico].reverse()) lista.append(elemento('p', formatar(evento.data) + ' · ' + evento.evento));
+  }
   editor.showModal();
   campos.titulo.focus();
 }
 
-for (const [id, nome] of etapas) {
-  buscar('#etapa-tarefa').add(new Option(nome, id));
-  buscar('#etapa-rapida').add(new Option(nome, id, id === 'a-fazer'));
-}
+for (const campo of ['#etapa-tarefa', '#etapa-rapida', '#etapa-lote']) opcoesEtapa(buscar(campo));
 buscar('#cancelar').addEventListener('click', () => editor.close());
-editor.addEventListener('close', () => { emEdicao = null; });
+editor.addEventListener('close', () => { emEdicao = null; origemEditor = null; });
 formulario.elements.titulo.addEventListener('input', evento => evento.target.setCustomValidity(''));
 
 formulario.addEventListener('submit', evento => {
@@ -184,14 +291,15 @@ formulario.addEventListener('submit', evento => {
     campos.titulo.reportValidity();
     return;
   }
-  const tarefa = {
-    texto, descricao: campos.descricao.value.trim(), vencimento: campos.vencimento.value,
-    etapa: campos.etapa.value, categoria: campos.categoria.value.trim(),
-    urgente: campos.urgente.checked
-  };
-  const proximas = emEdicao ? tarefas.map(item => item === emEdicao ? tarefa : item) : [...tarefas, tarefa];
-  if (!salvar(proximas)) {
-    // O diálogo modal impede a leitura do aviso que fica atrás dele.
+  const descricao = campos.descricao.value.trim();
+  const tarefa = Kanban.alterar(emEdicao, {
+    texto, descricao, vencimento: campos.vencimento.value, etapa: campos.etapa.value,
+    etiquetas: colherEtiquetas(buscar('#editor-etiquetas')), urgente: campos.urgente.checked, foco: campos.foco.checked,
+    checklist: checklistEditor.filter(item => item.texto.trim()),
+    links: [...new Set([...Kanban.links(campos.links.value), ...Kanban.links(descricao), ...(origemEditor?.url ? [origemEditor.url] : [])])],
+    ...(origemEditor ? { referencia: { url: origemEditor.url, fonte: origemEditor.fonte } } : {})
+  });
+  if (!salvar(emEdicao ? tarefas.map(item => item.id === tarefa.id ? tarefa : item) : [...tarefas, tarefa])) {
     alert(buscar('#erro').textContent);
     return;
   }
@@ -200,29 +308,40 @@ formulario.addEventListener('submit', evento => {
   anunciar('Tarefa salva.');
 });
 
-function excluirTarefa(tarefa) {
-  if (!confirm('Apagar "' + tarefa.texto + '"?')) return;
-  if (!salvar(tarefas.filter(item => item !== tarefa))) {
-    if (editor.open) alert(buscar('#erro').textContent);
-    return;
-  }
+function excluirTarefas(itens) {
+  if (!itens.length || !confirm('Mover ' + itens.length + ' tarefa(s) para a lixeira?')) return;
+  const ids = new Set(itens.map(t => t.id));
+  const instante = new Date().toISOString();
+  const removidas = itens.map(t => ({
+    ...Kanban.alterar(t, {}, 'Movida para a lixeira', instante), excluidaEm: instante
+  }));
+  if (!salvar(tarefas.filter(t => !ids.has(t.id)), null, { lixeira: [...lixeiraKanban, ...removidas] })) return;
+  ultimaExclusao = [...ids];
+  buscar('#desfazer-lixeira').hidden = false;
   if (editor.open) editor.close();
   renderizarQuadro();
-  campoRapido.focus();
-  anunciar('Tarefa apagada.');
+  anunciar('Tarefas movidas à lixeira.');
 }
 
-buscar('#excluir').addEventListener('click', () => {
-  if (emEdicao) excluirTarefa(emEdicao);
-});
-
+function restaurarTarefas(ids) {
+  const selecionados = new Set(ids);
+  const restauradas = lixeiraKanban.filter(t => selecionados.has(t.id) && Date.parse(t.excluidaEm) + 30 * 86400000 > Date.now()).map(({ excluidaEm, ...t }) =>
+    Kanban.alterar(t, {}, 'Restaurada da lixeira'));
+  if (!salvar([...tarefas, ...restauradas], null, { lixeira: lixeiraKanban.filter(t => !selecionados.has(t.id)) })) return;
+  ultimaExclusao = ultimaExclusao.filter(id => !selecionados.has(id));
+  buscar('#desfazer-lixeira').hidden = !ultimaExclusao.length;
+  renderizarQuadro();
+  anunciar(restauradas.length + ' tarefa(s) restaurada(s).');
+}
+buscar('#desfazer-lixeira').addEventListener('click', () => restaurarTarefas(ultimaExclusao));
+buscar('#excluir').addEventListener('click', () => { if (emEdicao) excluirTarefas([emEdicao]); });
 editor.addEventListener('close', () => formulario.elements.titulo.setCustomValidity(''));
 
 function criarTarefa(texto, vencimento, urgente, descricao = '') {
-  return {
+  return Kanban.alterar(null, {
     texto, vencimento, urgente, etapa: criacao.elements.etapa.value,
-    descricao, categoria: ''
-  };
+    descricao, etiquetas: [], foco: false, checklist: [], links: Kanban.links(descricao)
+  });
 }
 
 function adicionarTarefas(novas) {
@@ -256,63 +375,132 @@ criacao.addEventListener('submit', evento => {
   }
 });
 
-function detectarData(texto, agora) {
-  for (const [, iso, dia, mes, ano] of texto.matchAll(/\b(\d{4}-\d{2}-\d{2})\b|\b(\d{1,2})\/(\d{1,2})(?:\/(\d{4}|\d{2}))?(?![\d/])/g)) {
-    const anoCompleto = ano?.length === 2 ? '20' + ano : (ano ?? agora.getFullYear());
-    const candidata = iso ?? [anoCompleto, mes.padStart(2, '0'), dia.padStart(2, '0')].join('-');
-    const validacao = new Date(candidata + 'T00:00:00Z');
-    if (!Number.isNaN(validacao.getTime()) && validacao.toISOString().slice(0, 10) === candidata) return candidata;
-  }
-  const relativa = normalizar(texto).match(/\b(hoje|amanha)\b/)?.[1];
-  if (!relativa) return '';
-  const dia = new Date(agora);
-  if (relativa === 'amanha') dia.setDate(dia.getDate() + 1);
-  return dataLocal(dia);
-}
 
 const campoLote = formularioLote.elements.linhas;
+const previaLote = buscar('#previa-lote');
+const etapaLote = buscar('#etapa-lote');
+let itensLote = [];
+
+function montarPrevia() {
+  previaLote.replaceChildren();
+  buscar('#confirmar-lote').disabled = !itensLote.length;
+  itensLote.forEach((item, i) => {
+    const caixa = elemento('fieldset');
+    caixa.append(elemento('legend', 'Tarefa ' + (i + 1)));
+    if (item.aviso) caixa.append(elemento('p', item.aviso, 'aviso-lote'));
+    if (item.original) {
+      const original = elemento('details');
+      original.append(elemento('summary', 'Texto original'), elemento('p', item.original));
+      caixa.append(original);
+    }
+    for (const [nome, rotulo, tipo] of [
+      ['texto', 'Título', 'text'], ['descricao', 'Descrição', 'textarea'], ['vencimento', 'Prazo', 'date'],
+      ['links', 'Links', 'textarea'], ['checklist', 'Subtarefas, uma por linha', 'textarea']
+    ]) {
+      const campo = elemento(tipo === 'textarea' ? 'textarea' : 'input');
+      if (tipo !== 'textarea') campo.type = tipo;
+      campo.required = nome === 'texto';
+      campo.value = nome === 'links' ? item.links.join('\n') : nome === 'checklist'
+        ? item.checklist.map(x => (x.feita ? '[x] ' : '') + x.texto).join('\n') : item[nome];
+      campo.addEventListener('input', () => {
+        item[nome] = nome === 'links' ? Kanban.links(campo.value) : nome === 'checklist'
+          ? campo.value.split('\n').filter(x => x.trim()).map(x => ({
+            id: Kanban.uid(), texto: x.replace(/^\[x\]\s*/i, ''), feita: /^\[x\]/i.test(x)
+          })) : campo.value;
+      });
+      const label = elemento('label', rotulo);
+      label.append(campo);
+      caixa.append(label);
+    }
+    const coluna = elemento('select');
+    opcoesEtapa(coluna, item.etapa);
+    coluna.addEventListener('change', () => { item.etapa = coluna.value; item.colunaManual = true; });
+    const rotulo = elemento('label', 'Coluna');
+    rotulo.append(coluna);
+    caixa.append(rotulo);
+    for (const [nome, titulo] of [['urgente', 'Urgente'], ['foco', 'Foco de Hoje']]) {
+      const opcao = elemento('input');
+      opcao.type = 'checkbox';
+      opcao.checked = item[nome];
+      opcao.addEventListener('change', () => { item[nome] = opcao.checked; });
+      const label = elemento('label', null, 'marcar');
+      label.append(opcao, document.createTextNode(titulo));
+      caixa.append(label);
+    }
+    const etiquetas = elemento('div', null, 'linha');
+    campoEtiqueta(etiquetas, item.etiquetas);
+    etiquetas.addEventListener('change', () => { item.etiquetas = colherEtiquetas(etiquetas); });
+    caixa.append(etiquetas);
+    for (const nome of item.sugeridas) {
+      const label = elemento('label', null, 'marcar');
+      const opcao = elemento('input');
+      opcao.type = 'checkbox';
+      opcao.checked = item.criarEtiquetas?.includes(nome) ?? false;
+      opcao.addEventListener('change', () => {
+        const set = new Set(item.criarEtiquetas ?? []);
+        if (opcao.checked) set.add(nome);
+        else set.delete(nome);
+        item.criarEtiquetas = [...set];
+      });
+      label.append(opcao, document.createTextNode('Criar etiqueta ' + nome));
+      caixa.append(label);
+    }
+    caixa.append(botaoKanban('Remover da prévia', () => { itensLote.splice(i, 1); montarPrevia(); }));
+    previaLote.append(caixa);
+  });
+}
+
 buscar('#colar-lote').addEventListener('click', () => {
+  formularioLote.reset();
+  itensLote = [];
+  etapaLote.value = criacao.elements.etapa.value;
+  montarPrevia();
   lote.showModal();
   campoLote.focus();
 });
 buscar('#cancelar-lote').addEventListener('click', () => lote.close());
-campoLote.addEventListener('input', () => campoLote.setCustomValidity(''));
+buscar('#interpretar-lote').addEventListener('click', () => {
+  itensLote = Kanban.interpretar(campoLote.value, etiquetasKanban, etapaLote.value, Kanban.dia());
+  montarPrevia();
+  if (!itensLote.length) anunciar('Cole pelo menos uma tarefa para gerar a prévia.');
+});
+buscar('#novo-item-lote').addEventListener('click', () => {
+  itensLote.push({ texto: '', descricao: '', vencimento: '', etapa: etapaLote.value, links: [], checklist: [], etiquetas: [], sugeridas: [] });
+  montarPrevia();
+  previaLote.lastElementChild?.querySelector('input')?.focus();
+});
+etapaLote.addEventListener('change', () => {
+  for (const item of itensLote) if (!item.colunaManual) item.etapa = etapaLote.value;
+  montarPrevia();
+});
 formularioLote.addEventListener('submit', evento => {
   evento.preventDefault();
-  const linhas = campoLote.value.split(/\r?\n/).map(linha => linha.trim()).filter(Boolean);
-  const agora = new Date();
-  const novas = linhas.map(linha => {
-    const texto = linha.replace(/^(?:[-*•]|\d+[.)])\s+/, '').trim();
-    return criarTarefa(
-      texto, detectarData(texto, agora) || criacao.elements.vencimento.value,
-      /\burgente\b/i.test(texto)
-    );
-  }).filter(tarefa => tarefa.texto);
-  if (!novas.length) {
-    campoLote.setCustomValidity('Cole pelo menos uma tarefa.');
-    campoLote.reportValidity();
-    return;
+  if (!itensLote.length || itensLote.some(item => !item.texto.trim())) return;
+  const etiquetas = [...etiquetasKanban];
+  const novas = itensLote.map(({ sugeridas, criarEtiquetas, aviso, original, colunaManual, ...item }) =>
+    Kanban.alterar(null, {
+      ...item, texto: item.texto.trim(),
+      descricao: aviso && original ? [item.descricao, 'Texto original: ' + original].filter(Boolean).join('\n\n') : item.descricao,
+      etiquetas: [...new Set([...item.etiquetas, ...(criarEtiquetas ?? []).map(n => Kanban.etiqueta(etiquetas, n).id)])]
+    }));
+  if (salvar([...tarefas, ...novas], null, { etiquetas })) {
+    lote.close();
+    renderizarQuadro();
+    anunciar(novas.length + ' tarefa(s) importada(s).');
   }
-  if (novas.some(tarefa => tarefa.texto.length > campoRapido.maxLength)) {
-    campoLote.setCustomValidity('Cada linha pode conter até 200 caracteres.');
-    campoLote.reportValidity();
-    return;
-  }
-  if (!adicionarTarefas(novas)) {
-    alert(buscar('#erro').textContent);
-    return;
-  }
-  formularioLote.reset();
-  lote.close();
-  campoRapido.focus();
 });
+
+function editarRapido(tarefa, campos, focar = true) {
+  const alterada = Kanban.alterar(tarefa, campos);
+  if (!salvar(tarefas.map(t => t.id === tarefa.id ? alterada : t))) return;
+  renderizarQuadro(focar ? alterada : null);
+}
+
 
 function mover(tarefa, indice, focar = false) {
   const etapa = etapas[indice];
   if (!etapa || tarefa.etapa === etapa[0]) return;
-  const movida = { ...tarefa, etapa: etapa[0] };
-  if (!salvar(tarefas.map(item => item === tarefa ? movida : item))) return;
-  renderizarQuadro(focar ? movida : null);
+  editarRapido(tarefa, { etapa: etapa[0] }, focar);
   anunciar(tarefa.texto + ' — ' + etapa[1]);
 }
 
@@ -322,14 +510,15 @@ function limparArraste() {
 }
 
 function montarCartao(tarefa, indice) {
-  const cartao = elemento('article', null, tarefa.urgente ? 'cartao urgente' : 'cartao');
+  const ativa = tarefa.etapa !== 'concluido';
+  const cartao = elemento('article', null, 'cartao');
   cartao.draggable = true;
   const titulo = elemento('button', tarefa.texto, 'editar');
   titulo.type = 'button';
   titulo.setAttribute('aria-label', 'Editar ' + tarefa.texto);
   const cabecalho = elemento('h3');
   cabecalho.append(titulo);
-  if (tarefa.urgente) {
+  if (tarefa.urgente && ativa) {
     const bandeira = elemento('span', '⚑', 'bandeira');
     bandeira.title = 'Tarefa urgente';
     bandeira.setAttribute('aria-hidden', 'true');
@@ -337,7 +526,26 @@ function montarCartao(tarefa, indice) {
     cabecalho.append(bandeira);
   }
   cartao.append(cabecalho);
-  if (tarefa.descricao) cartao.append(elemento('p', tarefa.descricao, 'anotacao'));
+  if (modoSelecao) {
+    const escolha = elemento('input');
+    escolha.type = 'checkbox';
+    escolha.checked = selecionadas.has(tarefa.id);
+    escolha.setAttribute('aria-label', 'Selecionar ' + tarefa.texto);
+    escolha.addEventListener('change', () => {
+      if (escolha.checked) selecionadas.add(tarefa.id);
+      else selecionadas.delete(tarefa.id);
+      atualizarSelecao();
+    });
+    cabecalho.prepend(escolha);
+  }
+  if (tarefa.descricao || tarefa.links.length) {
+    const descricao = elemento('details', null, 'descricao-cartao');
+    descricao.append(elemento('summary', 'Descrição e links'));
+    if (tarefa.descricao) descricao.append(elemento('p', tarefa.descricao, 'anotacao'));
+    if (tarefa.referencia?.fonte) descricao.append(elemento('p', tarefa.referencia.fonte, 'metadados'));
+    for (const url of Kanban.links(tarefa.links.join(' '))) descricao.append(linkExterno(url, url));
+    cartao.append(descricao);
+  }
   if (tarefa.vencimento) {
     const data = elemento('time', dataBR(tarefa.vencimento), 'metadados');
     data.dateTime = tarefa.vencimento;
@@ -346,7 +554,12 @@ function montarCartao(tarefa, indice) {
     cartao.append(linha);
   }
   const selos = elemento('div', null, 'selos');
-  if (tarefa.categoria) selos.append(elemento('span', tarefa.categoria, 'selo'));
+  for (const e of etiquetasKanban.filter(e => tarefa.etiquetas.includes(e.id))) {
+    const selo = elemento('span', e.nome, 'selo etiqueta');
+    selo.style.setProperty('--cor-etiqueta', e.cor);
+    selos.append(selo);
+  }
+  if (tarefa.checklist.length) selos.append(elemento('span', tarefa.checklist.filter(x => x.feita).length + '/' + tarefa.checklist.length, 'selo'));
   const situacao = prazo(tarefa);
   if (situacao) selos.append(elemento('span', situacao === 'hoje' ? 'Vence hoje' : 'Prazo vencido', 'selo ' + situacao));
   if (selos.children.length) cartao.append(selos);
@@ -361,16 +574,31 @@ function montarCartao(tarefa, indice) {
     botao.addEventListener('click', () => mover(tarefa, indice + deslocamento, true));
     setas.append(botao);
   }
-  const lixeira = elemento('button', null, 'lixeira');
-  lixeira.type = 'button';
-  lixeira.title = 'Apagar tarefa';
-  lixeira.setAttribute('aria-label', 'Apagar ' + tarefa.texto);
-  lixeira.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 10v7m4-7v7"/></svg>';
-  lixeira.addEventListener('click', () => excluirTarefa(tarefa));
-  setas.append(lixeira);
+  const focoBotao = botaoKanban('Foco de Hoje', () => editarRapido(tarefa, { foco: !tarefa.foco }), '◎');
+  focoBotao.setAttribute('aria-pressed', String(tarefa.foco));
+  setas.append(focoBotao);
+  const menu = elemento('details', null, 'menu-cartao');
+  const resumo = elemento('summary', '⋯');
+  resumo.setAttribute('aria-label', 'Ações de ' + tarefa.texto);
+  const dataRapida = elemento('input');
+  dataRapida.type = 'date';
+  dataRapida.value = tarefa.vencimento;
+  dataRapida.setAttribute('aria-label', 'Editar prazo rapidamente');
+  dataRapida.addEventListener('change', () => editarRapido(tarefa, { vencimento: dataRapida.value }));
+  const status = elemento('select');
+  opcoesEtapa(status, tarefa.etapa);
+  status.setAttribute('aria-label', 'Mover para outra coluna');
+  status.addEventListener('change', () => editarRapido(tarefa, { etapa: status.value }));
+  menu.append(resumo, status, dataRapida, botaoKanban(tarefa.urgente ? 'Retirar urgência' : 'Marcar urgente',
+    () => editarRapido(tarefa, { urgente: !tarefa.urgente })),
+  botaoKanban('Duplicar', () => {
+    const { id, criadaEm, alteradaEm, concluidaEm, historico, ...copia } = tarefa;
+    adicionarTarefas([Kanban.alterar(null, copia, 'Duplicada de outra tarefa')]);
+  }), botaoKanban('Mover à lixeira', () => excluirTarefas([tarefa])));
+  setas.append(menu);
   cartao.append(setas);
   cartao.addEventListener('click', evento => {
-    if (!evento.target.closest('.setas')) abrirEditor(tarefa);
+    if (evento.target.closest('.editar')) abrirEditor(tarefa);
   });
   cartao.addEventListener('dragstart', evento => {
     arrastada = tarefa;
@@ -389,13 +617,10 @@ let colunaEmEdicao;
 function gravarCor(cor) {
   const cores = { ...coresColunas, [colunaEmEdicao]: cor };
   if (!cor) delete cores[colunaEmEdicao];
-  try {
-    localStorage.setItem(chaveCores, JSON.stringify(cores));
-  } catch {
+  if (!salvar(tarefas, cores)) {
     alert('O navegador não conseguiu salvar a cor.');
     return;
   }
-  coresColunas = cores;
   dialogoCores.close();
   renderizarQuadro();
   quadro.querySelector('[data-etapa="' + colunaEmEdicao + '"]')?.querySelector('.amostra-cor').focus();
@@ -414,18 +639,29 @@ buscar('#aplicar-cor').addEventListener('click', () => gravarCor(corPersonalizad
 buscar('#restaurar-cor').addEventListener('click', () => gravarCor(null));
 
 function renderizarQuadro(foco = null) {
-  const busca = normalizar(campoBusca.value);
+  const busca = normalizar(campoBusca.value).split(/\s+/).filter(Boolean);
   const visiveis = tarefas.filter(tarefa =>
-    normalizar([tarefa.texto, tarefa.descricao, tarefa.categoria].join(' ')).includes(busca)
-    && (filtro === 'todos' || (filtro === 'urgente' ? tarefa.urgente : prazo(tarefa)))
+    busca.every(termo => normalizar([tarefa.texto, tarefa.descricao,
+      ...etiquetasKanban.filter(e => tarefa.etiquetas.includes(e.id)).map(e => e.nome),
+      ...tarefa.links, ...tarefa.checklist.map(x => x.texto)].join(' ')).includes(termo))
+    && [...etiquetasFiltradas].every(id => tarefa.etiquetas.includes(id))
+    && Kanban.corresponde(tarefa, filtro, hoje || Kanban.dia())
   );
+  listaVisivel = visiveis;
+  const idsVisiveis = new Set(visiveis.map(t => t.id));
+  for (const id of selecionadas) if (!idsVisiveis.has(id)) selecionadas.delete(id);
+  atualizarSelecao();
+  for (const botao of filtros) {
+    const total = tarefas.filter(t => Kanban.corresponde(t, botao.dataset.filtro, hoje || Kanban.dia())).length;
+    botao.textContent = botao.dataset.rotulo + ' (' + total + ')';
+  }
   const deslocamento = quadro.scrollLeft;
   let botaoFoco;
   quadro.replaceChildren();
   for (const [indice, [id, nome]] of etapas.entries()) {
     const coluna = elemento('section', null, 'coluna');
     coluna.dataset.etapa = id;
-    const itens = visiveis.filter(tarefa => tarefa.etapa === id).sort(compararTarefas);
+    const itens = visiveis.filter(tarefa => tarefa.etapa === id).sort(Kanban.comparar);
     coluna.style.setProperty('--cor-coluna', coresColunas[id] ?? coresPadrao[id]);
     const titulo = elemento('h2', nome);
     titulo.id = 'coluna-' + id;
@@ -473,6 +709,7 @@ function renderizarQuadro(foco = null) {
 
 campoBusca.addEventListener('input', () => renderizarQuadro());
 const filtros = [...buscar('#filtros').querySelectorAll('button')];
+for (const botao of filtros) botao.dataset.rotulo = botao.textContent;
 for (const botao of filtros) botao.addEventListener('click', () => {
   filtro = botao.dataset.filtro;
   filtros.forEach(item => item.setAttribute('aria-pressed', item === botao));
@@ -482,7 +719,8 @@ for (const botao of filtros) botao.addEventListener('click', () => {
 const menuBackup = buscar('.menu-backup');
 buscar('#exportar').addEventListener('click', () => {
   menuBackup.open = false;
-  const arquivo = new Blob([JSON.stringify({ tarefas, coresColunas }, null, 2)], { type: 'application/json' });
+  const arquivo = new Blob([JSON.stringify({ tarefas, coresColunas, etiquetas: etiquetasKanban,
+    lixeira: lixeiraKanban, preferencias: preferenciasKanban }, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(arquivo);
   const link = elemento('a');
   link.href = url;
@@ -502,9 +740,23 @@ entradaBackup.addEventListener('change', async () => {
   if (!arquivo) return;
   try {
     const dados = JSON.parse(await arquivo.text());
-    const importadas = lerTarefas(dados);
+    const catalogo = [...etiquetasKanban];
+    const mapa = new Map();
+    for (const etiqueta of Array.isArray(dados.etiquetas) ? dados.etiquetas : []) {
+      if (typeof etiqueta.nome === 'string' && etiqueta.nome.trim()) {
+        mapa.set(etiqueta.id, Kanban.etiqueta(catalogo, etiqueta.nome, etiqueta.cor).id);
+      }
+    }
+    const ids = new Set([...tarefas, ...lixeiraKanban].map(t => t.id));
+    const importar = lista => Kanban.migrar(lista, catalogo).map(t => ({
+      ...t, id: ids.has(t.id) ? Kanban.uid() : t.id,
+      etiquetas: t.etiquetas.map(id => mapa.get(id) ?? id).filter(id => catalogo.some(e => e.id === id))
+    })).map(t => { ids.add(t.id); return t; });
+    const importadas = importar(Array.isArray(dados) ? dados : dados.tarefas);
+    const lixeira = Array.isArray(dados.lixeira) ? importar(dados.lixeira).filter(t => Date.parse(t.excluidaEm) + 30 * 86400000 > Date.now()) : [];
     const cores = dados.coresColunas ? lerCores(dados.coresColunas) : null;
-    if (salvar([...tarefas, ...importadas], cores)) {
+    if (salvar([...tarefas, ...importadas], cores, { etiquetas: catalogo, lixeira: [...lixeiraKanban, ...lixeira] })) {
+      montarFiltroEtiquetas();
       renderizarQuadro();
       anunciar(importadas.length + ' tarefa(s) importada(s).');
     }
@@ -512,6 +764,204 @@ entradaBackup.addEventListener('change', async () => {
     avisar('Não foi possível importar. Selecione um backup JSON válido do Kanban.');
   }
 });
+
+
+const gerencia = buscar('#gerencia-kanban');
+const conteudoGerencia = buscar('#conteudo-gerencia');
+function abrirGerencia(titulo, render) {
+  buscar('#titulo-gerencia').textContent = titulo;
+  conteudoGerencia.replaceChildren();
+  render();
+  if (!gerencia.open) gerencia.showModal();
+}
+
+function montarFiltroEtiquetas() {
+  campoEtiqueta(buscar('#filtro-etiquetas'), [...etiquetasFiltradas]);
+}
+
+buscar('#filtro-etiquetas').addEventListener('change', () => {
+  etiquetasFiltradas.clear();
+  for (const id of colherEtiquetas(buscar('#filtro-etiquetas'))) etiquetasFiltradas.add(id);
+  renderizarQuadro();
+});
+buscar('#limpar-filtros').addEventListener('click', () => {
+  etiquetasFiltradas.clear();
+  campoBusca.value = '';
+  montarFiltroEtiquetas();
+  filtros[0].click();
+});
+buscar('#limpar-foco').addEventListener('click', () => {
+  if (!tarefas.some(t => t.foco) || !confirm('Retirar todas as tarefas do Foco de Hoje?')) return;
+  if (salvar(tarefas.map(t => t.foco ? Kanban.alterar(t, { foco: false }) : t))) renderizarQuadro();
+});
+
+function atualizarSelecao() {
+  buscar('#acoes-selecao').hidden = !modoSelecao;
+  buscar('#total-selecao').textContent = selecionadas.size + ' selecionada(s)';
+  buscar('#editar-selecao').disabled = !selecionadas.size;
+  buscar('#excluir-selecao').disabled = !selecionadas.size;
+}
+buscar('#modo-selecao').addEventListener('click', evento => {
+  modoSelecao = !modoSelecao;
+  selecionadas.clear();
+  evento.currentTarget.setAttribute('aria-pressed', String(modoSelecao));
+  renderizarQuadro();
+});
+buscar('#selecionar-visiveis').addEventListener('click', () => {
+  for (const t of listaVisivel) selecionadas.add(t.id);
+  renderizarQuadro();
+});
+buscar('#desmarcar-visiveis').addEventListener('click', () => { selecionadas.clear(); renderizarQuadro(); });
+buscar('#excluir-selecao').addEventListener('click', () => excluirTarefas(tarefas.filter(t => selecionadas.has(t.id))));
+
+buscar('#editar-selecao').addEventListener('click', () => abrirGerencia('Editar tarefas selecionadas', () => {
+  const campos = {};
+  for (const [id, rotulo, opcoes] of [
+    ['etapa', 'Coluna', etapas], ['urgente', 'Urgência', [['sim', 'Marcar'], ['nao', 'Retirar']]],
+    ['foco', 'Foco de Hoje', [['sim', 'Marcar'], ['nao', 'Retirar']]],
+    ['etiquetas', 'Etiquetas', [['adicionar', 'Acrescentar'], ['remover', 'Remover'], ['substituir', 'Substituir']]],
+    ['vencimento', 'Prazo', [['definir', 'Definir prazo'], ['limpar', 'Limpar prazo']]]
+  ]) {
+    const campo = elemento('select');
+    campo.append(new Option('Manter como está', ''), ...opcoes.map(([valor, nome]) => new Option(nome, valor)));
+    campos[id] = campo;
+    const label = elemento('label', rotulo);
+    label.append(campo);
+    conteudoGerencia.append(label);
+  }
+  const data = elemento('input');
+  data.type = 'date';
+  data.setAttribute('aria-label', 'Novo prazo');
+  const etiquetas = elemento('fieldset');
+  const caixa = elemento('div', null, 'linha');
+  etiquetas.append(elemento('legend', 'Etiquetas da operação'), caixa);
+  campoEtiqueta(caixa);
+  conteudoGerencia.append(data, etiquetas, botaoKanban('Aplicar à seleção', () => {
+    const comuns = {};
+    for (const nome of ['urgente', 'foco']) if (campos[nome].value) comuns[nome] = campos[nome].value === 'sim';
+    if (campos.etapa.value) comuns.etapa = campos.etapa.value;
+    if (campos.vencimento.value === 'definir' && !data.value) { data.focus(); return; }
+    if (campos.vencimento.value) comuns.vencimento = campos.vencimento.value === 'definir' ? data.value : '';
+    const acao = campos.etiquetas.value;
+    const escolhidas = colherEtiquetas(caixa);
+    if (!acao && !Object.keys(comuns).length) return;
+    if (!confirm('Aplicar as alterações escolhidas a ' + selecionadas.size + ' tarefa(s)?')) return;
+    const proximas = tarefas.map(tarefa => {
+      if (!selecionadas.has(tarefa.id)) return tarefa;
+      const dados = { ...comuns };
+      if (acao === 'adicionar') dados.etiquetas = [...new Set([...tarefa.etiquetas, ...escolhidas])];
+      if (acao === 'remover') dados.etiquetas = tarefa.etiquetas.filter(id => !escolhidas.includes(id));
+      if (acao === 'substituir') dados.etiquetas = escolhidas;
+      return Kanban.alterar(tarefa, dados);
+    });
+    if (salvar(proximas)) { gerencia.close(); renderizarQuadro(); }
+  }));
+}));
+
+function gerenciarEtiquetas() {
+  abrirGerencia('Etiquetas do Kanban', () => {
+    const montarLinha = e => {
+      const linha = elemento('div', null, 'linha linha-etiqueta');
+      const nome = elemento('input');
+      nome.value = e?.nome ?? '';
+      nome.placeholder = 'Nome da etiqueta';
+      nome.setAttribute('aria-label', e ? 'Nome de ' + e.nome : 'Nova etiqueta');
+      const cor = elemento('input');
+      cor.type = 'color';
+      cor.value = e?.cor ?? '#287653';
+      cor.setAttribute('aria-label', 'Cor da etiqueta');
+      linha.append(nome, cor, botaoKanban(e ? 'Salvar etiqueta' : 'Criar etiqueta', () => {
+        const novoNome = nome.value.trim();
+        if (!novoNome) return;
+        if (etiquetasKanban.some(x => x.id !== e?.id && normalizar(x.nome) === normalizar(novoNome))) {
+          alert('Já existe uma etiqueta com esse nome.');
+          return;
+        }
+        const novas = e ? etiquetasKanban.map(x => x.id === e.id ? { ...x, nome: novoNome, cor: cor.value } : x) : [...etiquetasKanban];
+        if (!e) Kanban.etiqueta(novas, novoNome, cor.value);
+        if (salvar(tarefas, null, { etiquetas: novas })) {
+          montarFiltroEtiquetas();
+          renderizarQuadro();
+          gerenciarEtiquetas();
+        }
+      }));
+      if (e) linha.append(botaoKanban('Excluir etiqueta ' + e.nome, () => {
+        if (!confirm('Excluir a etiqueta ' + e.nome + '? As tarefas serão mantidas.')) return;
+        const retirar = t => t.etiquetas.includes(e.id)
+          ? Kanban.alterar(t, { etiquetas: t.etiquetas.filter(id => id !== e.id) }, 'Etiqueta removida · ' + e.nome) : t;
+        if (salvar(tarefas.map(retirar), null, {
+          etiquetas: etiquetasKanban.filter(x => x.id !== e.id), lixeira: lixeiraKanban.map(retirar)
+        })) {
+          etiquetasFiltradas.delete(e.id);
+          montarFiltroEtiquetas();
+          renderizarQuadro();
+          gerenciarEtiquetas();
+        }
+      }, '×'));
+      conteudoGerencia.append(linha);
+    };
+    montarLinha(null);
+    for (const e of etiquetasKanban) montarLinha(e);
+  });
+}
+buscar('#gerir-etiquetas').addEventListener('click', gerenciarEtiquetas);
+
+function abrirLixeira() {
+  abrirGerencia('Lixeira do Kanban', () => {
+    conteudoGerencia.append(elemento('p', 'Tarefas recuperáveis por 30 dias.', 'metadados'));
+    const lista = elemento('div');
+    const escolhas = new Map();
+    for (const t of lixeiraKanban) {
+      if (Date.parse(t.excluidaEm) + 30 * 86400000 <= Date.now()) continue;
+      const linha = elemento('div', null, 'linha');
+      const label = elemento('label', null, 'marcar');
+      const check = elemento('input');
+      check.type = 'checkbox';
+      escolhas.set(t.id, check);
+      label.append(check, document.createTextNode(t.texto));
+      linha.append(label, botaoKanban('Restaurar ' + t.texto, () => { restaurarTarefas([t.id]); abrirLixeira(); }, 'Restaurar'));
+      lista.append(linha);
+    }
+    if (!escolhas.size) lista.append(elemento('p', 'Lixeira vazia.'));
+    const ids = () => [...escolhas].filter(([, controle]) => controle.checked).map(([id]) => id);
+    conteudoGerencia.append(lista, botaoKanban('Restaurar selecionadas', () => {
+      if (ids().length) { restaurarTarefas(ids()); abrirLixeira(); }
+    }), botaoKanban('Excluir definitivamente', () => {
+      const alvo = new Set(ids());
+      if (alvo.size && confirm('Excluir definitivamente ' + alvo.size + ' tarefa(s)?')) {
+        if (salvar(tarefas, null, { lixeira: lixeiraKanban.filter(t => !alvo.has(t.id)) })) {
+          ultimaExclusao = ultimaExclusao.filter(id => !alvo.has(id));
+          buscar('#desfazer-lixeira').hidden = !ultimaExclusao.length;
+          abrirLixeira();
+        }
+      }
+    }));
+  });
+}
+buscar('#abrir-lixeira').addEventListener('click', abrirLixeira);
+
+const areaKanban = buscar('#area-kanban');
+const botaoCompacto = buscar('#compactar-kanban');
+const botaoTela = buscar('#tela-kanban');
+function aplicarVisualizacao() {
+  areaKanban.classList.toggle('kanban-compacto', preferenciasKanban.compacto);
+  botaoCompacto.setAttribute('aria-pressed', String(preferenciasKanban.compacto));
+}
+botaoCompacto.addEventListener('click', () => {
+  if (salvar(tarefas, null, { preferencias: { ...preferenciasKanban, compacto: !preferenciasKanban.compacto } })) aplicarVisualizacao();
+});
+function telaKanban(ativa) {
+  areaKanban.classList.toggle('kanban-tela', ativa);
+  botaoTela.textContent = ativa ? 'Sair da tela cheia' : 'Tela cheia';
+  botaoTela.setAttribute('aria-pressed', String(ativa));
+}
+botaoTela.addEventListener('click', () => telaKanban(!areaKanban.classList.contains('kanban-tela')));
+document.addEventListener('keydown', evento => {
+  if (evento.key === 'Escape' && !document.querySelector('dialog[open]')) telaKanban(false);
+});
+montarFiltroEtiquetas();
+aplicarVisualizacao();
+
 
 let dadosRadar;
 let pedidoRadar;
@@ -631,11 +1081,18 @@ async function compartilharNoticia(noticia) {
   }
 }
 
-function enviarAoKanban(titulo, descricao, url) {
-  abrirEditor(null);
-  buscar('#titulo-editor').textContent = 'Enviar ao Kanban';
-  formulario.elements.titulo.value = titulo;
-  formulario.elements.descricao.value = [descricao, url].filter(Boolean).join('\n\n');
+function enviarAoKanban(titulo, descricao, url, fonte) {
+  const chave = valor => {
+    try {
+      const limpa = new URL(valor);
+      limpa.hash = '';
+      for (const nome of [...limpa.searchParams.keys()]) if (/^utm_/i.test(nome)) limpa.searchParams.delete(nome);
+      return limpa.href.replace(/\/$/, '');
+    } catch { return valor; }
+  };
+  const repetida = tarefas.some(t => [t.referencia?.url, ...t.links].some(link => link && chave(link) === chave(url)));
+  if (repetida && !confirm('Este endereço já está associado a uma tarefa. Criar outra?')) return;
+  abrirEditor(null, { titulo, descricao, url, fonte });
   formulario.elements.titulo.select();
 }
 
@@ -695,7 +1152,7 @@ function montarNoticia(noticia, estilo, lazy) {
       () => atualizarLeitura([[noticia, { depois: !estado.depois }]]), Boolean(estado.depois)),
     botaoNoticia(estado.favorita ? 'Remover dos favoritos' : 'Favoritar', '★',
       () => atualizarLeitura([[noticia, { favorita: !estado.favorita }]]), Boolean(estado.favorita)),
-    botaoNoticia('Enviar ao Kanban', '⊞', () => enviarAoKanban(noticia.titulo, noticia.resumo, noticia.url)),
+    botaoNoticia('Enviar ao Kanban', '⊞', () => enviarAoKanban(noticia.titulo, noticia.resumo, noticia.url, noticia.fonte)),
     botaoNoticia('Compartilhar', '↗', () => compartilharNoticia(noticia))
   );
   corpo.append(metadados, titulo, elemento('p', noticia.resumo), ferramentas);
@@ -894,7 +1351,7 @@ function cartaoNorma(norma, titulo, relacoes) {
       detalhes.append(elemento('summary', 'Notícias relacionadas (' + noticias.length + ')'), lista);
       cartao.append(detalhes);
     }
-    if (norma.url) cartao.append(botaoNoticia('Enviar ao Kanban', '⊞', () => enviarAoKanban(norma.numero, norma.assunto, norma.url)));
+    if (norma.url) cartao.append(botaoNoticia('Enviar ao Kanban', '⊞', () => enviarAoKanban(norma.numero, norma.assunto, norma.url, norma.fonte ?? norma.casa)));
     return cartao;
 }
 
