@@ -547,50 +547,180 @@ function linkExterno(url, texto, classe) {
   return link;
 }
 
-function capaPadrao(noticia) {
-  const fonte = normalizar(noticia.fonte);
-  const cores = {
-    'receita federal': ['#103d37', '#358a71', '#b7e1b7'],
-    'ministerio da fazenda': ['#172e41', '#376a83', '#b7dfdf'],
-    'agencia senado': ['#26294d', '#5c65a0', '#d4d9ff'],
-    'portal contabeis': ['#103548', '#247081', '#b8eff0'],
-    jota: ['#32284b', '#79599a', '#e2c7f1'],
-    conjur: ['#44321d', '#91673b', '#ffe0a8'],
-    'valor economico': ['#234032', '#537c52', '#e3edb6']
-  };
-  const [escura, media, clara] = cores[fonte] ?? ['#1b3c32', '#4b7d61', '#d0e9b9'];
-  const norma = /\b(?:decreto|portaria|instrucao normativa|ato conjunto|resolucao|lei)\b/
-    .test(normalizar(noticia.titulo));
-  const desenho = norma
-    ? '<rect x="333" y="66" width="137" height="170" rx="12"/><path d="M360 113h83m-83 30h83m-83 30h64m-64 30h50"/>'
-    : '<path d="M283 122l117-63 117 63H283zm18 113h198m-210 14h222M324 142v73m50-73v73m52-73v73m50-73v73"/>';
-  const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360">'
-    + '<defs><linearGradient id="f" x2="100%" y2="100%"><stop stop-color="' + escura
-    + '"/><stop offset="1" stop-color="' + media + '"/></linearGradient></defs>'
-    + '<path fill="url(#f)" d="M0 0h800v360H0z"/><g fill="none" stroke="' + clara + '">'
-    + '<g opacity=".32" stroke-width="2"><circle cx="400" cy="153" r="135"/><circle cx="400" cy="153" r="164"/>'
-    + '<path d="M0 290Q160 195 305 292T800 236M0 310Q145 228 280 310T800 260"/></g>'
-    + '<g stroke-width="7" stroke-linecap="round" stroke-linejoin="round">' + desenho + '</g></g>'
-    + '<text x="400" y="320" fill="' + clara + '" text-anchor="middle" font-family="system-ui,sans-serif" '
-    + 'font-size="18" letter-spacing="5">' + (norma ? 'ATOS NORMATIVOS' : 'REFORMA TRIBUTÁRIA') + '</text></svg>';
-  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+
+const assuntoNoticias = buscar('#assunto-noticias');
+const fonteNoticias = buscar('#fonte-noticias');
+const chaveLeitura = 'hub-noticias-leitura-v1';
+const formatoMes = new Intl.DateTimeFormat('pt-BR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+let leituraNoticias = {};
+let estadoNoticias = 'todas';
+let radarAtivo = 'tributario';
+let relacoesNoticias = new Map();
+
+try {
+  const salvo = JSON.parse(localStorage.getItem(chaveLeitura) ?? '{}');
+  if (salvo && typeof salvo === 'object' && !Array.isArray(salvo)) leituraNoticias = salvo;
+} catch {
+  // O navegador pode restringir o armazenamento local.
 }
 
-function capaNoticia(noticia, carregarDepois) {
+function chaveNoticia(noticia) {
+  return noticia.id || noticia.canonico || noticia.url;
+}
+
+function lerEstado(noticia) {
+  return leituraNoticias[chaveNoticia(noticia)] ?? {};
+}
+
+function atualizarLeitura(novos, redesenhar = true) {
+  for (const [noticia, alteracao] of novos) {
+    leituraNoticias[chaveNoticia(noticia)] = { ...lerEstado(noticia), ...alteracao };
+  }
+  try {
+    localStorage.setItem(chaveLeitura, JSON.stringify(leituraNoticias));
+  } catch {
+    anunciar('O navegador não conseguiu salvar o estado de leitura.');
+  }
+  if (redesenhar) renderizarNoticias();
+}
+
+function usarNoticia(noticia) {
+  atualizarLeitura([[noticia, { lida: true, depois: false }]], false);
+  window.setTimeout(renderizarNoticias, 0);
+}
+
+function noticiaImagem(noticia, lazy) {
+  if (!noticia.imagem) return elemento('div', null, 'capa-noticia sem-imagem');
   const imagem = elemento('img', null, 'capa-noticia');
   imagem.alt = '';
   imagem.decoding = 'async';
-  if (carregarDepois) imagem.loading = 'lazy';
-  let foto;
+  if (lazy) imagem.loading = 'lazy';
   try {
     const url = new URL(noticia.imagem);
-    if (url.protocol === 'https:' || url.protocol === 'http:') foto = url.href;
+    if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Imagem inválida');
+    imagem.src = url.href;
+    imagem.addEventListener('error', () => imagem.replaceWith(elemento('div', null, 'capa-noticia sem-imagem')), { once: true });
+    return imagem;
   } catch {
-    // Registros antigos podem não ter uma URL de imagem.
+    return elemento('div', null, 'capa-noticia sem-imagem');
   }
-  if (foto) imagem.addEventListener('error', () => { imagem.src = capaPadrao(noticia); }, { once: true });
-  imagem.src = foto ?? capaPadrao(noticia);
-  return imagem;
+}
+
+function botaoNoticia(rotulo, icone, acao, ativo) {
+  const botao = elemento('button', icone, 'ferramenta-noticia');
+  botao.type = 'button';
+  botao.title = rotulo;
+  botao.setAttribute('aria-label', rotulo);
+  if (ativo !== undefined) botao.setAttribute('aria-pressed', String(ativo));
+  botao.addEventListener('click', acao);
+  return botao;
+}
+
+async function compartilharNoticia(noticia) {
+  try {
+    if (navigator.share) {
+      await navigator.share({ title: noticia.titulo, url: noticia.url });
+    } else if (navigator.clipboard) {
+      await navigator.clipboard.writeText(noticia.url);
+      anunciar('Link copiado.');
+    } else {
+      window.prompt('Copie o link original', noticia.url);
+    }
+  } catch (erro) {
+    if (erro.name !== 'AbortError') window.prompt('Copie o link original', noticia.url);
+  }
+}
+
+function enviarAoKanban(titulo, descricao, url) {
+  abrirEditor(null);
+  buscar('#titulo-editor').textContent = 'Enviar ao Kanban';
+  formulario.elements.titulo.value = titulo;
+  formulario.elements.descricao.value = [descricao, url].filter(Boolean).join('\n\n');
+  formulario.elements.titulo.select();
+}
+
+function noticiaRelacionada(noticia) {
+  const link = linkExterno(noticia.url, noticia.titulo);
+  link.addEventListener('click', () => usarNoticia(noticia));
+  return link;
+}
+
+function relacionadosNoticia(noticia) {
+  const itens = relacoesNoticias.get(chaveNoticia(noticia)) ?? [];
+  if (!itens.length) return null;
+  const detalhes = elemento('details', null, 'versoes-norma');
+  const lista = elemento('ul');
+  for (const item of itens) {
+    const linha = elemento('li');
+    if (item.titulo) {
+      linha.append(noticiaRelacionada(item));
+    } else {
+      const link = elemento('a', item.numero);
+      link.href = '#reforma';
+      link.addEventListener('click', () => {
+        ambitoNormas = ambitoNorma(item);
+        for (const botao of botoesAmbito) {
+          botao.setAttribute('aria-pressed', String(botao.dataset.ambito === ambitoNormas));
+        }
+        selecoesNormas[ambitoNormas].clear();
+        buscar('#buscar-normas').value = item.numero;
+        montarFiltrosNormas();
+        renderizarNormas();
+      });
+      linha.append(link);
+    }
+    lista.append(linha);
+  }
+  detalhes.append(elemento('summary', 'Relacionados (' + itens.length + ')'), lista);
+  return detalhes;
+}
+
+function montarNoticia(noticia, estilo, lazy) {
+  const cartao = elemento('article', null, 'noticia ' + estilo);
+  const metadados = elemento('div', null, 'origem-noticia');
+  const data = elemento('time', dataBR(noticia.data), 'metadados');
+  data.dateTime = noticia.publicadoEm || noticia.data;
+  const hora = noticia.publicadoEm?.match(/T(\d{2}:\d{2})/);
+  if (hora) data.textContent += ' · ' + hora[1];
+  metadados.append(elemento('span', noticia.fonte, 'selo'), data);
+  const corpo = elemento('div', null, 'corpo-noticia');
+  const titulo = elemento('h3');
+  titulo.append(noticiaRelacionada(noticia));
+  const estado = lerEstado(noticia);
+  const ferramentas = elemento('div', null, 'ferramentas-noticia');
+  ferramentas.append(
+    botaoNoticia(estado.lida ? 'Marcar como não lida' : 'Marcar como lida', '✓',
+      () => atualizarLeitura([[noticia, { lida: !estado.lida }]]), Boolean(estado.lida)),
+    botaoNoticia(estado.depois ? 'Remover de Ler depois' : 'Ler depois', '◷',
+      () => atualizarLeitura([[noticia, { depois: !estado.depois }]]), Boolean(estado.depois)),
+    botaoNoticia(estado.favorita ? 'Remover dos favoritos' : 'Favoritar', '★',
+      () => atualizarLeitura([[noticia, { favorita: !estado.favorita }]]), Boolean(estado.favorita)),
+    botaoNoticia('Enviar ao Kanban', '⊞', () => enviarAoKanban(noticia.titulo, noticia.resumo, noticia.url)),
+    botaoNoticia('Compartilhar', '↗', () => compartilharNoticia(noticia))
+  );
+  corpo.append(metadados, titulo, elemento('p', noticia.resumo), ferramentas);
+  const relacionados = relacionadosNoticia(noticia);
+  if (relacionados) corpo.append(relacionados);
+  cartao.append(noticiaImagem(noticia, lazy), corpo);
+  return cartao;
+}
+
+function pertenceAoRadar(noticia) {
+  return (noticia.radares ?? ['tributario']).includes(radarAtivo);
+}
+
+function montarOpcoesNoticias() {
+  const ativas = indiceNoticias.map(item => item.noticia).filter(pertenceAoRadar);
+  const controles = [
+    [seletorDia, [...new Set(ativas.map(n => n.data.slice(0, 7)))], 'Todos os meses', mes => formatoMes.format(new Date(mes + '-01T12:00Z'))],
+    [assuntoNoticias, [...new Set(ativas.flatMap(n => n.assuntos ?? []))].sort(), 'Todos os assuntos', texto => texto],
+    [fonteNoticias, [...new Set(ativas.map(n => n.fonte))].sort(), 'Todas as fontes', texto => texto]
+  ];
+  for (const [menu, valores, rotulo, formatar] of controles) {
+    const anterior = menu.value;
+    menu.replaceChildren(new Option(rotulo, ''), ...valores.map(valor => new Option(formatar(valor), valor)));
+    if (valores.includes(anterior)) menu.value = anterior;
+  }
 }
 
 function renderizarNoticias() {
@@ -602,30 +732,49 @@ function renderizarNoticias() {
   const atual = dataLocal(agora);
   agora.setDate(agora.getDate() - Math.max(0, periodo - 1));
   const inicio = dataLocal(agora);
-  const artigos = indiceNoticias.filter(({ noticia, pesquisa }) =>
-    (!seletorDia.value || noticia.data === seletorDia.value)
-    && (!periodo || (noticia.data >= inicio && noticia.data <= atual))
-    && termos.every(termo => pesquisa.includes(termo))
-  );
-  const destaque = !termos.length && !periodo && !seletorDia.value;
+  const artigos = indiceNoticias.filter(({ noticia, pesquisa }) => {
+    const estado = lerEstado(noticia);
+    return pertenceAoRadar(noticia)
+      && (!seletorDia.value || noticia.data.startsWith(seletorDia.value))
+      && (!assuntoNoticias.value || noticia.assuntos?.includes(assuntoNoticias.value))
+      && (!fonteNoticias.value || noticia.fonte === fonteNoticias.value)
+      && (!periodo || (noticia.data >= inicio && noticia.data <= atual))
+      && (estadoNoticias !== 'nao-lidas' || !estado.lida)
+      && (estadoNoticias !== 'depois' || estado.depois)
+      && (estadoNoticias !== 'favoritas' || estado.favorita)
+      && termos.every(termo => pesquisa.includes(termo));
+  });
   buscar('#total-noticias').textContent = artigos.length === 1 ? '1 notícia encontrada' : artigos.length + ' notícias encontradas';
   maisNoticias.hidden = artigos.length <= limiteNoticias;
+  let mesAnterior;
   for (const [indice, { noticia }] of artigos.slice(0, limiteNoticias).entries()) {
-    const link = linkExterno(noticia.url, null, indice === 0 && destaque ? 'noticia destaque' : 'noticia');
-    const metadados = elemento('div', null, 'origem-noticia');
-    const data = elemento('time', dataBR(noticia.data), 'metadados');
-    data.dateTime = noticia.data;
-    metadados.append(elemento('span', noticia.fonte, 'selo'), data);
-    const corpo = elemento('div', null, 'corpo-noticia');
-    corpo.append(
-      metadados,
-      elemento('h2', noticia.titulo), elemento('p', noticia.resumo)
-    );
-    link.append(capaNoticia(noticia, indice > 0), corpo);
-    lista.append(link);
+    const mes = noticia.data.slice(0, 7);
+    if (mes !== mesAnterior) {
+      lista.append(elemento('h2', formatoMes.format(new Date(mes + '-01T12:00Z')), 'mes-noticias'));
+      mesAnterior = mes;
+    }
+    const estilo = indice === 0 ? 'principal' : indice < 3 ? 'secundaria' : 'horizontal';
+    lista.append(montarNoticia(noticia, estilo, indice > 2));
   }
   if (!artigos.length) lista.append(elemento('p', 'Nenhuma notícia corresponde à pesquisa e aos filtros.', 'vazio'));
 }
+
+buscar('#estados-noticias').addEventListener('click', evento => {
+  const botao = evento.target.closest('[data-estado]');
+  if (!botao) return;
+  estadoNoticias = botao.dataset.estado;
+  for (const item of buscar('#estados-noticias').querySelectorAll('[data-estado]')) {
+    item.setAttribute('aria-pressed', String(item === botao));
+  }
+  reiniciarNoticias();
+});
+buscar('#ler-todas').addEventListener('click', () => {
+  const pendentes = indiceNoticias.map(item => item.noticia).filter(n => pertenceAoRadar(n) && !lerEstado(n).lida);
+  if (pendentes.length && window.confirm('Marcar ' + pendentes.length + ' notícias deste radar como lidas?')) {
+    atualizarLeitura(pendentes.map(n => [n, { lida: true }]));
+  }
+});
+
 
 function especieNorma(norma) {
   if (norma.casa) return 'projetos de lei';
@@ -733,6 +882,19 @@ function cartaoNorma(norma, titulo, relacoes) {
     const relacionados = relacoes.filter(relacao => !relacao.alteracao);
     if (alteracoes.length) cartao.append(detalhesRelacoes(alteracoes, 'Alterações legislativas'));
     if (relacionados.length) cartao.append(detalhesRelacoes(relacionados, 'Legislação e documentação relacionada'));
+    const noticias = relacoesNoticias.get(norma.id) ?? [];
+    if (noticias.length) {
+      const detalhes = elemento('details', null, 'versoes-norma');
+      const lista = elemento('ul');
+      for (const noticia of noticias) {
+        const item = elemento('li');
+        item.append(noticiaRelacionada(noticia));
+        lista.append(item);
+      }
+      detalhes.append(elemento('summary', 'Notícias relacionadas (' + noticias.length + ')'), lista);
+      cartao.append(detalhes);
+    }
+    if (norma.url) cartao.append(botaoNoticia('Enviar ao Kanban', '⊞', () => enviarAoKanban(norma.numero, norma.assunto, norma.url)));
     return cartao;
 }
 
@@ -780,19 +942,70 @@ function renderizarNormas() {
   if (!lista.children.length) lista.append(elemento('p', 'Nenhum registro corresponde à busca.', 'vazio'));
 }
 
+function indexarRelacoesNoticias(dados) {
+  const indice = new Map();
+  const tipos = {
+    'lei complementar': '(?:lei complementar|lc)',
+    'lei ordinaria': 'lei',
+    decreto: 'decreto',
+    'emenda constitucional': '(?:emenda constitucional|ec)',
+    'ato conjunto': 'ato conjunto',
+    'ato tecnico conjunto': 'ato tecnico conjunto',
+    resolucao: 'resolucao',
+    plp: 'plp',
+    'nota tecnica': '(?:nota tecnica|nt)'
+  };
+  for (const norma of [...dados.normas, ...(dados.projetos ?? [])]) {
+    const tipo = tipos[normalizar(norma.tipo)];
+    if (!tipo || !norma.id) continue;
+    const numeroAno = norma.numero.match(/(\d[\d.]*)\s*\/\s*(\d{4})/);
+    const numeroTecnico = normalizar(norma.tipo) === 'nota tecnica'
+      && norma.numero.match(/\b\d{4}\.\d{3}\b/);
+    const referencia = numeroAno
+      ? numeroAno[1].replace(/\./g, '\\.?') + '\\s*(?:/|de)\\s*' + numeroAno[2]
+      : numeroTecnico && numeroTecnico[0].replace('.', '\\.');
+    if (!referencia) continue;
+    const regra = new RegExp('\\b' + tipo + '\\s+(?:n[ºo.]?\\s*)?' + referencia + '\\b');
+    for (const { noticia, pesquisa } of indiceNoticias) {
+      if (!regra.test(pesquisa)) continue;
+      const chave = chaveNoticia(noticia);
+      if (!indice.has(chave)) indice.set(chave, []);
+      if (!indice.has(norma.id)) indice.set(norma.id, []);
+      indice.get(chave).push(norma);
+      indice.get(norma.id).push(noticia);
+    }
+  }
+  for (const { noticia } of indiceNoticias) {
+    const chave = chaveNoticia(noticia);
+    const citacoes = indice.get(chave) ?? [];
+    const palavras = new Set(normalizar(noticia.titulo).match(/\b[a-z]{5,}\b/g) ?? []);
+    const cobertura = new Set();
+    for (const norma of citacoes) {
+      for (const outra of indice.get(norma.id) ?? []) {
+        if (outra === noticia || outra.fonte === noticia.fonte) continue;
+        const distancia = Math.abs(Date.parse(outra.data) - Date.parse(noticia.data));
+        const termos = new Set(normalizar(outra.titulo).match(/\b[a-z]{5,}\b/g) ?? []);
+        if (distancia <= 3 * 86400000 && [...palavras].filter(palavra => termos.has(palavra)).length >= 3) {
+          cobertura.add(outra);
+        }
+      }
+    }
+    if (cobertura.size) indice.set(chave, [...citacoes, ...cobertura]);
+  }
+  return indice;
+}
+
 function prepararRadar(dados) {
   if (!dados?.noticias || !Array.isArray(dados.normas)) throw new Error('Histórico inválido.');
-  const diaAnterior = seletorDia.value;
   dadosRadar = dados;
   const dias = Object.keys(dadosRadar.noticias).sort().reverse();
   indiceNoticias = dias.flatMap(dia => dadosRadar.noticias[dia].map(noticia => ({
-    noticia, pesquisa: normalizar([noticia.titulo, noticia.resumo, noticia.fonte, ...(noticia.palavrasChave ?? [])].join(' '))
+    noticia, pesquisa: normalizar([noticia.titulo, noticia.resumo, noticia.fonte, ...(noticia.assuntos ?? []), ...(noticia.palavrasChave ?? [])].join(' '))
   })));
-  seletorDia.replaceChildren(new Option('Mais recentes', ''));
-  for (const dia of dias) {
-    seletorDia.add(new Option(dataBR(dia), dia));
-  }
-  if (Object.hasOwn(dadosRadar.noticias, diaAnterior)) seletorDia.value = diaAnterior;
+  indiceNoticias.sort((a, b) => b.noticia.data.localeCompare(a.noticia.data)
+    || (b.noticia.publicadoEm ?? '').localeCompare(a.noticia.publicadoEm ?? ''));
+  relacoesNoticias = indexarRelacoesNoticias(dados);
+  montarOpcoesNoticias();
   const atualizacao = buscar('#atualizacao-radar');
   const momento = new Date(dados.atualizadoEm ?? '');
   atualizacao.textContent = '';
@@ -824,12 +1037,14 @@ function reiniciarNoticias() {
 }
 seletorDia.addEventListener('change', reiniciarNoticias);
 periodoNoticias.addEventListener('change', reiniciarNoticias);
+assuntoNoticias.addEventListener('change', reiniciarNoticias);
+fonteNoticias.addEventListener('change', reiniciarNoticias);
 buscaNoticias.addEventListener('input', reiniciarNoticias);
 maisNoticias.addEventListener('click', () => {
   const indice = limiteNoticias;
   limiteNoticias += tamanhoPagina;
   renderizarNoticias();
-  buscar('#lista-noticias').children[indice]?.focus();
+  buscar('#lista-noticias').querySelectorAll('article h3 a')[indice]?.focus();
 });
 function rotulosNormas() {
   return ambitoNormas === 'mt' ? tiposEstaduais : tiposNorma;
@@ -869,19 +1084,29 @@ buscar('#buscar-normas').addEventListener('input', () => { if (dadosRadar) rende
 
 function navegar() {
   const rota = location.hash.slice(1);
-  const radar = rota === 'noticias' || rota === 'reforma';
+  const agro = rota === 'agro';
+  const radar = rota === 'noticias' || rota === 'reforma' || agro;
+  radarAtivo = agro ? 'agro' : 'tributario';
   buscar('#area-kanban').hidden = radar;
   buscar('#area-radar').hidden = !radar;
-  buscar('#noticias').hidden = rota !== 'noticias';
+  buscar('#noticias').hidden = rota !== 'noticias' && !agro;
   buscar('#reforma').hidden = rota !== 'reforma';
+  buscar('#abas-radar').hidden = agro;
+  buscar('#titulo-radar').textContent = agro ? 'Radar Agro' : 'Radar Tributário';
   document.querySelectorAll('.navegacao a, .abas a').forEach(link => {
     const atual = link.dataset.area
-      ? link.dataset.area === (radar ? 'radar' : 'kanban')
+      ? link.dataset.area === (agro ? 'agro' : radar ? 'radar' : 'kanban')
       : link.hash === '#' + rota;
     if (atual) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
-  if (radar) pedidoRadar ??= carregarRadar();
+  if (radar) {
+    pedidoRadar ??= carregarRadar();
+    if (dadosRadar) {
+      montarOpcoesNoticias();
+      reiniciarNoticias();
+    }
+  }
 }
 
 window.addEventListener('hashchange', navegar);

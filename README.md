@@ -16,6 +16,8 @@ O Hub lê as tarefas do painel anterior quando elas estão disponíveis no mesmo
 
 ## Arquivos
 
+- Radar Tributário e Radar Agro compartilham o acervo de notícias e o estado de leitura, favoritos e Ler depois. Esses dados e os cartões enviados ao Kanban ficam no navegador. A coleta inicial do Radar Agro inclui páginas públicas da Conab e do MAPA.
+
 - `index.html`, `hub.css` e `hub.js` formam a interface. Tarefas, tema e cores ficam no navegador. Backups antigos continuam válidos. Um backup novo inclui as cores e a importação acrescenta seus cartões ao quadro aberto.
 - `data/radar.json` mantém `noticias` por data, `normas`, `projetos` e a fila `projetosPendentes`. A cópia JavaScript serve o mesmo acervo para abertura por duplo clique.
 - `scripts/atualizar_radar.py` consulta os feeds da Agência Brasil, Agência Câmara, Agência Senado, Portal Contábeis, Receita Federal, JOTA e ConJur e páginas públicas do CGIBS e da Fazenda. Deduplica por URL, identificador e título por fonte. Busca fotos em metadados dos feeds e dos artigos.
@@ -29,6 +31,8 @@ O coletor lê o índice técnico da NFS-e e preserva versões reconhecidas. A ex
 ### Coleta complementar do DOU pelo INLabs
 
 O workflow disponibiliza os Secrets `INLABS_EMAIL` e `INLABS_PASSWORD` somente para **Consultar e interpretar edições do INLabs**. A coleta agendada olha os sete dias mais recentes. Em **Actions → Radar Tributário diário → Run workflow**, marque **modo_historico** para priorizar a Seção 1, suas extras e variantes. Informe em **dias_inlabs** o tamanho do lote, de 7 a 21 dias, e em **offset_inlabs** a distância entre a data de execução e o último dia do lote. Para 120 dias contados na mesma data, execute lotes de 14 dias com offsets 0, 14, 28, 42, 56, 70, 84 e 98, seguidos de um lote de 8 dias com offset 112. Se a execução passar para outro dia, recalcule o offset para manter as datas de destino.
+
+É possível informar até seis lotes consecutivos em **lotes_inlabs**. O campo **data_base_inlabs** fixa a referência no formato AAAA-MM-DD. Marque **historico_noticias** para consultar também as páginas anteriores das fontes Agro com paginação.
 
 Na coleta ordinária, o coletor consulta DO1, DO2, DO3, extras e variantes ZIP anunciadas no índice diário. O runner valida os ZIPs e XMLs em memória. O cache usa as impressões SHA-256 dos arquivos processados e marcadores dos dias concluídos. Alterações no coletor ou nas regras de classificação mudam a chave do cache. As execuções históricas retomam as pendências e as ordinárias continuam conferindo novas versões dos arquivos. Respostas HTML, HTTP 404 e XMLs inválidos ficam identificados nos logs para investigação. Somente os registros relevantes alimentam a biblioteca. A execução das demais fontes prossegue em caso de falha no INLabs.
 

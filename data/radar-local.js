@@ -10,7 +10,9 @@ window.radarLocal = {
         "url": "https://conjur.com.br/2026-dez-13/iniciativas-de-prevencao-fazem-tst-reduzir-condenacao-de-cooperativa-por-homofobia/",
         "id": "02a45a5eb83fd47208f22e31",
         "canonico": "https://conjur.com.br/2026-dez-13/iniciativas-de-prevencao-fazem-tst-reduzir-condenacao-de-cooperativa-por-homofobia/",
-        "imagem": "https://conjur.com.br/wp-content/uploads/2026/10/man-with-flag-lgbt-colors-hand-scaled.jpg"
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/10/man-with-flag-lgbt-colors-hand-scaled.jpg",
+        "radares": [],
+        "assuntos": []
       },
       {
         "data": "2026-12-13",
@@ -20,7 +22,13 @@ window.radarLocal = {
         "url": "https://conjur.com.br/2026-dez-13/reforma-tributaria-entre-a-furia-arrecadatoria-e-a-legitimidade-democratica/",
         "id": "643cd8313b5dba23e71d85a3",
         "canonico": "https://conjur.com.br/2026-dez-13/reforma-tributaria-entre-a-furia-arrecadatoria-e-a-legitimidade-democratica/",
-        "imagem": "https://conjur.com.br/wp-content/uploads/2026/07/reforma-tributaria-final-scaled-1.jpg"
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/07/reforma-tributaria-final-scaled-1.jpg",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       }
     ],
     "2026-12-12": [
@@ -31,7 +39,13 @@ window.radarLocal = {
         "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto (PIB). A…",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
         "id": "71ade8a14b16599ba6500d94",
-        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal"
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Política fiscal"
+        ]
       },
       {
         "data": "2026-12-12",
@@ -40,7 +54,14 @@ window.radarLocal = {
         "resumo": "O município de Maricá (RJ) recebeu a pedra fundamental da primeira fábrica de tratores dedicada à agricultura familiar no Brasil no início do mês. A ideia é que o novo maquinário seja ajustado às pequenas propriedades.…",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
         "id": "847bc7dd5aabb314a5fb9502",
-        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica"
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ]
       },
       {
         "data": "2026-12-12",
@@ -49,7 +70,13 @@ window.radarLocal = {
         "resumo": "Estudos apontam avanços e desafios na preparação para a Reforma Tributária , com contratos, créditos e sistemas entre as prioridades. Leia mais em https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-…",
         "url": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
         "id": "a4902cbbfa7228da57f05fb8",
-        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74550-cf22fc3bc30c88361293ac6fe5425212.jpg"
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74550-cf22fc3bc30c88361293ac6fe5425212.jpg",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       }
     ],
     "2026-12-11": [
@@ -60,7 +87,13 @@ window.radarLocal = {
         "resumo": "Dirbi 2027 terá 38 novos itens obrigatórios, incluindo incentivos regionais, benefícios à inovação e regimes especiais adaptados à CBS . Leia mais em https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-…",
         "url": "https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
         "id": "eea3ad2de5ffe19c1c1a282d",
-        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74649-d6298401712c8bdbb6849f363d6ab690.jpg"
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74649-d6298401712c8bdbb6849f363d6ab690.jpg",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       },
       {
         "data": "2026-12-11",
@@ -69,7 +102,14 @@ window.radarLocal = {
         "resumo": "Programa oferece descontos de até 90% em multas e juros e permite parcelamento de débitos em até 60 vezes. Leia mais em https://www.contabeis.com.br/noticias/81739/ms-sanciona-refis-2026-para-icms-e-itcd/",
         "url": "https://www.contabeis.com.br/noticias/81739/ms-sanciona-refis-2026-para-icms-e-itcd/",
         "id": "86dfef0258232bdcac02ebf3",
-        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74653-8b2526270bf16078e9b3fd07093a08d5.jpg"
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74653-8b2526270bf16078e9b3fd07093a08d5.jpg",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Renda e patrimonio"
+        ]
       },
       {
         "data": "2026-12-11",
@@ -78,7 +118,13 @@ window.radarLocal = {
         "resumo": "CNS pede prazo de 90 dias após a publicação da norma que fixa a alíquota da CBS . Entenda a discussão constitucional e o que depende de decisão do STF. Leia mais em https://www.contabeis.com.br/noticias/81718/cbs-…",
         "url": "https://www.contabeis.com.br/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
         "id": "17d4c6fd6f0e673de387c57b",
-        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74632-26fce7f9042ac1dc1eb5cf3297aaa2f3.jpg"
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74632-26fce7f9042ac1dc1eb5cf3297aaa2f3.jpg",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       },
       {
         "data": "2026-12-11",
@@ -87,7 +133,13 @@ window.radarLocal = {
         "resumo": "TCU homologa metodologia da CBS para 2028 e do redutor de compras públicas. Cálculo será realizado em 2027; percentual será fixado pelo Senado. Leia mais em https://www.contabeis.com.br/noticias/81715/cbs-em-2028-tcu-…",
         "url": "https://www.contabeis.com.br/noticias/81715/cbs-em-2028-tcu-homologa-metodologia-da-aliquota/",
         "id": "9393b7c90ae9f18e71d5932f",
-        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74629-987f01fbfdd5e3865a6c7ca29810f4ad.jpg"
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74629-987f01fbfdd5e3865a6c7ca29810f4ad.jpg",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       },
       {
         "data": "2026-12-11",
@@ -96,7 +148,13 @@ window.radarLocal = {
         "resumo": "A cobrança integral do novo tributo está prevista para 1º de janeiro de 2027",
         "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/cns-pede-ao-supremo-adiamento-e-noventena-para-a-cbs-em-2027",
         "id": "5df9f1278c7d6eb8d1979d79",
-        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/stf-adiamento-reforma-tributaria-150x150.jpg"
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/stf-adiamento-reforma-tributaria-150x150.jpg",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       },
       {
         "data": "2026-12-11",
@@ -105,7 +163,118 @@ window.radarLocal = {
         "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs",
         "resumo": "Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas",
         "id": "d00674781908615bca1da99c",
-        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs"
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
+      },
+      {
+        "data": "2026-12-11",
+        "fonte": "Conab",
+        "titulo": "Clima e entressafra influenciam preços de tomate e carne bovina na cesta básica de novembro",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/clima-e-entressafra-influenciam-precos-de-tomate-e-carne-bovina-na-cesta-basica-de-novembro",
+        "resumo": "Excesso de chuvas e calor reduziram a oferta de tomate, e a entressafra limitou a oferta de animais para abate; café em pó ficou mais barato em 20 capitais e acumula queda em 12 meses em todas as cidades pesquisadas",
+        "id": "b43576f91f3f340122ea6247",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-11T19:25:08-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/clima-e-entressafra-influenciam-precos-de-tomate-e-carne-bovina-na-cesta-basica-de-novembro"
+      },
+      {
+        "data": "2026-12-11",
+        "fonte": "MAPA",
+        "titulo": "SPA encerra quadriênio com recordes no crédito rural e avanços nas políticas agrícolas",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/spa-encerra-quadrienio-com-recordes-no-credito-rural-e-avancos-nas-politicas-agricolas",
+        "resumo": "Entre 2023 e 2026, ações de planejamento, seguro rural, comercialização e gestão de riscos fortaleceram os instrumentos de apoio ao produtor brasileiro",
+        "id": "8060cf7f2a8ef9332092823d",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-11T16:30:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/spa-encerra-quadrienio-com-recordes-no-credito-rural-e-avancos-nas-politicas-agricolas",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/spa-encerra-quadrienio-com-recordes-no-credito-rural-e-avancos-nas-politicas-agricolas/RETROSPECTIVASPAGuilhermeCamposJniorbannertop.png/@@images/ea1d8b9a-6dc4-4fa4-8e8d-349516ab7004.png"
+      }
+    ],
+    "2026-12-10": [
+      {
+        "data": "2026-12-10",
+        "fonte": "Conab",
+        "titulo": "Conab fará leilão de apoio a escoamento de 3,54 mil toneladas de laranja na próxima semana",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-fara-leilao-de-apoio-a-escoamento-de-3-54-mil-toneladas-de-laranja-na-proxima-semana",
+        "resumo": "A medida atende produtores do Pará, do Rio Grande do Sul e de Sergipe. Operação será realizada por meio de Pepro e contempla produção da safra 2026/27",
+        "id": "70633f069c0cdb9610753b8c",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-10T19:28:51-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-fara-leilao-de-apoio-a-escoamento-de-3-54-mil-toneladas-de-laranja-na-proxima-semana",
+        "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-fara-leilao-de-apoio-a-escoamento-de-3-54-mil-toneladas-de-laranja-na-proxima-semana/964da2e2-67a5-4db8-a6b4-f34938a29a8e.png/@@images/e0c880a1-463b-4654-aad0-a197514394e9.png"
+      },
+      {
+        "data": "2026-12-10",
+        "fonte": "Conab",
+        "titulo": "SANTA CATARINA - Conab doa 80 toneladas de leite em pó e 40 toneladas de feijão em dezembro",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/santa-catarina-conab-doa-80-toneladas-de-leite-em-po-e-40-toneladas-de-feijao-em-dezembro",
+        "resumo": "Produtos comprados de agricultores familiares do estado, por meio do Programa de Aquisição de Alimentos (PAA), serão destinados a ações de combate à fome em Santa Catarina, Rio de Janeiro e Minas Gerais",
+        "id": "36f4a5662ac688b524810742",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-10T14:47:12-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/santa-catarina-conab-doa-80-toneladas-de-leite-em-po-e-40-toneladas-de-feijao-em-dezembro"
+      }
+    ],
+    "2026-12-09": [
+      {
+        "data": "2026-12-09",
+        "fonte": "Conab",
+        "titulo": "Milho passa a integrar relação de produtos com acesso ao bônus do PGPAF no mês de dezembro",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/milho-passa-a-integrar-relacao-de-produtos-com-acesso-ao-bonus-do-pgpaf-no-mes-de-dezembro",
+        "resumo": "Desconto nas parcelas do Pronaf é de 1,09% para os agricultores familiares que produzem o cereal no estado da Bahia; laranja, manga e banana são os itens com maiores percentuais de bonificação",
+        "id": "a68f45647e357393e542e882",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-09T20:02:00-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/milho-passa-a-integrar-relacao-de-produtos-com-acesso-ao-bonus-do-pgpaf-no-mes-de-dezembro",
+        "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/milho-passa-a-integrar-relacao-de-produtos-com-acesso-ao-bonus-do-pgpaf-no-mes-de-dezembro/conab-pgpaf-milho-dezembro.png/@@images/fee1ef41-00c3-44d8-8d69-e61f4c8b5658.png"
+      },
+      {
+        "data": "2026-12-09",
+        "fonte": "MAPA",
+        "titulo": "Crédito rural para a agricultura empresarial soma R$ 182,2 bilhões nos cinco primeiros meses da safra 2026/2027",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027",
+        "resumo": "CPR registram crescimento de 3,4% e representam 49,1% do total concedido. Recursos equalizáveis já contratados somam R$ 33,7 bilhões, de uma programação de R$ 97,6 bilhões",
+        "id": "f55c92874576b712b266df5a",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-09T16:29:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027/capa-site-1150-x-700-1.png/@@images/0fa765fe-192c-4afb-8af9-a1e515000b19.png"
       }
     ],
     "2026-12-08": [
@@ -120,7 +289,13 @@ window.radarLocal = {
           "Altas rendas",
           "Dividendos"
         ],
-        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
+        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ]
       },
       {
         "data": "2026-12-08",
@@ -129,7 +304,13 @@ window.radarLocal = {
         "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
         "resumo": "As contribuições poderão ser encaminhadas até domingo (13/12)",
         "id": "0318a61237f346a4aaa8a130",
-        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos"
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ]
       },
       {
         "data": "2026-12-08",
@@ -138,7 +319,13 @@ window.radarLocal = {
         "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria",
         "resumo": "Novas medidas trazem mais flexibilidade para quitar débitos e regularizar a situação fiscal, ampliam o alcance da negociação e fortalecem a segurança dos acordos",
         "id": "2e9fcca26ddbf2afc37fa0d0",
-        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria"
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Fiscal operacional"
+        ]
       },
       {
         "data": "2026-12-08",
@@ -148,7 +335,47 @@ window.radarLocal = {
         "resumo": "Em Brasília, o secretário Robinson Barreirinhas e o assessor do ministro da Fazenda João Nobre apresentaram a criadores de conteúdo os efeitos esperados da Reforma, como cashback de cerca de R$ 10 bilhões para a…",
         "id": "bf4942e20adefc8274fa95bf",
         "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria",
-        "imagem": "https://live.staticflickr.com/65535/55694219727_6b4fd8b2e6_c.jpg"
+        "imagem": "https://live.staticflickr.com/65535/55694219727_6b4fd8b2e6_c.jpg",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
+      },
+      {
+        "data": "2026-12-08",
+        "fonte": "MAPA",
+        "titulo": "Mapa e Embratur discutem parceria para celebrar os 300 anos do café no Brasil",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-embratur-discutem-parceria-para-celebrar-os-300-anos-do-cafe-no-brasil",
+        "resumo": "Iniciativa prevê ações de promoção internacional do café brasileiro, participação em feiras e valorização de experiências turísticas nas regiões produtoras durante as comemorações de 2027",
+        "id": "56342ae5f08b2e019bc722a0",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-08T18:45:23-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-embratur-discutem-parceria-para-celebrar-os-300-anos-do-cafe-no-brasil",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-embratur-discutem-parceria-para-celebrar-os-300-anos-do-cafe-no-brasil/1.png/@@images/7fd84cc9-5ba2-4fa4-b96f-a0faa7050ffa.png"
+      },
+      {
+        "data": "2026-12-08",
+        "fonte": "MAPA",
+        "titulo": "Mapa destina mais de R$ 1,7 milhão em máquinas agrícolas a municípios de Santa Catarina",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-mais-de-r-1-7-milhao-em-maquinas-agricolas-a-municipios-de-santa-catarina",
+        "resumo": "Entrega de 18 equipamentos, entre tratores e caminhões, beneficiou municípios catarinenses por meio do Promaq",
+        "id": "0687371522a3b44658fca491",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Tecnologia, logística e clima"
+        ],
+        "publicadoEm": "2026-12-08T12:19:07-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-mais-de-r-1-7-milhao-em-maquinas-agricolas-a-municipios-de-santa-catarina",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-mais-de-r-1-7-milhao-em-maquinas-agricolas-a-municipios-de-santa-catarina/whatsapp-image-2026-12-08-at-10-45-37-5.jpeg/@@images/e64f4e33-18b8-4086-b40e-e3ab86471a54.jpeg"
       }
     ],
     "2026-12-07": [
@@ -158,7 +385,13 @@ window.radarLocal = {
         "titulo": "IBS e CBS: o que muda para as empresas com os novos regulamentos",
         "resumo": "O portal detalha mudanças nos prazos de recolhimento, na emissão de notas fiscais e nos regimes específicos.",
         "url": "https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas/",
-        "id": "url:https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas"
+        "id": "url:https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       },
       {
         "data": "2026-12-07",
@@ -171,7 +404,14 @@ window.radarLocal = {
           "CNPJ alfanumérico"
         ],
         "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria/nota-fiscal2-de-servico-eletronica-site.jpg/@@images/7d85b3dc-196a-4cef-bf84-3fa11b8a1b60.jpeg",
-        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria"
+        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional"
+        ]
       },
       {
         "data": "2026-12-07",
@@ -180,7 +420,14 @@ window.radarLocal = {
         "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
         "resumo": "A partir desta segunda-feira, 7/12, a NFS-e inclui aluguéis e condomínios. Calculadora oficial faz a conta dos novos tributos",
         "id": "6122b50c44669b92cc6defc5",
-        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria"
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional"
+        ]
       },
       {
         "data": "2026-12-07",
@@ -189,7 +436,60 @@ window.radarLocal = {
         "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
         "resumo": "Contrato prevê a organização do concurso público com 146 vagas para auditor fiscal e analista tributário; próxima etapa será a elaboração do edital e o planejamento das fases do concurso",
         "id": "269c495334b7ffd8f42475a8",
-        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira"
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
+        "radares": [],
+        "assuntos": []
+      },
+      {
+        "data": "2026-12-07",
+        "fonte": "MAPA",
+        "titulo": "Mapa e ABDI celebram ACT que fortalece parceria para inovação e transformação digital da agropecuária",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-abdi-celebram-act-que-fortalece-parceria-para-inovacao-e-transformacao-digital-da-agropecuaria",
+        "resumo": "Assinatura ocorreu durante evento Indústria 5.0 - O Encontro da Nova Indústria Brasil",
+        "id": "9e93e8d8ede2d3bd14f4ea16",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-07T19:50:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-abdi-celebram-act-que-fortalece-parceria-para-inovacao-e-transformacao-digital-da-agropecuaria",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-e-abdi-celebram-act-que-fortalece-parceria-para-inovacao-e-transformacao-digital-da-agropecuaria/55696203089_7f8659e2ea_c.jpg/@@images/e21744dd-ae85-4bff-ad3b-beb8f32fd95b.jpeg"
+      },
+      {
+        "data": "2026-12-07",
+        "fonte": "MAPA",
+        "titulo": "Encontro do Agro e Adidos Agrícolas 2026 tem visita técnica à Embrapa Semiárido, em Petrolina",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/encontro-do-agro-e-adidos-agricolas-2026-tem-visita-tecnica-a-embrapa-semiarido-em-petrolina",
+        "resumo": "Comitiva conheceu pesquisas e tecnologias voltadas à adaptação de fruteiras, ao manejo sustentável do solo e ao desenvolvimento da agricultura no Semiárido",
+        "id": "9215879f2637150ceec67aea",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-07T18:52:09-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/encontro-do-agro-e-adidos-agricolas-2026-tem-visita-tecnica-a-embrapa-semiarido-em-petrolina",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/encontro-do-agro-e-adidos-agricolas-2026-tem-visita-tecnica-a-embrapa-semiarido-em-petrolina/1.png/@@images/6750e61a-6010-46e0-8edc-0489a686d098.png"
+      },
+      {
+        "data": "2026-12-07",
+        "fonte": "MAPA",
+        "titulo": "Mapa, MGI e Sistema CNA firmam parceria para ampliar acesso de produtores rurais à ferramenta Meu Imóvel Rural",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-mgi-e-sistema-cna-firmam-parceria-para-ampliar-acesso-de-produtores-rurais-a-ferramenta-meu-imovel-rural",
+        "resumo": "Acordo de Cooperação foi assinado nesta segunda-feira (7), na sede da CNA, em Brasília (DF), e prevê ações de orientação e disseminação da plataforma",
+        "id": "bf80e76c3580f8df49212644",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-07T17:54:43-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-mgi-e-sistema-cna-firmam-parceria-para-ampliar-acesso-de-produtores-rurais-a-ferramenta-meu-imovel-rural",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-mgi-e-sistema-cna-firmam-parceria-para-ampliar-acesso-de-produtores-rurais-a-ferramenta-meu-imovel-rural/whatsapp-image-2026-12-07-at-16-54-43.jpeg/@@images/14528e42-e2f0-45ee-9306-99c37d2c284e.jpeg"
       }
     ],
     "2026-12-04": [
@@ -203,7 +503,14 @@ window.radarLocal = {
           "NF-e",
           "Documentos fiscais"
         ],
-        "id": "url:https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria"
+        "id": "url:https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional"
+        ]
       },
       {
         "data": "2026-12-04",
@@ -215,7 +522,45 @@ window.radarLocal = {
           "DeRE",
           "Obrigações acessórias"
         ],
-        "id": "url:https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12"
+        "id": "url:https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+        "radares": [],
+        "assuntos": []
+      },
+      {
+        "data": "2026-12-04",
+        "fonte": "Conab",
+        "titulo": "PARÁ - Oficina em assentamento produz bioinsumos para a transição agroecológica no cultivo de arroz",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/para-oficina-em-assentamento-produz-bioinsumos-para-a-transicao-agroecologica-no-cultivo-de-arroz",
+        "resumo": "A atividade ocorreu para fortalecer a transição agroecológica e a agroecologia na produção de arroz da agricultura familiar, camponesa e de povos e comunidades tradicionais",
+        "id": "d8eb03300c9523c244895863",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio",
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-04T19:15:00-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/para-oficina-em-assentamento-produz-bioinsumos-para-a-transicao-agroecologica-no-cultivo-de-arroz",
+        "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/para-oficina-em-assentamento-produz-bioinsumos-para-a-transicao-agroecologica-no-cultivo-de-arroz/whatsapp-image-2026-12-04-at-17-35-45.jpeg/@@images/8daed7df-1eaf-4197-8d33-d58248f97f6d.jpeg"
+      },
+      {
+        "data": "2026-12-04",
+        "fonte": "MAPA",
+        "titulo": "Ministro André de Paula recebe Conselho Diretor da Abiove e ouve prioridades da indústria para 2027",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-recebe-conselho-diretor-da-abiove-e-ouve-prioridades-da-industria-para-2027",
+        "resumo": "Reunião abordou desafios das cadeias da soja e do biodiesel, processamento nacional e propostas para ampliar a produção de biocombustíveis",
+        "id": "35fb1ee08f166be3341f8379",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-04T12:32:42-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-recebe-conselho-diretor-da-abiove-e-ouve-prioridades-da-industria-para-2027",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-recebe-conselho-diretor-da-abiove-e-ouve-prioridades-da-industria-para-2027/1.png/@@images/5edf6b55-9437-41de-8bd1-8b0f5bda9f2b.png"
       }
     ],
     "2026-12-03": [
@@ -226,7 +571,27 @@ window.radarLocal = {
         "resumo": "O comunicado trata da opção pelo regime específico do IBS e da CBS com efeitos em 2027.",
         "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
         "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs/rtv-banner-site.png/@@images/c8c598d8-9a8b-4ef4-b451-a60b6786b0e5.png",
-        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
+        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+        "radares": [],
+        "assuntos": []
+      },
+      {
+        "data": "2026-12-03",
+        "fonte": "Conab",
+        "titulo": "PARAÍBA - Municípios paraibanos são palco de intercâmbio internacional sobre abastecimento, agricultura familiar e segurança alimentar",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/paraiba-municipios-paraibanos-sao-palco-de-intercambio-internacional-sobre-abastecimento-agricultura-familiar-e-seguranca-alimentar",
+        "resumo": "Missão técnica promoveu a troca de experiências sobre políticas públicas, produção, comercialização e abastecimento de alimentos",
+        "id": "b98b5dbec5b1fda91bac52c3",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-03T19:19:00-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/paraiba-municipios-paraibanos-sao-palco-de-intercambio-internacional-sobre-abastecimento-agricultura-familiar-e-seguranca-alimentar",
+        "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/paraiba-municipios-paraibanos-sao-palco-de-intercambio-internacional-sobre-abastecimento-agricultura-familiar-e-seguranca-alimentar/missao-tecnica-paraiba-1.png/@@images/cc843337-53d0-4179-a117-2b1daf6cabfb.png"
       }
     ],
     "2026-12-02": [
@@ -236,7 +601,13 @@ window.radarLocal = {
         "titulo": "Fazenda e CGIBS anunciam ajustes aos regulamentos da CBS e do IBS",
         "resumo": "A publicação apresenta mudanças para esclarecer regras operacionais e preparar sistemas para a implementação da reforma.",
         "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria",
-        "id": "url:https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria"
+        "id": "url:https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       },
       {
         "data": "2026-12-02",
@@ -245,7 +616,13 @@ window.radarLocal = {
         "resumo": "A Receita apresenta o Programa Nacional de Conformidade Tributária para 2027 e as condições para afastar penalidades por divergência interpretativa.",
         "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
         "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/rtv-banner-site.png/@@images/d699bb82-c3c5-498e-8fc7-7b708c97d2f1.png",
-        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Fiscal operacional"
+        ]
       },
       {
         "data": "2026-12-02",
@@ -257,7 +634,9 @@ window.radarLocal = {
           "DeRE",
           "Obrigações acessórias"
         ],
-        "id": "url:https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere"
+        "id": "url:https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
+        "radares": [],
+        "assuntos": []
       }
     ],
     "2026-11-30": [
@@ -267,7 +646,13 @@ window.radarLocal = {
         "titulo": "STF e STJ discutem a organização dos julgamentos de IBS e CBS",
         "resumo": "A reportagem acompanha os preparativos dos tribunais para lidar com os litígios dos novos tributos.",
         "url": "https://valor.globo.com/legislacao/noticia/2026/11/30/stf-e-stj-comecam-a-desenhar-sistema-para-julgamentos-do-ibs-e-cbs.ghtml",
-        "id": "url:https://valor.globo.com/legislacao/noticia/2026/11/30/stf-e-stj-comecam-a-desenhar-sistema-para-julgamentos-do-ibs-e-cbs.ghtml"
+        "id": "url:https://valor.globo.com/legislacao/noticia/2026/11/30/stf-e-stj-comecam-a-desenhar-sistema-para-julgamentos-do-ibs-e-cbs.ghtml",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       }
     ],
     "2026-11-27": [
@@ -283,7 +668,48 @@ window.radarLocal = {
           "Altas rendas"
         ],
         "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos/banner-noticia-consulta-publica.png/@@images/e02c3056-a439-4d78-b71e-7c41cc1975ac.png",
-        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos"
+        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ]
+      },
+      {
+        "data": "2026-11-27",
+        "fonte": "Conab",
+        "titulo": "Delegação chinesa de tecnologia agrícola se reúne em Brasília para discutir projetos de digitalização da agricultura familiar",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/delegacao-chinesa-de-tecnologia-agricola-se-reune-em-brasilia-para-discutir-projetos-de-digitalizacao-da-agricultura-familiar",
+        "resumo": "Reunião ocorreu na sede da Companhia e tratou do intercâmbio de sistemas de agricultura digital.",
+        "id": "f48588cb19187745fabf3e5c",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-11-27T18:55:48-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/delegacao-chinesa-de-tecnologia-agricola-se-reune-em-brasilia-para-discutir-projetos-de-digitalizacao-da-agricultura-familiar"
+      },
+      {
+        "data": "2026-11-27",
+        "fonte": "Conab",
+        "titulo": "Boletim da Conab aponta avanço da soja e impactos das chuvas sobre lavouras",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/boletim-da-conab-aponta-avanco-da-soja-e-impactos-das-chuvas-sobre-lavouras",
+        "resumo": "Plantio da oleaginosa foi concluído em Mato Grosso e supera a média quinquenal em Goiás",
+        "id": "f760672a6965e68174a4dca7",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-11-27T18:27:00-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/boletim-da-conab-aponta-avanco-da-soja-e-impactos-das-chuvas-sobre-lavouras",
+        "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/boletim-da-conab-aponta-avanco-da-soja-e-impactos-das-chuvas-sobre-lavouras/26-11-26-bma-de-novembro-4-bma_destaque-novo-site.jpeg/@@images/836b3494-c460-44ab-bbe8-368c89eb100a.jpeg"
       }
     ],
     "2026-11-24": [
@@ -298,7 +724,14 @@ window.radarLocal = {
           "CBS",
           "IBS"
         ],
-        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Regimes e agro"
+        ]
       },
       {
         "data": "2026-11-24",
@@ -310,7 +743,13 @@ window.radarLocal = {
           "CBS",
           "Piloto"
         ],
-        "id": "url:https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-receita-federal-amplia-acesso-a-ambiente-de-producao-restrita-da-cbs"
+        "id": "url:https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-receita-federal-amplia-acesso-a-ambiente-de-producao-restrita-da-cbs",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       }
     ],
     "2026-11-18": [
@@ -324,7 +763,13 @@ window.radarLocal = {
           "PLP 299/2026",
           "Ajuste fiscal"
         ],
-        "id": "url:https://www12.senado.leg.br/noticias/materias/2026/11/18/senado-completa-votacao-e-ajuste-fiscal-segue-para-a-camara"
+        "id": "url:https://www12.senado.leg.br/noticias/materias/2026/11/18/senado-completa-votacao-e-ajuste-fiscal-segue-para-a-camara",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Política fiscal"
+        ]
       }
     ],
     "2026-11-17": [
@@ -335,7 +780,9 @@ window.radarLocal = {
         "resumo": "Em audiência na Comissão de Assuntos Econômicos, o Ministério da Fazenda apresentou estimativas e discutiu os efeitos da reforma sobre o consumo.",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/11/17/no-senado-ministro-da-fazenda-defende-novo-tributo-sobre-o-consumo",
         "imagem": "https://www12.senado.leg.br/noticias/materias/2026/11/17/no-senado-ministro-da-fazenda-defende-novo-tributo-sobre-o-consumo/20261117_00534sc.jpg/mural/imagem_materia",
-        "id": "url:https://www12.senado.leg.br/noticias/materias/2026/11/17/no-senado-ministro-da-fazenda-defende-novo-tributo-sobre-o-consumo"
+        "id": "url:https://www12.senado.leg.br/noticias/materias/2026/11/17/no-senado-ministro-da-fazenda-defende-novo-tributo-sobre-o-consumo",
+        "radares": [],
+        "assuntos": []
       },
       {
         "data": "2026-11-17",
@@ -347,7 +794,9 @@ window.radarLocal = {
           "ICMS",
           "Autorregularização"
         ],
-        "id": "url:https://www5.sefaz.mt.gov.br/web/sefaz/w/integra-mt-vai-ampliar-oportunidades-de-autorregulariza%C3%A7%C3%A3o-fiscal-em-mato-grosso"
+        "id": "url:https://www5.sefaz.mt.gov.br/web/sefaz/w/integra-mt-vai-ampliar-oportunidades-de-autorregulariza%C3%A7%C3%A3o-fiscal-em-mato-grosso",
+        "radares": [],
+        "assuntos": []
       }
     ],
     "2026-11-12": [
@@ -363,7 +812,13 @@ window.radarLocal = {
           "DeRE",
           "IBS"
         ],
-        "id": "url:https://www.cgibs.gov.br/cgibs-aprova-ajustes-ao-regulamento-do-ibs-e-prorroga-a-dere-em-reuniao-em-joinville"
+        "id": "url:https://www.cgibs.gov.br/cgibs-aprova-ajustes-ao-regulamento-do-ibs-e-prorroga-a-dere-em-reuniao-em-joinville",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ]
       }
     ],
     "2026-11-11": [
@@ -377,7 +832,13 @@ window.radarLocal = {
           "Ajuste fiscal",
           "Agronegócio"
         ],
-        "id": "url:https://www.camara.leg.br/noticias/1318603-ministro-do-planejamento-anuncia-novas-medidas-de-ajuste-fiscal-para-2027"
+        "id": "url:https://www.camara.leg.br/noticias/1318603-ministro-do-planejamento-anuncia-novas-medidas-de-ajuste-fiscal-para-2027",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Política fiscal"
+        ]
       }
     ],
     "2026-10-29": [
@@ -392,7 +853,13 @@ window.radarLocal = {
           "IBS",
           "CBS"
         ],
-        "id": "url:https://noticias.stf.jus.br/postsnoticias/stf-abre-consulta-sobre-propostas-preliminares-relativas-ao-contencioso-judicial-da-reforma-tributaria-do-consumo"
+        "id": "url:https://noticias.stf.jus.br/postsnoticias/stf-abre-consulta-sobre-propostas-preliminares-relativas-ao-contencioso-judicial-da-reforma-tributaria-do-consumo",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       }
     ],
     "2026-10-28": [
@@ -406,7 +873,13 @@ window.radarLocal = {
           "IBS",
           "Comitê Gestor"
         ],
-        "id": "url:https://www.cgibs.gov.br/comite-gestor-do-ibs-e-uniao-assinam-contrato-de-operacao-de-credito-para-financiar-a-implantacao-do-orgao"
+        "id": "url:https://www.cgibs.gov.br/comite-gestor-do-ibs-e-uniao-assinam-contrato-de-operacao-de-credito-para-financiar-a-implantacao-do-orgao",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       }
     ],
     "2026-10-27": [
@@ -421,7 +894,13 @@ window.radarLocal = {
           "CONFAZ",
           "ICMS"
         ],
-        "id": "url:https://www5.sefaz.mt.gov.br/web/sefaz/w/refis-iii-passa-a-incluir-d%C3%A9bitos-at%C3%A9-abril-de-2026-com-descontos-de-at%C3%A9-90-"
+        "id": "url:https://www5.sefaz.mt.gov.br/web/sefaz/w/refis-iii-passa-a-incluir-d%C3%A9bitos-at%C3%A9-abril-de-2026-com-descontos-de-at%C3%A9-90-",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Política fiscal"
+        ]
       }
     ],
     "2026-10-20": [
@@ -437,7 +916,13 @@ window.radarLocal = {
           "PIS",
           "Cofins"
         ],
-        "id": "url:https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022675"
+        "id": "url:https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D022675",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       }
     ],
     "2026-10-15": [
@@ -452,7 +937,9 @@ window.radarLocal = {
           "IBS",
           "CBS"
         ],
-        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-atualiza-o-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-3"
+        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-atualiza-o-balanco-de-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-3",
+        "radares": [],
+        "assuntos": []
       }
     ],
     "2026-10-14": [
@@ -467,7 +954,9 @@ window.radarLocal = {
           "ICMS",
           "IBS"
         ],
-        "id": "url:https://www5.sefaz.mt.gov.br/w/sefaz-orienta-munic%C3%ADpios-sobre-mudan%C3%A7as-na-arrecada%C3%A7%C3%A3o-com-novo-sistema-tribut%C3%A1rio"
+        "id": "url:https://www5.sefaz.mt.gov.br/w/sefaz-orienta-munic%C3%ADpios-sobre-mudan%C3%A7as-na-arrecada%C3%A7%C3%A3o-com-novo-sistema-tribut%C3%A1rio",
+        "radares": [],
+        "assuntos": []
       }
     ],
     "2026-10-09": [
@@ -481,7 +970,14 @@ window.radarLocal = {
           "CBS",
           "DF-e"
         ],
-        "id": "url:https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/reforma-tributaria-86-dos-documentos-fiscais-de-empresas-obrigadas-ja-trazem-destaque-da-cbs"
+        "id": "url:https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/reforma-tributaria-86-dos-documentos-fiscais-de-empresas-obrigadas-ja-trazem-destaque-da-cbs",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional"
+        ]
       }
     ],
     "2026-07-31": [
@@ -494,7 +990,9 @@ window.radarLocal = {
         "palavrasChave": [
           "CNPJ alfanumérico"
         ],
-        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/julho/receita-federal-gera-o-primeiro-cnpj-em-formato-alfanumerico"
+        "id": "url:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/julho/receita-federal-gera-o-primeiro-cnpj-em-formato-alfanumerico",
+        "radares": [],
+        "assuntos": []
       }
     ],
     "2026-07-20": [
@@ -505,7 +1003,9 @@ window.radarLocal = {
         "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
         "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
         "id": "23b41b3f3bbaab2354724575",
-        "canonico": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico"
+        "canonico": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
+        "radares": [],
+        "assuntos": []
       }
     ],
     "2026-01-14": [
@@ -515,7 +1015,13 @@ window.radarLocal = {
         "titulo": "Sanção da segunda etapa da regulamentação da Reforma Tributária",
         "resumo": "A publicação aborda a sanção com vetos e a criação do Comitê Gestor do IBS.",
         "url": "https://conjur.com.br/2026-jan-14/lula-sanciona-com-vetos-ultimo-projeto-sobre-a-reforma-tributaria/",
-        "id": "url:https://conjur.com.br/2026-jan-14/lula-sanciona-com-vetos-ultimo-projeto-sobre-a-reforma-tributaria"
+        "id": "url:https://conjur.com.br/2026-jan-14/lula-sanciona-com-vetos-ultimo-projeto-sobre-a-reforma-tributaria",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       }
     ],
     "2025-12-23": [
@@ -525,7 +1031,9 @@ window.radarLocal = {
         "titulo": "Receita e CGIBS anunciam regras de adaptação às obrigações acessórias",
         "resumo": "A publicação explica o período de adaptação previsto no Ato Conjunto RFB/CGIBS nº 1 para a etapa inicial da reforma.",
         "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2025/dezembro/receita-federal-e-comite-gestor-do-ibs-definem-regras-de-obrigacoes-acessorias-da-reforma-tributaria-para-inicio-de-2026/",
-        "id": "url:https://www.gov.br/fazenda/pt-br/assuntos/noticias/2025/dezembro/receita-federal-e-comite-gestor-do-ibs-definem-regras-de-obrigacoes-acessorias-da-reforma-tributaria-para-inicio-de-2026"
+        "id": "url:https://www.gov.br/fazenda/pt-br/assuntos/noticias/2025/dezembro/receita-federal-e-comite-gestor-do-ibs-definem-regras-de-obrigacoes-acessorias-da-reforma-tributaria-para-inicio-de-2026",
+        "radares": [],
+        "assuntos": []
       }
     ],
     "2025-01-16": [
@@ -535,7 +1043,13 @@ window.radarLocal = {
         "titulo": "Sanção da lei que regulamenta a Reforma Tributária do consumo",
         "resumo": "O portal acompanha a sanção com vetos do projeto convertido na LC 214/2025.",
         "url": "https://www.jota.info/tributos/regulamentacao-da-reforma-tributaria-e-sancionada-com-vetos-pelo-presidente-lula",
-        "id": "url:https://www.jota.info/tributos/regulamentacao-da-reforma-tributaria-e-sancionada-com-vetos-pelo-presidente-lula"
+        "id": "url:https://www.jota.info/tributos/regulamentacao-da-reforma-tributaria-e-sancionada-com-vetos-pelo-presidente-lula",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ]
       }
     ]
   },

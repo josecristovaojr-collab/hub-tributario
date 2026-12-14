@@ -18,6 +18,7 @@
       <nav class="navegacao" aria-label="Menu principal">
         <a href="#kanban" data-area="kanban">Kanban</a>
         <a href="#noticias" data-area="radar">Radar Tributário</a>
+        <a href="#agro" data-area="agro">Radar Agro</a>
       </nav>
       <div class="relogio"><time id="hora" aria-label="Hora local"></time><span id="data-atual"></span></div>
       <button type="button" id="tema"></button>
@@ -59,7 +60,7 @@
     </section>
     <section id="area-radar" aria-labelledby="titulo-radar" hidden>
       <div class="titulo-area"><h1 id="titulo-radar">Radar Tributário</h1></div>
-      <nav class="abas" aria-label="Seções do Radar">
+      <nav class="abas" id="abas-radar" aria-label="Seções do Radar">
         <a href="#noticias">Notícias</a>
         <a href="#reforma">Legislação Tributária</a>
       </nav>
@@ -70,11 +71,20 @@
             <input id="buscar-noticias" type="search" placeholder="Buscar notícias por título, assunto ou fonte..." aria-label="Buscar notícias por título, assunto ou fonte">
           </label>
           <label>Período <select id="periodo-noticias">
-            <option value="">Todas</option><option value="7">Últimos 7 dias</option>
+            <option value="">Todo o período</option><option value="1">Hoje</option><option value="7">Últimos 7 dias</option>
             <option value="15">Últimos 15 dias</option><option value="30">Últimos 30 dias</option>
             <option value="60">Últimos 60 dias</option>
           </select></label>
-          <label>Publicação <select id="dia-noticias"></select></label>
+          <label>Mês <select id="dia-noticias"></select></label>
+          <label>Assunto <select id="assunto-noticias"></select></label>
+          <label>Fonte <select id="fonte-noticias"></select></label>
+        </div>
+        <div class="linha chips" id="estados-noticias" role="group" aria-label="Organização das notícias">
+          <button type="button" data-estado="todas" aria-pressed="true">Todas</button>
+          <button type="button" data-estado="nao-lidas" aria-pressed="false">Não lidas</button>
+          <button type="button" data-estado="depois" aria-pressed="false">Ler depois</button>
+          <button type="button" data-estado="favoritas" aria-pressed="false">Favoritas</button>
+          <button type="button" id="ler-todas">Marcar todas como lidas</button>
         </div>
         <div class="linha detalhes-radar">
           <p id="total-noticias" class="metadados" role="status"></p>

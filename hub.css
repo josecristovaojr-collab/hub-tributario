@@ -129,6 +129,32 @@ button:hover:not(:disabled), .navegacao a:hover, .abas a:hover { box-shadow: ins
 .versoes-norma li a { margin-top: 4px; }
 .noticia { color: inherit; text-decoration: none; display: block; border-radius: 18px; padding: 0; overflow: hidden; }
 .noticia:hover { border-color: var(--acao); }
+.noticias { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.mes-noticias { grid-column: 1 / -1; margin: 8px 0 0; font-size: .95rem; text-transform: capitalize; }
+.noticia.principal { grid-column: 1; grid-row: span 2; background: var(--superficie); }
+.noticia.principal .capa-noticia { aspect-ratio: 16 / 8; }
+.noticia.principal h3 { font-size: clamp(1.3rem, 2.5vw, 2rem); }
+.noticia.secundaria .capa-noticia { aspect-ratio: 16 / 5; }
+.noticia.horizontal { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 165px) minmax(0, 1fr); }
+.noticia.horizontal .capa-noticia { height: 100%; min-height: 100px; }
+.noticia h3 { font-size: 1.08rem; margin: 8px 0 0; }
+.noticia h3 a { color: inherit; text-decoration: none; }
+.noticia h3 a:hover { text-decoration: underline; }
+.sem-imagem { background: var(--superficie); border-bottom: 1px solid var(--linha); }
+.noticia.principal .sem-imagem, .noticia.secundaria .sem-imagem {
+  aspect-ratio: auto;
+  height: 6px;
+  background: linear-gradient(90deg, #E8B931, var(--superficie));
+}
+.ferramentas-noticia { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 8px; }
+.ferramenta-noticia { padding: 3px 8px; font-size: .95rem; min-width: 30px; }
+.ferramenta-noticia[aria-pressed="true"] { color: var(--texto); background: var(--superficie); border-color: #D49A16; }
+#estados-noticias { margin-top: 10px; }
+@media (max-width: 680px) {
+  .noticias { grid-template-columns: minmax(0, 1fr); }
+  .noticia.principal { grid-row: auto; }
+  .noticia.horizontal { grid-template-columns: minmax(0, 76px) minmax(0, 1fr); }
+}
 .capa-noticia { display: block; width: 100%; aspect-ratio: 16 / 8; object-fit: cover; background: var(--superficie); }
 .corpo-noticia { padding: 15px 17px 18px; }
 .origem-noticia { display: flex; gap: 7px 10px; align-items: center; flex-wrap: wrap; }

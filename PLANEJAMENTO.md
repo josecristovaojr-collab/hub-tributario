@@ -639,3 +639,27 @@ O teste local do acervo verifica identificadores, relações, versões e igualda
 ### Conferência para a publicação
 
 A publicação e os lotes históricos foram autorizados no comando de aceleração. Na conferência dos 13 casos duvidosos, o Ato Declaratório nº 31/2026 voltou à biblioteca por ratificar convênios ICMS. Os outros 12 ficaram fora da proposta. Uma amostra reproduzível de 27 exclusões, distribuída pelos motivos do filtro, manteve as decisões verificadas. A versão proposta para publicação contém 118 documentos e seis projetos.
+
+A implantação do commit `c0cd41e` foi concluída. O JSON do GitHub Pages tem a mesma impressão SHA-256 do arquivo local. No Edge, a biblioteca exibiu 110 registros nacionais e 14 estaduais, incluindo os dois PLPs, o Ato Declaratório nº 31 e o manual da DeRE. A navegação estadual e a disposição dos controles foram conferidas também em emulação com 400 px de largura. Os 21 testes locais passaram. [Execução de implantação](https://github.com/josecristovaojr-collab/hub-tributario/actions/runs/49171686077)
+
+Na tentativa de disparo manual do lote autenticado, a revisão automática reconheceu apenas a autorização local anterior. O reprocessamento ficou pendente de confirmação explícita no chat. A validação do novo filtro com arquivos do INLabs em produção continua sendo a condição para iniciar o desenvolvimento dos dois radares.
+
+Na sondagem preparatória do Radar Agro, foram lidas páginas públicas da Conab, do MAPA e da CNA. O extrator reconheceu título, descrição, data e imagem nas amostras da Conab e do MAPA. A amostra da CNA exigirá extração específica da data. Ainda será preciso validar os respectivos índices e o histórico antes de integrar essas fontes.
+
+Com a confirmação explícita no chat, o reprocessamento autenticado foi disparado na branch `main`, com janela de 14 dias e offset zero. A revisão automática impediu uma segunda submissão enquanto a primeira ainda estava sendo confirmada. O GitHub registrou uma única execução. [Execução de reprocessamento](https://github.com/josecristovaojr-collab/hub-tributario/actions/runs/49172759186)
+
+Os índices públicos da Conab e do MAPA exibiram links de artigos e paginação. Os índices da CNA e da Embrapa exibiram links de artigos. A tentativa de acesso ao índice do CEPEA retornou HTTP 403. Essas sondagens antecedem a integração dos coletores.
+
+### Reprocessamento validado em produção
+
+O lote de 30/11 a 13/12 autenticou, leu 49 ZIPs com 37.499 publicações e forneceu 66 registros ao integrador. O integrador acrescentou 21 e conciliou 45 duplicidades. Outros coletores acrescentaram ou atualizaram 14 normas. O site passou a servir 153 documentos e seis projetos, com os 118 identificadores do acervo revisado preservados. O coletor distinguiu 35 respostas HTML de um arquivo inválido. A causa das respostas HTML continua pendente de confirmação pela Imprensa Nacional. [Execução inicial](https://github.com/josecristovaojr-collab/hub-tributario/actions/runs/49172759186)
+
+O lote histórico de 16/11 a 29/11 leu 17 ZIPs com 4.260 publicações, registrou 11 respostas HTML, acrescentou 48 registros, atualizou quatro e conciliou seis duplicidades. [Execução histórica](https://github.com/josecristovaojr-collab/hub-tributario/actions/runs/49201109709)
+
+O próximo recorte histórico vai de 16/08 a 15/11/2026. A execução manual aceita lotes consecutivos e uma data-base fixa para preservar o recorte após a virada do dia.
+
+### Entrega inicial dos radares
+
+O Radar Tributário e o Radar Agro usam o mesmo índice, layout e armazenamento de leitura e favoritos. O acervo inicial foi reclassificado e recebeu 16 notícias das páginas públicas da Conab e do MAPA, oito de cada fonte. Foram encontrados 32 registros tributários e 18 agropecuários na amostra local. A cobertura de 60 dias está pendente de execução histórica e conferência. CNA, Embrapa e CEPEA permanecem candidatos.
+
+O teste local verificou a aba Radar Agro, as notícias em layout híbrido, a marcação e remoção de favorito e o preenchimento do editor do Kanban com título, descrição e URL. Foram executados 23 testes automatizados. A validação completa do compartilhamento, do salvamento no Kanban, dos filtros, do tema escuro e da visualização móvel dos radares permanece pendente.
