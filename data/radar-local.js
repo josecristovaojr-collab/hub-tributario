@@ -1297,6 +1297,15 @@ window.radarLocal = {
           "pagina": "67",
           "natureza": "publicação original",
           "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04%2F12%2F2026&jornal=515&pagina=67"
+        },
+        {
+          "id": "52312599",
+          "data": "2026-11-24",
+          "secao": "DO1",
+          "edicao": "220",
+          "pagina": "51",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=51"
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04%2F12%2F2026&jornal=515&pagina=66"
@@ -1472,6 +1481,15 @@ window.radarLocal = {
           "pagina": "145",
           "natureza": "publicação original",
           "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03%2F12%2F2026&jornal=515&pagina=145"
+        },
+        {
+          "id": "52358343",
+          "data": "2026-11-26",
+          "secao": "DO1",
+          "edicao": "222",
+          "pagina": "98",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=26%2F11%2F2026&jornal=515&pagina=98"
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=03%2F12%2F2026&jornal=515&pagina=146"
@@ -2216,6 +2234,380 @@ window.radarLocal = {
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F11%2F2026&jornal=515&pagina=51"
     },
     {
+      "id": "inlabs:52373500",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 126/2026",
+      "data": "2026-11-27",
+      "assunto": "Altera o Anexo Único do Ato COTEPE/ICMS nº 13, de 13 de março de 2013, que dispõe sobre os requisitos de inclusão, permanência e divulga a relação das empresas prestadoras de serviços de telecomunicações contempladas com o regime especial de que trata o Convênio ICMS 17/2013.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Executiva/Comissão Técnica Permanente do ICMS",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52373500",
+          "data": "2026-11-27",
+          "secao": "DO1",
+          "edicao": "223",
+          "pagina": "164",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=515&pagina=164"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=515&pagina=164"
+    },
+    {
+      "id": "inlabs:52373497",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 127/2026",
+      "data": "2026-11-27",
+      "assunto": "Altera o Ato COTEPE/ICMS nº 111, de 1º de dezembro de 2022, que divulga relação de entidades credenciadas pelas Unidades Federadas para prover os serviços previstos no Ajuste SINIEF nº 9/22.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Executiva/Comissão Técnica Permanente do ICMS",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52373497",
+          "data": "2026-11-27",
+          "secao": "DO1",
+          "edicao": "223",
+          "pagina": "164",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=515&pagina=164"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=515&pagina=164"
+    },
+    {
+      "id": "inlabs:52373509",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 128/2026",
+      "data": "2026-11-27",
+      "assunto": "Aprova Manual de Instrução com orientações para o preenchimento das informações no Sistema de Informação - SIGAS de que trata a cláusula quarta do Ajuste Sinief nº 19, de 3 de julho de 2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Executiva/Comissão Técnica Permanente do ICMS",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52373509",
+          "data": "2026-11-27",
+          "secao": "DO1",
+          "edicao": "223",
+          "pagina": "164",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=515&pagina=164"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=515&pagina=164"
+    },
+    {
+      "id": "inlabs:52380639",
+      "tipo": "Instrução Normativa",
+      "numero": "BCB nº 790/2026",
+      "data": "2026-11-27",
+      "assunto": "Altera as Instruções Normativas BCB ns. 426, 428, 429, 430, 431, 432 e 433, todas de 1º de dezembro de 2023, que definem as rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Banco Central do Brasil/Área de Regulação/Departamento de Regulação do Sistema Financeiro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52380639",
+          "data": "2026-11-27",
+          "secao": "DO1",
+          "edicao": "223",
+          "pagina": "281",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=515&pagina=281"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=515&pagina=281"
+    },
+    {
+      "id": "inlabs:52373512",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 123/2026",
+      "data": "2026-11-27",
+      "assunto": "Altera o Ato COTEPE ICMS nº 154, de 17 de novembro de 2025, que dispõe sobre o padrão adotado na sistematização dos atos normativos ou documentos publicados no âmbito do CONFAZ e da COTEPE/ICMS.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Executiva/Comissão Técnica Permanente do ICMS",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52373512",
+          "data": "2026-11-27",
+          "secao": "DO1E",
+          "edicao": "223-D",
+          "pagina": "6",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=603&pagina=6"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=603&pagina=6"
+    },
+    {
+      "id": "inlabs:52373494",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 124/2026",
+      "data": "2026-11-27",
+      "assunto": "Divulga os prazos de transmissão eletrônica de informações a que se referem o § 1º da cláusula vigésima sexta do Convênio ICMS nº 110/07, que dispõe sobre o regime de substituição tributária relativo ao Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviço de Transporte Interestadual Intermunicipal e de Comunicação (ICMS) devido pelas operações com combustíveis e lubrificantes, derivados ou não de petróleo, relacionados no Anexo VII do Convênio ICMS 142/18, e estabelece os procedimentos para o controle, apuração, repasse, dedução, ressarcimento e complemento do imposto, o § 1º da cláusula vigésima segunda do Convênio ICMS nº 199/22, que dispõe sobre o regime de tributação monofásica do ICMS a ser aplicado nas operações com combustíveis nos termos da Lei Complementar nº 192, de 11 de março de 2022, e estabelece procedimentos para o controle, apuração, repasse e dedução do imposto, e o § 1º da cláusula vigésima segunda do Convênio ICMS nº 15/23, que ",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Executiva/Comissão Técnica Permanente do ICMS",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52373494",
+          "data": "2026-11-27",
+          "secao": "DO1E",
+          "edicao": "223-D",
+          "pagina": "6",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=603&pagina=6"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=603&pagina=6"
+    },
+    {
+      "id": "inlabs:52373476",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 125/2026",
+      "data": "2026-11-27",
+      "assunto": "Altera o Ato COTEPE/ICMS Nº 44, de 7 de agosto de 2018, que dispõe sobre as especificações técnicas para a geração de arquivos da Escrituração Fiscal Digital - EFD.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Executiva/Comissão Técnica Permanente do ICMS",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52373476",
+          "data": "2026-11-27",
+          "secao": "DO1E",
+          "edicao": "223-D",
+          "pagina": "6",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=603&pagina=6"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=603&pagina=6"
+    },
+    {
+      "id": "inlabs:52360795",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "DECEX/SPO nº 125/2026",
+      "data": "2026-11-26",
+      "assunto": "Aplica a sanção administrativa de cassação da habilitação como interveniente em operações de comércio exterior.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia de Fiscalização de Comércio ",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52360795",
+          "data": "2026-11-26",
+          "secao": "DO1",
+          "edicao": "222",
+          "pagina": "99",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=26%2F11%2F2026&jornal=515&pagina=99"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=26%2F11%2F2026&jornal=515&pagina=99"
+    },
+    {
+      "id": "inlabs:52366329",
+      "tipo": "Portaria",
+      "numero": "MPO NA nº 517/2026",
+      "data": "2026-11-26",
+      "assunto": "ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia e Inovação UNIDADE: 24205 - Agência Espacial Brasileira ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 2307 Programa Espacial Brasileiro 356.196 ATIVIDADES 2307 20VB Pesquisa, Desenvolvimento Tecnológico e Formação de Capital Humano para o Setor Espacial 19 572 169.382 2307 20VB 0001 Pesquisa, Desenvolvimento Tecnológico e Formação de Capital Humano para o Setor Espacial - Nacional 19 572 169.382 F 4-INV 2 90 0 1000 169.382 2307 21AH Governança, Estudos Estratégicos e Regulação de Atividades Espaciais 19 572 186.814 2307 21AH 0001 Governança, Estudos Estratégicos e Regulação de Atividades Espac",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Planejamento e Orçamento/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52366329",
+          "data": "2026-11-26",
+          "secao": "DO1",
+          "edicao": "222",
+          "pagina": "168",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=26%2F11%2F2026&jornal=515&pagina=168"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=26%2F11%2F2026&jornal=515&pagina=168"
+    },
+    {
+      "id": "inlabs:52352895",
+      "tipo": "Portaria",
+      "numero": "MDIC nº 337/2026",
+      "data": "2026-11-26",
+      "assunto": "Dispõe sobre o compartilhamento de dados anonimizados de operações de importação efetivas constantes do Sistema Integrado de Comércio Exterior - Siscomex, entre a Secretaria de Comércio Exterior e a Secretaria-Executiva da Câmara de Comércio Exterior, para fins exclusivos de análise e encaminhamento de pleitos de alteração tarifária.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52352895",
+          "data": "2026-11-26",
+          "secao": "DO1E",
+          "edicao": "222-B",
+          "pagina": "7",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=26%2F11%2F2026&jornal=601&pagina=7"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=26%2F11%2F2026&jornal=601&pagina=7"
+    },
+    {
+      "id": "inlabs:52358220",
+      "tipo": "Portaria",
+      "numero": "RFB nº 764/2026",
+      "data": "2026-11-26",
+      "assunto": "Prorroga prazos para pagamento de tributos federais, inclusive parcelamentos, e para cumprimento de obrigações acessórias e suspende prazos para a prática de atos processuais no âmbito da Secretaria Especial da Receita Federal do Brasil, para contribuintes domiciliados no Município de Tupanciretã, localizado no Estado do Rio Grande do Sul.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52358220",
+          "data": "2026-11-26",
+          "secao": "DO1E",
+          "edicao": "222-B",
+          "pagina": "11",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=26%2F11%2F2026&jornal=601&pagina=11"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=26%2F11%2F2026&jornal=601&pagina=11"
+    },
+    {
+      "id": "inlabs:52358235",
+      "tipo": "Portaria",
+      "numero": "CGSN nº 59/2026",
+      "data": "2026-11-26",
+      "assunto": "Dispõe sobre prorrogação das datas de vencimento dos tributos apurados no âmbito do Simples Nacional e das parcelas referentes aos parcelamentos relativos ao Simples Nacional administrados pela Secretaria Especial da Receita Federal do Brasil (RFB) e pela Procuradoria-Geral da Fazenda nacional (PGFN) para contribuintes com matriz no município de Tupanciretã - RS.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Comitê Gestor do Simples Nacional",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52358235",
+          "data": "2026-11-26",
+          "secao": "DO1E",
+          "edicao": "222-B",
+          "pagina": "10",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=26%2F11%2F2026&jornal=601&pagina=10"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=26%2F11%2F2026&jornal=601&pagina=10"
+    },
+    {
+      "id": "inlabs:52331130",
+      "tipo": "Portaria",
+      "numero": "SNTEP/MME nº 3266/2026",
+      "data": "2026-11-25",
+      "assunto": "PORTARIA SNTEP/MME Nº 3.266, DE 23 DE NOVEMBRO DE 2026 A SECRETÁRIA NACIONAL DE TRANSIÇÃO ENERGÉTICA E PLANEJAMENTO DO MINISTÉRIO DE MINAS E ENERGIA, no uso da competência que lhe foi delegada pelo art. 1º, inciso III, da Portaria nº 692/GM/MME, de 5 de outubro de 2022, tendo em vista o disposto nos arts. 3º-A, inciso II, e 26, inciso III, da Lei nº 9.427, de 26 de dezembro de 1996, no art. 21, § 2º, do Decreto nº 7.246, de 28 de julho de 2010, na Portaria nº 596/GM/MME, de 19 de outubro de 2011, na Portaria Normativa nº 49/GM/MME, de 22 de setembro de 2022, e o que consta no Processo nº 48340.006805/2026-80, resolve: Art. 1º Autorizar a Vitol Power Brasil Ltda., inscrita no CNPJ sob o nº 43.308.969/0001-37, a exportar energia elétrica interruptível para a República Argentina e para a Repú",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52331130",
+          "data": "2026-11-25",
+          "secao": "DO1",
+          "edicao": "221",
+          "pagina": "164",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=25%2F11%2F2026&jornal=515&pagina=164"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=25%2F11%2F2026&jornal=515&pagina=164"
+    },
+    {
+      "id": "inlabs:52333039",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 120/2026",
+      "data": "2026-11-25",
+      "assunto": "Altera o Ato COTEPE/ICMS nº 25, de 7 de junho de 2021, que divulga relação de contribuintes do ICMS, autores da encomenda e industrializadores, credenciados pelas unidades federadas para usufruírem do tratamento diferenciado previsto no Ajuste SINIEF 01/21.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52333039",
+          "data": "2026-11-25",
+          "secao": "DO1",
+          "edicao": "221",
+          "pagina": "137",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=25%2F11%2F2026&jornal=515&pagina=137"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=25%2F11%2F2026&jornal=515&pagina=137"
+    },
+    {
+      "id": "inlabs:52333042",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 121/2026",
+      "data": "2026-11-25",
+      "assunto": "Altera o Anexo II do Ato COTEPE/ICMS nº 26, de 27 de outubro de 2016, que divulga a relação dos contribuintes credenciados para fins do disposto no § 1º da cláusula segunda-A do Protocolo ICMS 55/13.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52333042",
+          "data": "2026-11-25",
+          "secao": "DO1",
+          "edicao": "221",
+          "pagina": "137",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=25%2F11%2F2026&jornal=515&pagina=137"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=25%2F11%2F2026&jornal=515&pagina=137"
+    },
+    {
+      "id": "inlabs:52333045",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 122/2026",
+      "data": "2026-11-25",
+      "assunto": "Altera o Ato COTEPE/ICMS n° 2, de 3 de janeiro de 2020, que divulga relação de contribuintes remetentes, destinatários e prestadores de serviços de transporte de gás natural que operam por meio do gasoduto credenciados pelas unidades federadas.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52333045",
+          "data": "2026-11-25",
+          "secao": "DO1",
+          "edicao": "221",
+          "pagina": "137",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=25%2F11%2F2026&jornal=515&pagina=137"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=25%2F11%2F2026&jornal=515&pagina=137"
+    },
+    {
+      "id": "inlabs:52337940",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "DECEX nº 225/2026",
+      "data": "2026-11-25",
+      "assunto": "Declara habilitada ao regime aduaneiro especial de utilização econômica destinado a bens a serem utilizados nas atividades de exploração, desenvolvimento e produção de petróleo e de gás natural (Repetro), na modalidade Repetro-Sped, a pessoa jurídica que menciona.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal/Delegacia de Fiscalização de Comércio ",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52337940",
+          "data": "2026-11-25",
+          "secao": "DO1",
+          "edicao": "221",
+          "pagina": "141",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=25%2F11%2F2026&jornal=515&pagina=141"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=25%2F11%2F2026&jornal=515&pagina=141"
+    },
+    {
       "id": "federal:lc:2026:239",
       "tipo": "Lei complementar",
       "numero": "LC nº 239/2026",
@@ -2223,7 +2615,247 @@ window.radarLocal = {
       "assunto": "Altera instrumentos de gestão fiscal e regras federais relacionadas a benefícios tributários.",
       "fonte": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm",
-      "situacao": "Sancionada. Decorre do PLP nº 299/2026."
+      "situacao": "Sancionada. Decorre do PLP nº 299/2026.",
+      "dou": [
+        {
+          "id": "52330287",
+          "data": "2026-11-24",
+          "secao": "DO1E",
+          "edicao": "220-A",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=600&pagina=1"
+        }
+      ]
+    },
+    {
+      "id": "inlabs:52312569",
+      "tipo": "Portaria",
+      "numero": "SUARA nº 393/2026",
+      "data": "2026-11-24",
+      "assunto": "Transfere competências e atribuições para a Delegacia da Receita Federal do Brasil em Santa Maria - RS relativas aos procedimentos de notificação, qualificação, acompanhamento e desqualificação de devedores contumazes.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Arrecadação, Cadastros e Atendimento",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52312569",
+          "data": "2026-11-24",
+          "secao": "DO1",
+          "edicao": "220",
+          "pagina": "44",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=44"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=44"
+    },
+    {
+      "id": "inlabs:52314589",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "DECEX/RJO nº 223/2026",
+      "data": "2026-11-24",
+      "assunto": "Declara habilitada ao regime aduaneiro especial de utilização econômica destinado a bens a serem utilizados nas atividades de exploração, desenvolvimento e produção de petróleo e de gás natural (Repetro), na modalidade Repetro-Sped, a pessoa jurídica que menciona.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal/Delegacia de Fiscalização de Comércio ",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52314589",
+          "data": "2026-11-24",
+          "secao": "DO1",
+          "edicao": "220",
+          "pagina": "50",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=50"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=50"
+    },
+    {
+      "id": "inlabs:52314586",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "DECEX/RJO nº 224/2026",
+      "data": "2026-11-24",
+      "assunto": "Declara habilitada ao regime aduaneiro especial de utilização econômica destinado a bens a serem utilizados nas atividades de exploração, desenvolvimento e produção de petróleo e de gás natural (Repetro), na modalidade Repetro-Sped, a pessoa jurídica que menciona.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal/Delegacia de Fiscalização de Comércio ",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52314586",
+          "data": "2026-11-24",
+          "secao": "DO1",
+          "edicao": "220",
+          "pagina": "50",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=50"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=50"
+    },
+    {
+      "id": "inlabs:52315969",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "DECEX/SPO nº 123/2026",
+      "data": "2026-11-24",
+      "assunto": "Inclui estabelecimento ao Regime Aduaneiro Especial de Entreposto Industrial sob Controle Informatizado do Sistema Público de Escrituração Digital (Recof-Sped) de pessoa jurídica já habilitada a este regime.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia de Fiscalização de Comércio ",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52315969",
+          "data": "2026-11-24",
+          "secao": "DO1",
+          "edicao": "220",
+          "pagina": "51",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=51"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=51"
+    },
+    {
+      "id": "inlabs:52317359",
+      "tipo": "Resolução",
+      "numero": "CGSN nº 196/2026",
+      "data": "2026-11-24",
+      "assunto": "Altera as Resoluções CGSN nº 140, de 22 de maio de 2018, e nº 190, de 4 de agosto de 2026, que dispõem sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Comitê Gestor do Simples Nacional",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52317359",
+          "data": "2026-11-24",
+          "secao": "DO1",
+          "edicao": "220",
+          "pagina": "38",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=38"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=38"
+    },
+    {
+      "id": "inlabs:52316683",
+      "tipo": "Resolução",
+      "numero": "CGSN nº 197/2026",
+      "data": "2026-11-24",
+      "assunto": "Altera o Regimento Interno do Comitê Gestor do Simples Nacional, aprovado pela Resolução CGSN nº 176, de 19 de junho de 2024.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Comitê Gestor do Simples Nacional",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52316683",
+          "data": "2026-11-24",
+          "secao": "DO1",
+          "edicao": "220",
+          "pagina": "42",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=42"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=42"
+    },
+    {
+      "id": "inlabs:52316999",
+      "tipo": "Ato Declaratório",
+      "numero": "Ato Declaratório nº 30/2026",
+      "data": "2026-11-24",
+      "assunto": "Ratifica Convênios ICMS aprovados na 436ª Reunião Extraordinária do CONFAZ, realizada no dia 17.11.2026 e publicados no DOU de 18.11.2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52316999",
+          "data": "2026-11-24",
+          "secao": "DO1",
+          "edicao": "220",
+          "pagina": "43",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=43"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=43"
+    },
+    {
+      "id": "inlabs:52317899",
+      "tipo": "Resolução",
+      "numero": "DICOL/SUDAM nº 2021/2026",
+      "data": "2026-11-24",
+      "assunto": "Aprova pleitos de Reinvestimento de 30% do Imposto de Renda da Pessoa Jurídica (IRPJ).",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento da Amazônia/Diretoria Colegiada",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52317899",
+          "data": "2026-11-24",
+          "secao": "DO1",
+          "edicao": "220",
+          "pagina": "56",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=56"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=56"
+    },
+    {
+      "id": "inlabs:52320249",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "SRRF nº 09/2026",
+      "data": "2026-11-24",
+      "assunto": "Concede regime especial de substituição tributária do Imposto sobre Produtos Industrializados (IPI).",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 9ª Região Fiscal",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52320249",
+          "data": "2026-11-24",
+          "secao": "DO1",
+          "edicao": "220",
+          "pagina": "51",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=51"
+        },
+        {
+          "id": "52372497",
+          "data": "2026-11-27",
+          "secao": "DO1",
+          "edicao": "223",
+          "pagina": "178",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F11%2F2026&jornal=515&pagina=178"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=51"
+    },
+    {
+      "id": "inlabs:52327853",
+      "tipo": "Portaria",
+      "numero": "PGFN/MF nº 3458/2026",
+      "data": "2026-11-24",
+      "assunto": "Dispõe sobre medidas relacionadas aos atos de cobrança da dívida ativa da União, incluindo suspensão, prorrogação e diferimento, em decorrência do estado de calamidade pública no Município de Tupanciretã, no Estado do Rio Grande do Sul, reconhecido pela Portaria SEDEC/MIDR nº 4.066, de 21 de novembro de 2026, e pelo Decreto nº 59.092, de 21 de novembro de 2026, do Governo do Estado do Rio Grande do Sul.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Procuradoria-Geral da Fazenda Nacional",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52327853",
+          "data": "2026-11-24",
+          "secao": "DO1E",
+          "edicao": "220-B",
+          "pagina": "23",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=601&pagina=23"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=601&pagina=23"
     },
     {
       "id": "cgibs:portaria:2026:13",
@@ -2236,6 +2868,336 @@ window.radarLocal = {
       "situacao": "Publicada."
     },
     {
+      "id": "inlabs:52287671",
+      "tipo": "Portaria",
+      "numero": "RFB nº 763/2026",
+      "data": "2026-11-23",
+      "assunto": "Dispõe sobre o Piloto da Reforma Tributária do Consumo relativo à Contribuição Social sobre Bens e Serviços - Piloto RTC-CBS.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52287671",
+          "data": "2026-11-23",
+          "secao": "DO1",
+          "edicao": "219",
+          "pagina": "100",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F11%2F2026&jornal=515&pagina=100"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F11%2F2026&jornal=515&pagina=100"
+    },
+    {
+      "id": "inlabs:52292564",
+      "tipo": "Portaria",
+      "numero": "SUFRAMA nº 2804/2026",
+      "data": "2026-11-23",
+      "assunto": "Aprova o projeto técnico-econômico industrial pleno, do tipo diversificação, da empresa REICON CONDUTORES ELÉTRICOS LTDA.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Gabinete",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52292564",
+          "data": "2026-11-23",
+          "secao": "DO1",
+          "edicao": "219",
+          "pagina": "92",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F11%2F2026&jornal=515&pagina=92"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F11%2F2026&jornal=515&pagina=92"
+    },
+    {
+      "id": "inlabs:52269286",
+      "tipo": "Portaria",
+      "numero": "SUFRAMA nº 2819/2026",
+      "data": "2026-11-19",
+      "assunto": "Aprova o projeto técnico-econômico industrial pleno, do tipo implantação, da empresa BKTEC PLÁSTICOS LTDA.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Gabinete",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52269286",
+          "data": "2026-11-19",
+          "secao": "DO1",
+          "edicao": "218",
+          "pagina": "63",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=63"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=63"
+    },
+    {
+      "id": "inlabs:52269229",
+      "tipo": "Portaria",
+      "numero": "SUFRAMA nº 2814/2026",
+      "data": "2026-11-19",
+      "assunto": "Aprova o projeto industrial pleno, do tipo diversificação da empresa ECOSOLYS DA AMAZÔNIA INDUSTRIAL LTDA.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Gabinete",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52269229",
+          "data": "2026-11-19",
+          "secao": "DO1",
+          "edicao": "218",
+          "pagina": "62",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=62"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=62"
+    },
+    {
+      "id": "inlabs:52269223",
+      "tipo": "Portaria",
+      "numero": "SUFRAMA nº 2816/2026",
+      "data": "2026-11-19",
+      "assunto": "Aprova o Projeto Técnico-Econômico Industrial pleno, do tipo DIVERSIFICAÇÃO, da empresa PLASMEG INDÚSTRIA DE PLÁSTICOS LTDA.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Gabinete",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52269223",
+          "data": "2026-11-19",
+          "secao": "DO1",
+          "edicao": "218",
+          "pagina": "62",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=62"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=62"
+    },
+    {
+      "id": "inlabs:52269217",
+      "tipo": "Portaria",
+      "numero": "SUFRAMA nº 2817/2026",
+      "data": "2026-11-19",
+      "assunto": "Aprova o projeto industrial pleno, do tipo IMPLANTAÇÃO da empresa BSL NEW ENERGY TECHNOLOGY BRASIL LTDA.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Gabinete",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52269217",
+          "data": "2026-11-19",
+          "secao": "DO1",
+          "edicao": "218",
+          "pagina": "63",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=63"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=63"
+    },
+    {
+      "id": "inlabs:52269289",
+      "tipo": "Portaria",
+      "numero": "SUFRAMA nº 2820/2026",
+      "data": "2026-11-19",
+      "assunto": "Aprova o Projeto Técnico-Econômico Industrial pleno, do tipo DIVERSIFICAÇÃO da empresa JPAM INDÚSTRIA DE BICICLETAS DA AMAZÔNIA LTDA.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Gabinete",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52269289",
+          "data": "2026-11-19",
+          "secao": "DO1",
+          "edicao": "218",
+          "pagina": "63",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=63"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=63"
+    },
+    {
+      "id": "inlabs:52269292",
+      "tipo": "Portaria",
+      "numero": "SUFRAMA nº 2821/2026",
+      "data": "2026-11-19",
+      "assunto": "Aprova o projeto técnico-econômico industrial pleno, do tipo diversificação, da empresa JFL DA AMAZÔNIA FABRICAÇÃO DE COMPONENTES ELETRÔNICOS LTDA.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Gabinete",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52269292",
+          "data": "2026-11-19",
+          "secao": "DO1",
+          "edicao": "218",
+          "pagina": "63",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=63"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=63"
+    },
+    {
+      "id": "inlabs:52273742",
+      "tipo": "Ato Declaratório",
+      "numero": "Ato Declaratório nº 29/2026",
+      "data": "2026-11-19",
+      "assunto": "Ratifica Convênios ICMS aprovados na 433ª Reunião Extraordinária do CONFAZ, realizada no dia 27.10.2026 e publicados no DOU de 29.10.2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52273742",
+          "data": "2026-11-19",
+          "secao": "DO1",
+          "edicao": "218",
+          "pagina": "72",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=72"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=72"
+    },
+    {
+      "id": "inlabs:52274744",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 119/2026",
+      "data": "2026-11-19",
+      "assunto": "Altera o Ato COTEPE/ICMS n° 2, de 3 de janeiro de 2020, que divulga relação de contribuintes remetentes, destinatários e prestadores de serviços de transporte de gás natural que operam por meio do gasoduto credenciados pelas unidades federadas.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52274744",
+          "data": "2026-11-19",
+          "secao": "DO1",
+          "edicao": "218",
+          "pagina": "72",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=72"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=515&pagina=72"
+    },
+    {
+      "id": "inlabs:52246213",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 117/2026",
+      "data": "2026-11-18",
+      "assunto": "Altera o Ato COTEPE/ICMS nº 67, de 3 de dezembro de 2019, que divulga relação das empresas nacionais que produzem, comercializam e importam materiais aeronáuticos, beneficiárias de redução de base de cálculo do ICMS.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52246213",
+          "data": "2026-11-18",
+          "secao": "DO1",
+          "edicao": "217",
+          "pagina": "90",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F11%2F2026&jornal=515&pagina=90"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F11%2F2026&jornal=515&pagina=90"
+    },
+    {
+      "id": "inlabs:52247773",
+      "tipo": "Portaria",
+      "numero": "SUFRAMA nº 2810/2026",
+      "data": "2026-11-18",
+      "assunto": "Aprova o projeto técnico-econômico industrial pleno, do tipo diversificação, da empresa NORTEFERRO INDÚSTRIA E COMERCIO DE FERRO LTDA.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Gabinete",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52247773",
+          "data": "2026-11-18",
+          "secao": "DO1",
+          "edicao": "217",
+          "pagina": "71",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F11%2F2026&jornal=515&pagina=71"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F11%2F2026&jornal=515&pagina=71"
+    },
+    {
+      "id": "inlabs:52248536",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 118/2026",
+      "data": "2026-11-18",
+      "assunto": "Altera o Anexo IV do Ato COTEPE/ICMS nº 43, de 27 de abril de 2023, que estabelece os requisitos e relaciona os contribuintes beneficiados pelo diferimento previsto no Convênio ICMS nº 199/22 e no Convênio ICMS nº 15/23, e a suspensão para armazenagem do EAC nos termos do Convênio nº 15/23 no cumprimento de obrigações, que dispõe sobre o regime de tributação monofásica do ICMS a ser aplicado nas operações com combustíveis nos termos da Lei Complementar nº 192, de 11 de março de 2022.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52248536",
+          "data": "2026-11-18",
+          "secao": "DO1",
+          "edicao": "217",
+          "pagina": "91",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F11%2F2026&jornal=515&pagina=91"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F11%2F2026&jornal=515&pagina=91"
+    },
+    {
+      "id": "inlabs:52249752",
+      "tipo": "Instrução Normativa",
+      "numero": "RFB nº 2351/2026",
+      "data": "2026-11-18",
+      "assunto": "Altera a Instrução Normativa RFB nº 2.228, de 3 de outubro de 2024, que dispõe sobre a Contribuição Social sobre o Lucro Líquido no processo de adaptação da legislação brasileira às regras Globais Contra a Erosão da Base Tributária.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52249752",
+          "data": "2026-11-18",
+          "secao": "DO1E",
+          "edicao": "217-A",
+          "pagina": "4",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F11%2F2026&jornal=600&pagina=4"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F11%2F2026&jornal=600&pagina=4"
+    },
+    {
+      "id": "inlabs:52249983",
+      "tipo": "Portaria",
+      "numero": "STN/MF nº 3380/2026",
+      "data": "2026-11-18",
+      "assunto": "PORTARIA STN/MF Nº 3.380, DE 17 DE NOVEMBRO DE 2026 O SECRETÁRIO DO TESOURO NACIONAL, no uso das atribuições que lhe confere o Decreto nº 11.907, de 30 de janeiro de 2024, resolve: Art. 1º Os recursos referentes aos Fundos de Participação dos Estados, Distrito Federal e Municípios e ao Fundo de Compensação pelas Exportações de Produtos Industrializados - IPI/IS-EXP serão creditados aos beneficiários em 2027, de acordo com o cronograma anexo. Art. 2º A Coordenação-Geral de Transferências Intergovernamentais (COINT) da Secretaria do Tesouro Nacional, em articulação com o Banco do Brasil S.A., adotará as providências necessárias para o cumprimento do disposto nesta Portaria. Art. 3º Esta Portaria entra em vigor na data de sua publicação. DANIEL CARDOSO LEAL ANEXO ICRONOGRAMA DE CRÉDITOS AOS F",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria do Tesouro Nacional",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52249983",
+          "data": "2026-11-18",
+          "secao": "DO1E",
+          "edicao": "217-A",
+          "pagina": "4",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F11%2F2026&jornal=600&pagina=4"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F11%2F2026&jornal=600&pagina=4"
+    },
+    {
       "id": "cgibs:resolucao:2026:20",
       "tipo": "Resolução",
       "numero": "CGIBS nº 20/2026",
@@ -2246,6 +3208,138 @@ window.radarLocal = {
       "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
+      "id": "inlabs:52221397",
+      "tipo": "Portaria",
+      "numero": "TSE nº 738/2026",
+      "data": "2026-11-17",
+      "assunto": "Dispõe sobre a realização dos provimentos de cargos efetivos vagos na Justiça Eleitoral e dá outras providências.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do Tribunal/Secretaria de Planejamento, Orçamento, Finanças e Contabilidade",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52221397",
+          "data": "2026-11-17",
+          "secao": "DO1",
+          "edicao": "216",
+          "pagina": "140",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F11%2F2026&jornal=515&pagina=140"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F11%2F2026&jornal=515&pagina=140"
+    },
+    {
+      "id": "inlabs:52224756",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "Ato Declaratório Executivo nº 222/2026",
+      "data": "2026-11-17",
+      "assunto": "Habilita empresa a operar o Regime Aduaneiro de Depósito Especial.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal/Delegacia de Fiscalização de Comércio ",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52224756",
+          "data": "2026-11-17",
+          "secao": "DO1",
+          "edicao": "216",
+          "pagina": "48",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F11%2F2026&jornal=515&pagina=48"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F11%2F2026&jornal=515&pagina=48"
+    },
+    {
+      "id": "inlabs:52228519",
+      "tipo": "Instrução Normativa",
+      "numero": "RFB nº 2350/2026",
+      "data": "2026-11-17",
+      "assunto": "Altera a Instrução Normativa RFB nº 1.645, de 30 de maio de 2016, que dispõe sobre a incidência do Imposto sobre a Renda Retido na Fonte sobre rendimentos pagos, creditados, empregados, entregues ou remetidos para pessoas jurídicas domiciliadas no exterior nas hipóteses que menciona.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52228519",
+          "data": "2026-11-17",
+          "secao": "DO1E",
+          "edicao": "216-C",
+          "pagina": "6",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F11%2F2026&jornal=602&pagina=6"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F11%2F2026&jornal=602&pagina=6"
+    },
+    {
+      "id": "inlabs:52205427",
+      "tipo": "Portaria",
+      "numero": "SUFRAMA nº 2809/2026",
+      "data": "2026-11-16",
+      "assunto": "Aprova o projeto técnico-econômico industrial pleno, do tipo diversificação, da empresa REFLECT INDÚSTRIA E COMÉRCIO LTDA.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus/Gabinete",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52205427",
+          "data": "2026-11-16",
+          "secao": "DO1",
+          "edicao": "215",
+          "pagina": "259",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F11%2F2026&jornal=515&pagina=259"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F11%2F2026&jornal=515&pagina=259"
+    },
+    {
+      "id": "inlabs:52199898",
+      "tipo": "Portaria",
+      "numero": "RFB nº 745/2026",
+      "data": "2026-11-16",
+      "assunto": "Dispõe sobre a transparência ativa de informações relativas a incentivo, renúncia, benefício ou imunidade de natureza tributária cujo beneficiário seja pessoa jurídica e institui a Subcomissão Executiva de Transparência Ativa de Benefícios Fiscais.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52199898",
+          "data": "2026-11-16",
+          "secao": "DO1E",
+          "edicao": "215-B",
+          "pagina": "6",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F11%2F2026&jornal=601&pagina=6"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F11%2F2026&jornal=601&pagina=6"
+    },
+    {
+      "id": "inlabs:52205412",
+      "tipo": "Resolução",
+      "numero": "Resolução nº 294/2026",
+      "data": "2026-11-16",
+      "assunto": "Dispõe sobre os parâmetros para a criação e o funcionamento dos Fundos Nacional, Estaduais, do Distrito Federal e Municipais dos Direitos da Criança e do Adolescente e dá outras providências.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Criança e do Adolescente/Coordenação-Geral do Conselho Nacional dos Direitos da Criança e do Adolescente",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52205412",
+          "data": "2026-11-16",
+          "secao": "DO1E",
+          "edicao": "215-B",
+          "pagina": "3",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F11%2F2026&jornal=601&pagina=3"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F11%2F2026&jornal=601&pagina=3"
+    },
+    {
       "id": "cgibs:ato-conjunto:rfb-cgibs:2026:8",
       "tipo": "Ato conjunto",
       "numero": "RFB/CGIBS nº 8/2026",
@@ -2253,7 +3347,27 @@ window.radarLocal = {
       "assunto": "Dispõe sobre a dispensa temporária da obrigatoriedade de inscrição no cadastro com identificação única, mediante inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ, para o produtor rural pessoa física e para o transportador autônomo de carga, não contribuintes do Imposto sobre Bens e Serviços – IBS e da Contribuição Social sobre Bens e Serviços – CBS.",
       "fonte": "CGIBS",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf",
-      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52269589",
+          "data": "2026-11-18",
+          "secao": "DO1E",
+          "edicao": "217-A",
+          "pagina": "3",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F11%2F2026&jornal=600&pagina=3"
+        },
+        {
+          "id": "52219371",
+          "data": "2026-11-19",
+          "secao": "DO1E",
+          "edicao": "218-C",
+          "pagina": "36",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F11%2F2026&jornal=602&pagina=36"
+        }
+      ]
     },
     {
       "id": "cgibs:resolucao:2026:19",
@@ -3216,6 +4330,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-13T22:35:12+00:00",
+  "atualizadoEm": "2026-12-14T02:53:25+00:00",
   "projetosPendentes": []
 };
