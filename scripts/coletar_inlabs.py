@@ -1,7 +1,7 @@
 """Coleta complementar do DOU. A etapa autenticada escreve apenas metadados."""
 import argparse
 from collections import Counter
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from hashlib import sha256
 from html.parser import HTMLParser
 from http.cookiejar import CookieJar
@@ -115,6 +115,8 @@ def interpretar_xml(conteudo, dia, secao, auditoria=None):
         datetime.fromisoformat(data)
         publicacao = "retificação" if "retificac" in especie else "republicação" if "republicac" in especie else ""
         descricao = ementa or corpo[:800]
+        descricao = re.sub(r"\b\d{3}\.\d{3}\.\d{3}-\d{2}\b", "[CPF omitido]", descricao)
+        descricao = re.sub(r"\b[\w.+-]+@[\w.-]+\.[a-zA-Z]{2,}\b", "[e-mail omitido]", descricao)
         identificador = meta.get("id", "") or meta.get("idMateria", "")
         if not re.fullmatch(r"[0-9]{1,30}", identificador):
             identificador = sha256((titulo + data + orgao + corpo).encode()).hexdigest()[:24]
@@ -304,9 +306,15 @@ def main():
     parser.add_argument("--cache", type=Path, required=True)
     parser.add_argument("--dias", type=int, choices=range(7, 22), default=7)
     parser.add_argument("--offset", type=int, choices=range(121), default=0)
+    parser.add_argument("--lotes", type=int, choices=range(1, 7), default=1)
+    parser.add_argument("--data-base", type=date.fromisoformat)
     parser.add_argument("--historico", action="store_true")
     parser.add_argument("--auditoria", type=Path)
     args = parser.parse_args()
+    if args.lotes > 1 and not args.historico:
+        parser.error("A sequência de lotes exige modo histórico.")
+    if args.data_base and not args.historico:
+        parser.error("Data-base fixa exige modo histórico.")
     args.saida.write_text("[]\n", encoding="utf-8")
     email = os.environ.get("INLABS_EMAIL")
     senha = os.environ.get("INLABS_PASSWORD")
@@ -319,11 +327,28 @@ def main():
             hashes = {}
     except (OSError, ValueError):
         hashes = {}
-    inicio = datetime.now(ZoneInfo("America/Cuiaba")).date() - timedelta(days=args.offset)
+    hoje = datetime.now(ZoneInfo("America/Cuiaba")).date()
+    if args.data_base and args.data_base > hoje:
+        parser.error("A data-base não pode estar no futuro.")
+    inicio = (args.data_base or hoje) - timedelta(days=args.offset)
     auditoria = []
     secoes = ("DO1", "DO1E") if args.historico else SECOES
-    registros, estatisticas = coletar(email, senha, inicio, args.dias, hashes, auditoria=auditoria,
-                                     historico=args.historico, secoes=secoes)
+    registros = []
+    estatisticas = Counter()
+    for lote in range(args.lotes):
+        deslocamento = lote * args.dias
+        dias = min(args.dias, 120 - args.offset - deslocamento) if args.historico else args.dias
+        if dias <= 0:
+            break
+        fim_lote = inicio - timedelta(days=deslocamento)
+        inicio_lote = fim_lote - timedelta(days=dias - 1)
+        itens, contagem = coletar(email, senha, fim_lote, dias, hashes, auditoria=auditoria,
+                                 historico=args.historico, secoes=secoes)
+        registros.extend(itens)
+        estatisticas.update(contagem)
+        if args.historico:
+            print(f"INLabs lote histórico {inicio_lote} a {fim_lote}: "
+                  + json.dumps(contagem, ensure_ascii=False, sort_keys=True))
     if args.auditoria:
         args.auditoria.write_text(json.dumps(auditoria, ensure_ascii=False), encoding="utf-8")
     args.saida.write_text(json.dumps(registros, ensure_ascii=False), encoding="utf-8")

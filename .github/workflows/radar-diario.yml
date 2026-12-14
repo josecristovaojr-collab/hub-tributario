@@ -24,6 +24,13 @@ on:
         description: Examinar a Seção 1 e as edições extras do período
         type: boolean
         default: false
+      lotes_inlabs:
+        description: Lotes históricos consecutivos, de 1 a 6
+        type: number
+        default: 1
+      data_base_inlabs:
+        description: Data de referência do histórico, AAAA-MM-DD
+        type: string
 
 permissions: {}
 
@@ -35,7 +42,7 @@ jobs:
   atualizar:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 75
     permissions:
       contents: write
     steps:
@@ -61,15 +68,20 @@ jobs:
           HUB_INLABS_DIAS: ${{ inputs.dias_inlabs || 7 }}
           HUB_INLABS_OFFSET: ${{ inputs.offset_inlabs || 0 }}
           HUB_INLABS_HISTORICO: ${{ inputs.modo_historico }}
+          HUB_INLABS_LOTES: ${{ inputs.lotes_inlabs || 1 }}
+          HUB_INLABS_DATA_BASE: ${{ inputs.data_base_inlabs }}
         run: |
           argumentos=()
           if [[ "$HUB_INLABS_HISTORICO" == true ]]; then
             argumentos+=(--historico)
           fi
+          if [[ -n "$HUB_INLABS_DATA_BASE" ]]; then
+            argumentos+=(--data-base "$HUB_INLABS_DATA_BASE")
+          fi
           python3 scripts/coletar_inlabs.py \
             --saida "$RUNNER_TEMP/hub-inlabs-registros.json" \
             --cache "$RUNNER_TEMP/hub-inlabs-hashes.json" \
-            --dias "$HUB_INLABS_DIAS" --offset "$HUB_INLABS_OFFSET" "${argumentos[@]}"
+            --dias "$HUB_INLABS_DIAS" --offset "$HUB_INLABS_OFFSET" --lotes "$HUB_INLABS_LOTES" "${argumentos[@]}"
           if test -f "$RUNNER_TEMP/hub-inlabs-hashes.json"; then
             echo "hashes=true" >> "$GITHUB_OUTPUT"
           fi
