@@ -10,13 +10,14 @@ import textwrap
 import unicodedata
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 from atualizar_legislacao import acrescentar_normas, atualizar_projetos, confirmar_pendentes, integrar_publicacoes_dou, listar_normas
+from classificar_noticias import classificar_noticia
 
 ARQUIVO = Path(__file__).resolve().parents[1] / "data" / "radar.json"
 FONTES = {
@@ -28,36 +29,19 @@ FONTES = {
     "JOTA": "https://www.jota.info/feed",
     "ConJur": "https://conjur.com.br/feed/",
 }
-REFORMA = re.compile(
-    r"\b(?:reforma tributaria|(?:ec|emenda constitucional)\s*(?:n[o°.]?\s*)?132|"
-    r"(?:lc|lei complementar)\s*(?:n[o°.]?\s*)?(?:214|227)|"
-    r"comite gestor (?:do ibs|do imposto sobre bens e servicos)|cg[\s-]?ibs|"
-    r"ibs|cbs|imposto sobre bens e servicos|contribuicao (?:social )?sobre bens e servicos|"
-    r"imposto seletivo)\b"
-)
-NORMA = re.compile(
-    r"\b(?:lei(?: complementar)?|decreto|portaria|instrucao normativa|ato (?:tecnico )?conjunto|"
-    r"resolucao)(?:\s+(?:rfb|mf|pgfn|cgibs))*\s*(?:n[o°.]?\s*)?\d"
-)
-PUBLICACAO = re.compile(
-    r"\b(?:nova|novo|public\w+|sancion\w+|editou|promulg\w+|regulament\w+|"
-    r"diario oficial|entra em vigor)\b"
-)
-CONTEXTO_FISCAL = re.compile(
-    r"\b(?:receita federal|ministerio da fazenda|rfb|pgfn|tribut\w*|impostos?|"
-    r"aliquotas?|simples nacional|pis|cofins)\b"
-)
 LIMITE_FEED = 5_000_000
 LIMITE_HTML = 384_000
 ARQUIVO_LOCAL = ARQUIVO.with_name("radar-local.js")
 MEDIA = "{http://search.yahoo.com/mrss/}"
 EXTENSAO_IMAGEM = re.compile(r"\.(?:avif|gif|jpe?g|png|webp)$", re.I)
 IMAGEM_GENERICA = re.compile(r"(?:^|[/_.-])(?:logo(?:tipo)?|favicon|avatar|placeholder|default|pixel|tracker|sprite|icon(?:e)?|ads?|banner-publicidade)(?:[/_.-]|$)", re.I)
-TEMAS_ADICIONAIS = re.compile(r"\b(cnpj alfanumerico|altas rendas|produtor(?:es)? rur(?:al|ais)|cooperativ\w*|credito(?:s)? tributario(?:s)?|icms|imposto de renda)\b")
 PAGINAS_NOTICIAS = {
     "CGIBS": "https://www.cgibs.gov.br/noticias",
     "Ministério da Fazenda": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
+    "Conab": "https://www.gov.br/conab/pt-br/assuntos/noticias",
+    "MAPA": "https://www.gov.br/agricultura/pt-br/assuntos/noticias",
 }
+PAGINACAO_AGRO = {"Conab": 20, "MAPA": 30}
 
 
 class TextoHTML(HTMLParser):
@@ -154,16 +138,28 @@ def texto_limpo(valor):
     return " ".join(" ".join(leitor.partes).split())
 
 
-def dia_publicacao(valor):
+def momento_publicacao(valor):
     if not isinstance(valor, str):
         return None
     try:
-        return datetime.fromisoformat(valor).date().isoformat()
+        return datetime.fromisoformat(valor)
     except ValueError:
         try:
-            return parsedate_to_datetime(valor).date().isoformat()
+            return parsedate_to_datetime(valor)
         except (ValueError, TypeError, OverflowError):
             return None
+
+
+def dia_publicacao(valor):
+    momento = momento_publicacao(valor)
+    return momento.date().isoformat() if momento else None
+
+
+def hora_publicacao(valor):
+    momento = momento_publicacao(valor)
+    if momento and isinstance(valor, str) and re.search(r"\d{2}:\d{2}", valor):
+        return momento.isoformat()
+    return None
 
 
 def chave_url(url):
@@ -299,17 +295,12 @@ def ler_feed(xml, fonte, endereco):
         resumo = texto_limpo(
             item.findtext("{*}description") or item.findtext("{*}summary")
         )
-        assunto = unicodedata.normalize("NFKD", f"{titulo} {resumo}".lower())
-        assunto = "".join(letra for letra in assunto if not unicodedata.combining(letra))
-        reforma = REFORMA.search(assunto)
-        ato_fiscal = NORMA.search(assunto) and PUBLICACAO.search(assunto) and CONTEXTO_FISCAL.search(assunto)
-        if not titulo or not (reforma or ato_fiscal or TEMAS_ADICIONAIS.search(assunto)):
+        classificacao = classificar_noticia(titulo, resumo)
+        if not titulo or not classificacao["radares"]:
             continue
 
-        data = dia_publicacao(
-            item.findtext("{*}pubDate") or item.findtext("{*}published")
-            or item.findtext("{*}date") or ""
-        )
+        publicado = item.findtext("{*}pubDate") or item.findtext("{*}published") or item.findtext("{*}date") or ""
+        data = dia_publicacao(publicado)
         link = next(
             (no.get("href") or no.text for no in item.findall("{*}link")
              if no.get("rel", "alternate") == "alternate" and (no.get("href") or no.text)),
@@ -332,7 +323,10 @@ def ler_feed(xml, fonte, endereco):
             "resumo": textwrap.shorten(resumo, width=220, placeholder="…")
             or "Leia a publicação no portal de origem.",
             "url": urlunsplit(partes._replace(fragment="")),
+            **classificacao,
         }
+        if horario := hora_publicacao(publicado):
+            artigo["publicadoEm"] = horario
         guid = item.findtext("{*}guid") or item.findtext("{*}id")
         artigo["id"] = id_noticia(fonte, guid or repr(chave_url(artigo["url"])))
         imagens = list(dict.fromkeys(imagem_feed(item, endereco)))
@@ -363,21 +357,25 @@ def ler_noticia_pagina(fonte, url):
     artigo = next(dados_estruturados(leitor.jsonld), {})
     titulo = texto_limpo(leitor.meta.get("og:title") or artigo.get("headline"))
     resumo = texto_limpo(leitor.meta.get("og:description") or artigo.get("description"))
-    data = dia_publicacao(leitor.meta.get("article:published_time") or artigo.get("datePublished") or "")
+    publicado = leitor.meta.get("article:published_time") or artigo.get("datePublished") or ""
+    data = dia_publicacao(publicado)
     if not data and leitor.data_publicacao:
         data = datetime.strptime(leitor.data_publicacao[1], "%d/%m/%Y").date().isoformat()
-    assunto = unicodedata.normalize("NFKD", f"{titulo} {resumo}".lower())
-    assunto = "".join(letra for letra in assunto if not unicodedata.combining(letra))
-    if not titulo or not data or not (REFORMA.search(assunto) or TEMAS_ADICIONAIS.search(assunto) or CONTEXTO_FISCAL.search(assunto)):
+    classificacao = classificar_noticia(titulo, resumo)
+    if not titulo or not data or not classificacao["radares"]:
         return None
-    return enriquecer({
+    noticia = {
         "data": data, "fonte": fonte, "titulo": titulo, "url": url,
         "resumo": textwrap.shorten(resumo, width=220, placeholder="…") or "Leia a publicação no portal de origem.",
         "id": id_noticia(fonte, repr(chave_url(url))),
-    }, pagina)
+        **classificacao,
+    }
+    if horario := hora_publicacao(publicado):
+        noticia["publicadoEm"] = horario
+    return enriquecer(noticia, pagina)
 
 
-def coletar_pagina(fonte, endereco, conhecidos):
+def links_de_noticias(fonte, endereco, conhecidos):
     requisicao = Request(endereco, headers={"User-Agent": "HubTributario-Radar/1.0"})
     with urlopen(requisicao, timeout=15) as resposta:
         html = resposta.read(LIMITE_FEED).decode(resposta.headers.get_content_charset() or "utf-8", errors="replace")
@@ -390,13 +388,32 @@ def coletar_pagina(fonte, endereco, conhecidos):
         if partes.hostname != urlsplit(endereco).hostname or partes.scheme != "https":
             continue
         slug = partes.path.strip("/").split("/")[-1]
-        if re.search(r"(?:reforma|tribut|cnpj|dere|ib[s]|cbs|rurais|rural|cooperativ|icms)", slug, re.I) and len(slug) > 20:
+        if fonte in PAGINACAO_AGRO:
+            prefixo = urlsplit(PAGINAS_NOTICIAS[fonte]).path.rstrip("/") + "/"
+            aceita = partes.path.startswith(prefixo) and slug not in {"ultimas-noticias-conab", "2026", "2025"}
+        else:
+            aceita = re.search(r"(?:reforma|tribut|cnpj|dere|ib[s]|cbs|rurais|rural|cooperativ|icms)", slug, re.I)
+        if aceita and len(slug) > 20:
             if "/noticias/" in partes.path or fonte == "CGIBS":
                 chave = chave_url(url)
                 if chave not in conhecidos:
                     urls.setdefault(chave, url)
-    with ThreadPoolExecutor(max_workers=4) as executor:
-        return [item for item in executor.map(lambda url: ler_noticia_pagina(fonte, url), list(urls.values())[:12]) if item]
+    return urls
+
+
+def coletar_pagina(fonte, endereco, conhecidos, paginas=1):
+    urls = {}
+    for pagina in range(paginas if fonte in PAGINACAO_AGRO else 1):
+        url = endereco if not pagina else endereco + "?b_start:int=" + str(pagina * PAGINACAO_AGRO[fonte])
+        try:
+            urls.update(links_de_noticias(fonte, url, conhecidos))
+        except OSError:
+            if not urls:
+                raise
+            break
+    limite = 12 if fonte not in PAGINACAO_AGRO else PAGINACAO_AGRO[fonte] * paginas
+    with ThreadPoolExecutor(max_workers=6) as executor:
+        return [item for item in executor.map(lambda url: ler_noticia_pagina(fonte, url), list(urls.values())[:limite]) if item]
 
 
 def acrescentar(historico, artigos):
@@ -409,7 +426,7 @@ def acrescentar(historico, artigos):
             yield ("url", chave_url(item["canonico"]))
         if item.get("id"):
             yield ("id", item["id"])
-        yield ("titulo", fonte, " ".join(re.findall(r"\w+", titulo)))
+        yield ("titulo", fonte, item["data"], " ".join(re.findall(r"\w+", titulo)))
 
     existentes = {chave: item for grupo in historico.values() for item in grupo for chave in chaves(item)}
     novas = atualizadas = 0
@@ -418,9 +435,14 @@ def acrescentar(historico, artigos):
         anterior = next((existentes[chave] for chave in chaves_item if chave in existentes), None)
         if anterior is not None:
             mudou = False
-            for campo in ("imagem", "id", "canonico"):
+            for campo in ("imagem", "id", "canonico", "publicadoEm"):
                 if item.get(campo) and not anterior.get(campo):
                     anterior[campo] = item[campo]
+                    mudou = True
+            for campo in ("radares", "assuntos"):
+                valores = sorted(set(anterior.get(campo, [])) | set(item.get(campo, [])))
+                if valores and valores != anterior.get(campo):
+                    anterior[campo] = valores
                     mudou = True
             if mudou:
                 atualizadas += 1
@@ -451,6 +473,11 @@ def validar(dados):
                 raise ValueError(f"Notícia inválida em {dia}")
             if item.get("imagem") and not url_valida(item["imagem"]):
                 raise ValueError(f"Imagem inválida em {dia}")
+            radares = item.get("radares", [])
+            if not isinstance(radares, list) or any(radar not in ("tributario", "agro") for radar in radares):
+                raise ValueError(f"Classificação de notícias inválida em {dia}")
+            if item.get("publicadoEm") and dia_publicacao(item["publicadoEm"]) != dia:
+                raise ValueError(f"Horário de notícia incompatível com a data em {dia}")
     for item in [*dados["normas"], *dados["projetos"]]:
         datetime.strptime(item["data"], "%Y-%m-%d")
         link_valido = url_valida(item.get("url")) if item.get("url") else bool(item.get("dou")) and "casa" not in item
@@ -510,6 +537,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--validar", action="store_true")
     parser.add_argument("--inlabs", type=Path)
+    parser.add_argument("--historico-noticias", action="store_true")
     argumentos = parser.parse_args()
     dados = json.loads(ARQUIVO.read_text(encoding="utf-8"))
     if argumentos.validar:
@@ -529,7 +557,9 @@ def main():
     conhecidos = {chave_url(item["url"]): item for grupo in dados["noticias"].values() for item in grupo}
     for fonte, endereco in PAGINAS_NOTICIAS.items():
         try:
-            artigos.extend(coletar_pagina(fonte, endereco, conhecidos))
+            recebidos = coletar_pagina(fonte, endereco, conhecidos, paginas=8 if argumentos.historico_noticias else 1)
+            artigos.extend(recebidos)
+            print(f"Fonte de notícias {fonte}: {len(recebidos)} item(ns) pertinente(s).")
             sucessos += 1
         except (OSError, ValueError, LookupError) as erro:
             print(f"Falha na página de notícias de {fonte}: {erro}", file=sys.stderr)
@@ -543,6 +573,12 @@ def main():
         list(executor.map(enriquecer, pendentes))
     for item in artigos:
         item.pop("_imagensFeed", None)
+    for grupo in dados["noticias"].values():
+        for registro in grupo:
+            if "radares" not in registro:
+                registro.update(classificar_noticia(registro["titulo"], registro["resumo"]))
+    limite_historico = (datetime.now(timezone.utc).date() - timedelta(days=59)).isoformat()
+    artigos = [item for item in artigos if item["data"] >= limite_historico]
     novas, atualizadas = acrescentar(dados["noticias"], artigos)
     normas = acrescentar_normas(dados["normas"], listar_normas(datetime.now(timezone.utc).year))
     if argumentos.inlabs:

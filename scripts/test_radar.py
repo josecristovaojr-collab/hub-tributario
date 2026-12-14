@@ -3,9 +3,30 @@ from unittest.mock import patch
 
 from atualizar_legislacao import NFS_E, acrescentar_normas, atos_cgibs, atualizar_projetos, notas_nfse
 from atualizar_radar import acrescentar, enriquecer, ler_feed
+from classificar_noticias import classificar_noticia
 
 
 class RadarTest(unittest.TestCase):
+    def test_classificacao_dos_radares(self):
+        casos = [
+            ("Câmara discute diferimento de IBS e CBS para produtor rural", "A reforma alcança a comercialização da safra.", ["tributario", "agro"]),
+            ("Conab divulga nova estimativa para a safra de grãos", "A colheita começa em Mato Grosso.", ["agro"]),
+            ("Receita Federal abre consulta sobre tributação das altas rendas", "Proposta altera o Imposto de Renda.", ["tributario"]),
+            ("TST reduz condenação trabalhista de cooperativa", "A cooperativa rural atua na produção de soja.", ["agro"]),
+            ("Banda CBS apresenta novo trabalho", "Espetáculo aberto ao público.", []),
+        ]
+        for titulo, resumo, esperado in casos:
+            with self.subTest(titulo=titulo):
+                self.assertEqual(classificar_noticia(titulo, resumo)["radares"], esperado)
+
+    def test_deduplicacao_reune_classificacoes(self):
+        noticia = dict(id="estavel", url="https://example.com/n", titulo="IBS e crédito rural",
+                       data="2026-12-13", fonte="Fonte", radares=["agro"])
+        historico = {noticia["data"]: [noticia]}
+        acrescentar(historico, [{**noticia, "radares": ["tributario"]}])
+        self.assertEqual(len(historico[noticia["data"]]), 1)
+        self.assertEqual(noticia["radares"], ["agro", "tributario"])
+
     def test_normaliza_url_e_preserva_coberturas_de_portais_distintos(self):
         anterior = dict(url="https://www.exemplo.com/ibscbs?utm_source=rss", titulo="Regra do IBS",
                         fonte="Portal A", data="2026-12-08")

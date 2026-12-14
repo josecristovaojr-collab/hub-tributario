@@ -31,6 +31,10 @@ on:
       data_base_inlabs:
         description: Data de referência do histórico, AAAA-MM-DD
         type: string
+      historico_noticias:
+        description: Consultar páginas anteriores das fontes de notícias
+        type: boolean
+        default: false
 
 permissions: {}
 
@@ -87,7 +91,14 @@ jobs:
           fi
       - name: Atualizar notícias, legislação e proposições
         if: github.event_name != 'push'
-        run: python3 scripts/atualizar_radar.py --inlabs "$RUNNER_TEMP/hub-inlabs-registros.json"
+        env:
+          HUB_HISTORICO_NOTICIAS: ${{ inputs.historico_noticias }}
+        run: |
+          argumentos=()
+          if [[ "$HUB_HISTORICO_NOTICIAS" == true ]]; then
+            argumentos+=(--historico-noticias)
+          fi
+          python3 scripts/atualizar_radar.py --inlabs "$RUNNER_TEMP/hub-inlabs-registros.json" "${argumentos[@]}"
       - name: Validar o acervo e a cópia local
         run: python3 scripts/atualizar_radar.py --validar
       - name: Publicar atualização no repositório
