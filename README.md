@@ -16,6 +16,9 @@ O Hub lê as tarefas do painel anterior quando elas estão disponíveis no mesmo
 
 ## Arquivos
 
+- O Kanban Inteligente migra as tarefas para `hub-kanban-v2` no próprio navegador e mantém as chaves anteriores. Na primeira migração com dados legados, também guarda uma cópia em `hub-kanban-copia-migracao-v1`. Use **Configurações → Exportar JSON** para guardar uma cópia das tarefas, etiquetas, cores, preferências e lixeira.
+- Em **Colagem inteligente**, cole o texto, clique em **Gerar prévia**, confira os campos e escolha **Confirmar importação**. Os prazos relativos seguem o horário de Cuiabá. A lixeira preserva tarefas excluídas por 30 dias.
+
 - Radar Tributário e Radar Agro compartilham o acervo de notícias e o estado de leitura, favoritos e Ler depois. Esses dados e os cartões enviados ao Kanban ficam no navegador. A coleta inicial do Radar Agro inclui páginas públicas da Conab e do MAPA.
 
 - `index.html`, `hub.css` e `hub.js` formam a interface. Tarefas, tema e cores ficam no navegador. Backups antigos continuam válidos. Um backup novo inclui as cores e a importação acrescenta seus cartões ao quadro aberto.

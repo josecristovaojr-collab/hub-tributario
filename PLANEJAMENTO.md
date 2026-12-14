@@ -2,6 +2,14 @@
 
 ## Ordem atual de desenvolvimento
 
+### Pendências dos módulos mantidas durante o Kanban
+
+- Radar Tributário e Radar Agro mantêm o tamanho e o layout híbrido dos cartões. Ficam pendentes o enquadramento visual, as imagens reais, a ampliação de fontes e do histórico de 60 dias, e a validação completa do estado compartilhado e dos conteúdos relacionados.
+- A Central de Cotações e Clima deverá incluir histórico de preços, gráficos e comparações, configuração de produtos, fontes e praças, além de previsão por município. Os módulos compactos do Radar Agro ficam na lateral em desktop e acima das notícias, recolhíveis, no celular.
+- Na Legislação Tributária, a futura navegação deve começar em Reforma Tributária, seguida de Nacional e Mato-Grossense. A visão inicial reunirá normas e documentação técnica da Reforma do Consumo por conteúdo e relações com a EC 132/2023, a LC 214/2025, a LC 227/2026 e outros atos pertinentes. Nacional abrange o acervo federal e Mato-Grossense o estadual. As alternativas de filtro são chips principais com Mais filtros ou seletor único.
+- O levantamento de 120 dias terminou com 62 respostas HTML e dois arquivos inválidos na última execução. Permanecem a investigação dessas ocorrências e das falhas anteriores, as lacunas do INLabs, a correção de falsos positivos incluindo atos de pessoal, a ampliação do CONFAZ e da documentação técnica, o acesso ao Planalto e a validação das execuções agendadas e das demais fontes oficiais.
+- Os blocos de login, sincronização, gerenciamento de fontes, diretrizes de busca, execução manual autenticada, acompanhamento de problemas e validação geral permanecem planejados.
+
 1. Consolidação da Legislação Tributária.
 2. Radar Tributário e Radar Agro, com coleta, componentes e estado de leitura compartilhados. A validação da revisão legislativa em produção libera este bloco enquanto os lotes históricos seguem de forma independente.
 3. Kanban Inteligente, após validação do bloco dos radares pelo Junior.
@@ -10,6 +18,12 @@
 6. Validação geral.
 
 As especificações e os registros históricos abaixo permanecem como referência. Newsletter e YouTube ficam para uma fase futura. A área de prazos tributários e o arquivamento de tarefas ficam fora do escopo. O projeto mantém o nome Hub Tributário, a arquitetura gratuita e o verde predominante com detalhes amarelos.
+
+### Entrega do Kanban Inteligente
+
+O quadro mantém cinco colunas e permite edição rápida, etiquetas múltiplas, Foco de Hoje, prazos por Cuiabá, checklist, referências, histórico, operações coletivas e lixeira com desfazer. A colagem usa regras locais e exige prévia editável antes de salvar. Os radares e a biblioteca encaminham referências ao editor com aviso de provável duplicidade.
+
+A migração usa o armazenamento do próprio navegador e mantém as chaves legadas e uma cópia local. A gravação é feita em um único documento e interrompida se outra guia tiver alterado essa versão. O teste em localhost migrou uma tarefa fictícia, preservou etiqueta e prazo após movimentação e salvou uma subtarefa. Em outro endereço local isolado, foram testados prévia, importação, persistência, seleção coletiva, exclusão recuperável, desfazer e tela cheia.
 
 ## Situação da implementação
 
@@ -663,3 +677,11 @@ O próximo recorte histórico vai de 16/08 a 15/11/2026. A execução manual ace
 O Radar Tributário e o Radar Agro usam o mesmo índice, layout e armazenamento de leitura e favoritos. O acervo inicial foi reclassificado e recebeu 16 notícias das páginas públicas da Conab e do MAPA, oito de cada fonte. Foram encontrados 32 registros tributários e 18 agropecuários na amostra local. A cobertura de 60 dias está pendente de execução histórica e conferência. CNA, Embrapa e CEPEA permanecem candidatos.
 
 O teste local verificou a aba Radar Agro, as notícias em layout híbrido, a marcação e remoção de favorito e o preenchimento do editor do Kanban com título, descrição e URL. Foram executados 23 testes automatizados. A validação completa do compartilhamento, do salvamento no Kanban, dos filtros, do tema escuro e da visualização móvel dos radares permanece pendente.
+
+O envio do acervo dos radares foi bloqueado pela revisão automática de exposição pública, mesmo após a comparação comprovar que normas, proposições e textos anteriores coincidiam com a `main` e as 16 novas notícias provinham de páginas oficiais. A entrega dos radares permanece local. Foram alterados `index.html`, `hub.css`, `hub.js`, `scripts/atualizar_radar.py`, `scripts/classificar_noticias.py`, `scripts/test_radar.py`, o JSON e sua cópia JavaScript, além da documentação e da configuração de coleta.
+
+A versão do workflow dedicada à recuperação legislativa foi publicada no commit `32be4e6`. A revisão automática bloqueou o acionamento dos seis lotes consecutivos. Parâmetros conferidos para retomar o recorte de 16/08 a 15/11/2026: 16 dias por lote, offset 28, modo histórico marcado, seis lotes e data-base `2026-12-13`. O último lote é limitado ao final da janela de 120 dias. Os lotes já concluídos preservam seu valor de referência mesmo com a virada do dia.
+
+Após a autorização explícita, os dois radares foram publicados no commit `0347890`. O GitHub Pages exibiu 32 notícias no Radar Tributário e 18 no Radar Agro. As duas abas foram verificadas em desktop e em emulação de largura de 400 px no Edge. Os seis lotes restantes foram solicitados uma única vez e aguardam o relatório de execução. [Implantação dos radares](https://github.com/josecristovaojr-collab/hub-tributario/actions/runs/49202866369) · [Recuperação histórica](https://github.com/josecristovaojr-collab/hub-tributario/actions/runs/49202890395)
+
+O teste local da paginação recuperou 41 notícias pertinentes da Conab e 20 do MAPA. A janela iniciada em 15/10/2026 contém 20 de cada fonte. Na amostra do MAPA, a mais antiga é de 05/11/2026. Os resultados da paginação ficaram no relatório local de teste. A ampliação em produção e a cobertura completa dos 60 dias continuam pendentes.

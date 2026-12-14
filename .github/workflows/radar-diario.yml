@@ -55,6 +55,8 @@ jobs:
           ref: main
       - name: Testar regras de coleta e preservação do acervo
         run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Testar migração, prazos e colagem do Kanban
+        run: node scripts/test_kanban.cjs
       - name: Restaurar impressões dos ZIPs já processados
         if: github.event_name != 'push'
         uses: actions/cache/restore@v4
@@ -125,7 +127,7 @@ jobs:
         if: vars.PUBLICAR_RADAR_PAGES == 'true'
         run: |
           mkdir -p site/data
-          cp index.html painel.html hub.css hub.js site/
+          cp index.html painel.html hub.css hub.js kanban-modelo.js site/
           cp data/radar.json data/radar-local.js site/data/
       - uses: actions/upload-pages-artifact@v4
         if: vars.PUBLICAR_RADAR_PAGES == 'true'
