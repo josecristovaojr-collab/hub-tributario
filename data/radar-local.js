@@ -1,6 +1,56 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-14": [
+      {
+        "data": "2026-12-14",
+        "fonte": "JOTA",
+        "titulo": "Carf mantém cobrança bilionária de CSLL por estornos de superveniências de forma unânime",
+        "resumo": "Itaú não incluiu valores referentes a contratos de arrendamento mercantil na base de cálculo da contribuição",
+        "url": "https://www.jota.info/tributos/carf-mantem-cobranca-bilionaria-de-csll-por-estornos-de-superveniencias-de-forma-unanime",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-14T09:47:46+00:00",
+        "id": "241bc5c0efd18b9b6a7cb86b",
+        "imagem": "https://images.jota.info/wp-content/uploads/2017/03/Ita%C3%BA_Paulista-e1521463517355-150x150.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "JOTA",
+        "titulo": "Reforma tributária: menos pressa, mais sensatez",
+        "resumo": "A poucos dias da cobrança da CBS, alíquota indefinida expõe correria do governo e risco à segurança jurídica",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-menos-pressa-mais-sensatez",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T08:10:43+00:00",
+        "id": "d0763aab6198e89f90653203",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/11/52710528069-417849c548-k-150x150.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "JOTA",
+        "titulo": "Redata: um avanço para a infraestrutura digital e os próximos desafios",
+        "resumo": "Regulamentação, ICMS e tarifas de importação são as próximas etapas para destravar o potencial do regime",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/redata-um-avanco-para-a-infraestrutura-digital-e-os-proximos-desafios",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T08:00:34+00:00",
+        "id": "1021c06866fa975bae425469",
+        "imagem": "https://images.jota.info/wp-content/uploads/2025/06/data-centers-150x150.jpg"
+      }
+    ],
     "2026-12-13": [
       {
         "data": "2026-12-13",
@@ -41,8 +91,8 @@ window.radarLocal = {
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "publicadoEm": "2026-12-13T17:44:00-03:00",
         "id": "4f16707d14f5c90f38c98f3f",
@@ -1229,6 +1279,160 @@ window.radarLocal = {
     ]
   },
   "normas": [
+    {
+      "id": "inlabs:52625883",
+      "tipo": "Resolução",
+      "numero": "BCB nº 618/2026",
+      "data": "2026-12-14",
+      "assunto": "Altera as Resoluções BCB ns. 352, de 23 de novembro de 2023, e 15, de 17 de setembro de 2020.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Banco Central do Brasil/Diretoria Colegiada",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52625883",
+          "data": "2026-12-14",
+          "secao": "DO1",
+          "edicao": "234",
+          "pagina": "228",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=228"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=228"
+    },
+    {
+      "id": "inlabs:52628436",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 12/2026",
+      "data": "2026-12-14",
+      "assunto": "Dispõe sobre a emissão dos documentos fiscais eletrônicos recepcionados e instituídos pelos arts. 113, caput, incisos I a XV, e 114, caput, incisos I a III, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, conforme especifica.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52628436",
+          "data": "2026-12-14",
+          "secao": "DO1",
+          "edicao": "234",
+          "pagina": "65",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=65"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=65"
+    },
+    {
+      "id": "inlabs:52630725",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "DECEX/RJO nº 238/2026",
+      "data": "2026-12-14",
+      "assunto": "Declara habilitada ao regime aduaneiro especial de utilização econômica destinado a bens a serem utilizados nas atividades de exploração, desenvolvimento e produção de petróleo e de gás natural (Repetro), na modalidade Repetro-Sped, a pessoa jurídica que menciona.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal/Delegacia de Fiscalização de Comércio ",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52630725",
+          "data": "2026-12-14",
+          "secao": "DO1",
+          "edicao": "234",
+          "pagina": "79",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=79"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=79"
+    },
+    {
+      "id": "inlabs:52633247",
+      "tipo": "Ato Declaratório",
+      "numero": "Ato Declaratório nº 32/2026",
+      "data": "2026-12-14",
+      "assunto": "Ratifica Convênios ICMS aprovados na 203ª Reunião Ordinária do CONFAZ, realizada no dia 4.12.2026 e publicados no DOU de 9.12.2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52633247",
+          "data": "2026-12-14",
+          "secao": "DO1",
+          "edicao": "234",
+          "pagina": "65",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=65"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=65"
+    },
+    {
+      "id": "inlabs:52633250",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 133/2026",
+      "data": "2026-12-14",
+      "assunto": "Altera o Ato COTEPE/ICMS nº 23, de 27 de março de 2018, que divulga a relação dos contribuintes beneficiados no cumprimento de obrigações tributárias relativas ao ICMS na prestação de serviço de transporte e na armazenagem de Etanol Hidratado Combustível - EHC e Etanol Anidro Combustível - EAC pelo sistema dutoviário.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52633250",
+          "data": "2026-12-14",
+          "secao": "DO1",
+          "edicao": "234",
+          "pagina": "65",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=65"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=65"
+    },
+    {
+      "id": "inlabs:52633244",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 134/2026",
+      "data": "2026-12-14",
+      "assunto": "Altera o Ato COTEPE/ICMS nº 67, de 3 de dezembro de 2019, que divulga relação das empresas nacionais que produzem, comercializam e importam materiais aeronáuticos, beneficiárias de redução de base de cálculo do ICMS.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52633244",
+          "data": "2026-12-14",
+          "secao": "DO1",
+          "edicao": "234",
+          "pagina": "65",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=65"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=515&pagina=65"
+    },
+    {
+      "id": "inlabs:52627172",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 700/2026",
+      "data": "2026-12-14",
+      "assunto": "PORTARIA Nº 700 SVP/11, DE 1º DE DEZEMBRO DE 2026 O COMANDANTE DA 11ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pelo Chefe do Departamento-Geral do Pessoal, por meio da Portaria nº 458-DGP/C Ex, de 10 de agosto de 2023, e de acordo com o art. 7º do Decreto nº 10.750, de 19 de julho de 2021, e tendo em vista o cumprimento de decisão judicial proferida nos autos do Processo nº. 1004135-86.2022.4.01.3400, tramitado perante a 2ª Vara Federal Cível da SJDF, resolve: REFORMAR PROVISORIAMENTE O Sd EP JOHNNE LUIS ALVES SOUZA (Idt 1108045178), com efeitos a partir de 25 de outubro de 2017, com proventos integrais correspondentes a graduação que detinha na ativa (soldado), com fundamento nos artigos Art 104, inciso II do Art 106, Inciso III do Art 108 e Art 109 da Lei nº 6.880, t",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52627172",
+          "data": "2026-12-14",
+          "secao": "DO2",
+          "edicao": "234",
+          "pagina": "9",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=529&pagina=9"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=529&pagina=9"
+    },
     {
       "id": "inlabs:52603558",
       "tipo": "Ato Declaratório Executivo",
@@ -10670,6 +10874,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-14T03:17:56+00:00",
+  "atualizadoEm": "2026-12-14T09:55:01+00:00",
   "projetosPendentes": []
 };
