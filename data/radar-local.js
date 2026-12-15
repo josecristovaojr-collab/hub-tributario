@@ -49,6 +49,414 @@ window.radarLocal = {
         "publicadoEm": "2026-12-14T08:00:34+00:00",
         "id": "1021c06866fa975bae425469",
         "imagem": "https://images.jota.info/wp-content/uploads/2025/06/data-centers-150x150.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Agência Brasil",
+        "titulo": "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi",
+        "resumo": "A Comissão Mista de Orçamento (CMO) aprovou nesta segunda-feira (14) uma atualização na previsão de receitas do Orçamento de 2027, com acréscimo de R$ 15,1 bilhões na arrecadação. O aumento considera os efeitos das…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-14T17:18:00-03:00",
+        "id": "0cfb635cb11caf8f403804a4",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Agência Brasil",
+        "titulo": "Dario Durigan descarta compra do BRB pela Caixa",
+        "resumo": "O ministro da Fazenda, Dario Durigan, descartou nesta segunda-feira (14) a compra do Banco de Brasília (BRB) pela Caixa Econômica Federal como alternativa para enfrentar a crise financeira da instituição. Segundo ele, a…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dario-durigan-descarta-compra-do-brb-pela-caixa",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-14T13:59:00-03:00",
+        "id": "074bc28711189db085505e7b",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dario-durigan-descarta-compra-do-brb-pela-caixa"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Agência Brasil",
+        "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+        "resumo": "A previsão do mercado financeiro para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), referência oficial da inflação no país, passou de 5,18% para 5,2% este ano. A estimativa está no Boletim Focus desta segunda-…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-14T12:05:00-03:00",
+        "id": "a43c598831fd6477e3a01b45",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "Reforma Tributária exige modernização dos sistemas",
+        "resumo": "A Reforma Tributária exige que empresas modernizem sistemas, integrem dados e automatizem processos para se preparar para a transição prevista para 2027. Leia mais em https://www.contabeis.com.br/noticias/81784/reforma-…",
+        "url": "https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T18:00:01-03:00",
+        "id": "834c9af0d26921d5486b0360",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74698-662908c90fb8ca2b1e0317667484ac67.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "Carf mantém cobrança de IRPF sobre valores do exterior",
+        "resumo": "Decisão envolve devolução de capital entre empresas em paraísos fiscais e cobrança de carnê-leão. Leia mais em https://www.contabeis.com.br/noticias/81781/carf-mantem-cobranca-de-irpf-sobre-valores-do-exterior/",
+        "url": "https://www.contabeis.com.br/noticias/81781/carf-mantem-cobranca-de-irpf-sobre-valores-do-exterior/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-14T17:15:03-03:00",
+        "id": "1b5f39f3c873e17e7e1d9c4d",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74695-f4bfc84edaa4cda7574cec8563e749fa.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "STJ afasta créditos de PIS/Cofins sobre insumos com alíquota zero",
+        "resumo": "Primeira Seção decidiu que empresas não podem aproveitar créditos sobre insumos adquiridos sem incidência das contribuições, mesmo com saída tributada. Leia mais em https://www.contabeis.com.br/noticias/81782/stj-…",
+        "url": "https://www.contabeis.com.br/noticias/81782/stj-afasta-creditos-de-pis-cofins-sobre-insumos-com-aliquota-zero/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T16:30:01-03:00",
+        "id": "42fca86e6012e94e30832e18",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74696-9cdba735470c503383d42f6eff4aa69f.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "NF-e de crédito: quando o adquirente precisa registrar o aceite",
+        "resumo": "Evento 211128 condiciona o crédito do fornecedor quando a correção reduz IBS e CBS de operação que gerou crédito ao adquirente. Leia mais em https://www.contabeis.com.br/noticias/81779/nf-e-de-credito-quando-o-…",
+        "url": "https://www.contabeis.com.br/noticias/81779/nf-e-de-credito-quando-o-adquirente-precisa-registrar-o-aceite/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-14T16:15:01-03:00",
+        "id": "abbb24fe45fd4559b9d4e4b2",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74693-601af5cb2b926f6a93a91adceeec40b7.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "Nota do produtor rural terá regras de transição até 2027 e 2028",
+        "resumo": "Ato Conjunto RFB/CGIBS 12/2026 prevê prazo para emissão consolidada de notas e dispensas específicas de NF-e até 2028. Leia mais em https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-…",
+        "url": "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Fiscal operacional",
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-14T15:45:01-03:00",
+        "id": "8ca67652635b8907cfca1b1d",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74691-6e1672f4c7f0dbf892a9df3ace527bef.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "EFD ICMS IPI: PVA 6.2.1 corrige falhas",
+        "resumo": "A Receita Federal disponibilizou o PVA 6.2.1 da EFD ICMS IPI, com correções na validação do IND_BENEFICIO e na visualização da NFGás. Leia mais em https://www.contabeis.com.br/noticias/81771/efd-icms-ipi-…",
+        "url": "https://www.contabeis.com.br/noticias/81771/efd-icms-ipi-pva-6-2-1-corrige-falhas/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T15:00:02-03:00",
+        "id": "0028790e2e84dbd3a93a4bcc",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74685-6ee3a844360941e9441873cfa2afdbd3.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "IBS e CBS: cancelamentos mudam só em 2028",
+        "resumo": "Ato conjunto uniformiza regras fiscais, mas nove prazos de cancelamento só terão efeitos em 2028. Leia mais em https://www.contabeis.com.br/noticias/81768/ibs-e-cbs-cancelamentos-mudam-so-em-2028/",
+        "url": "https://www.contabeis.com.br/noticias/81768/ibs-e-cbs-cancelamentos-mudam-so-em-2028/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T14:00:01-03:00",
+        "id": "726586af12f721579e286bb3",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/ibs-e-cbs-cancelamentos-mudam-so-em-2028.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "Ajuste fiscal: entenda corte de 20%",
+        "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash EC 143 limita o total dos gastos tributários, mas não reduz automaticamente cada incentivo em 20%. Entenda a regra e os efeitos para as empresas. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81767/ajuste-fiscal-entenda-corte-de-20/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Política fiscal"
+        ],
+        "publicadoEm": "2026-12-14T11:45:02-03:00",
+        "id": "9cf417a315e5ddb04781d178",
+        "imagem": "https://images.unsplash.com/photo-1711606815631-38d32cdaec3e?cs=srgb&ixid=M3wxMTAzOTcwfDB8MXxzZWFyY2h8M3x8YWp1c3RlJTIwZmlzY2FsfGVufDF8MHx8fDE3OTcyNTE1Nzd8MA&ixlib=rb-4.1.0&w=1740&fm=jpg&q=88&fit=crop&h=900&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "EC 143 mantém créditos de PIS/Cofins para compensar CBS",
+        "resumo": "Foto: Alan Martins / Unsplash · Licença Unsplash Emenda Constitucional 143 preserva compensação de créditos antigos com a CBS , mas prevê restrição a outras compensações cruzadas se houver gatilho fiscal. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81765/ec-143-mantem-creditos-de-pis-cofins-para-compensar-cbs/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T11:30:02-03:00",
+        "id": "ee8496504d284952ffd0f43e",
+        "imagem": "https://images.unsplash.com/photo-1766102994851-1d2f39caf563?cs=srgb&ixid=M3wxMTAzOTcwfDB8MXxzZWFyY2h8Mnx8Q29uZ3Jlc3NvJTIwTmFjaW9uYWx8ZW58MXwwfHx8MTc5NzI1MTI2Nnww&ixlib=rb-4.1.0&w=1740&fm=jpg&q=88&fit=crop&h=900&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "Créditos de PIS/Cofins poderão quitar CBS em 2027",
+        "resumo": "Receita cria pedido para empresas usarem créditos remanescentes de PIS / Cofins na compensação da CBS em 2027. Veja requisitos, prazo e procedimento. Leia mais em https://www.contabeis.com.br/noticias/81758/creditos-de-…",
+        "url": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T10:15:02-03:00",
+        "id": "f0578c0329161eac8df8a1cc",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/creditos-quitar-cbs.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "EFD ICMS/IPI: versão 3.2.5 atualiza regras de escrituração",
+        "resumo": "Nova versão do Guia Prático altera orientações sobre a Reforma Tributária e atualiza o preenchimento e a validação dos registros C100, C190 e E310. Leia mais em https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-…",
+        "url": "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T09:45:01-03:00",
+        "id": "57eee103f2981988dbc9c86c",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74675-b195fb4c1d0071eaf95214bd0919da02.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "CBS: Receita libera APIs para emitir DARF e consultar dados",
+        "resumo": "Receita libera APIs da CBS para emitir DARF e consultar débitos, créditos, pagamentos e recolhimentos. Veja os serviços disponíveis para testes. Leia mais em https://www.contabeis.com.br/noticias/81756/cbs-receita-…",
+        "url": "https://www.contabeis.com.br/noticias/81756/cbs-receita-libera-apis-para-emitir-darf-e-consultar-dados/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T09:15:01-03:00",
+        "id": "51e6db46e438bae5a3878df6",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74670-19ba5ef0a33130d866dea6832450b3e8.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Portal Contábeis",
+        "titulo": "Receita desativa Ambiente Beta da CBS a partir de hoje (14)",
+        "resumo": "Foto: Vitaly Gariev / Unsplash · Licença Unsplash A Receita Federal desativa o Ambiente Beta da CBS a partir desta segunda-feira (14) para preparar os sistemas da Reforma Tributária para 2027. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81755/receita-desativa-ambiente-beta-da-cbs-a-partir-de-hoje-14/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T09:00:01-03:00",
+        "id": "8f2131b3978f5c938ff73515",
+        "imagem": "https://images.unsplash.com/photo-1758598497429-6eb3895d5bfa?cs=srgb&ixid=M3wxMTAzOTcwfDB8MXxzZWFyY2h8NXx8cGVzc29hJTIwcHJlb2N1cGFkYSUyMG5vdGVib29rfGVufDF8MHx8fDE3OTcyNDc1NzB8MA&ixlib=rb-4.1.0&w=1740&fm=jpg&q=88&fit=crop&h=900&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "ConJur",
+        "titulo": "Mendonça vê risco de ‘enxurrada de processos’ com a reforma tributária",
+        "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal, fez duras críticas à transição da reforma tributária do consumo e alertou tributaristas para o risco de uma “enxurrada de processos” no Judiciário. Para o…",
+        "url": "https://conjur.com.br/2026-dez-14/mendonca-fala-em-risco-de-enxurrada-de-processos-com-a-reforma-tributaria/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T23:52:29+00:00",
+        "id": "bade23b486b9ea546dc9e34c",
+        "canonico": "https://conjur.com.br/2026-dez-14/mendonca-fala-em-risco-de-enxurrada-de-processos-com-a-reforma-tributaria/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2025/09/Andre-Mendonca-300x200-1.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "ConJur",
+        "titulo": "Último gênesis, primeira apuração: não cumulatividade plena diante das cadeias extrativistas da Amazônia",
+        "resumo": "Em 1909, ao descrever a Amazônia, Euclides da Cunha a chamou de “a última página, ainda a escrever-se, do Gênesis” [1]. Mais de um século depois, essa página continua inacabada e ganhou um capítulo que Euclides não…",
+        "url": "https://conjur.com.br/2026-dez-14/ultimo-genesis-primeira-apuracao-a-nao-cumulatividade-plena-diante-das-cadeias-extrativistas-da-amazonia/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T21:22:22+00:00",
+        "id": "a77298270b900f101573b362",
+        "canonico": "https://conjur.com.br/2026-dez-14/ultimo-genesis-primeira-apuracao-a-nao-cumulatividade-plena-diante-das-cadeias-extrativistas-da-amazonia/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2022/06/floresta-amazonia-amazonica-meio.jpeg"
+      },
+      {
+        "id": "f3aa93658e79c70a0aee9475",
+        "data": "2026-12-14",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Fim da escala 6x1 desafia operações do agronegócio e da indústria de alimentos",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433020-fim-da-escala-6-x-1-desafia-operacoes-do-agronegocio-e-da-industria-de-alimentos.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "resumo": "Para a dss+, particularidades desses setores exigem uma revisão dos modelos operacionais que vai além da contratação de profissionais e da reorganização das escalas de…",
+        "publicadoEm": "2026-12-14T15:53:11",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/lavoura-e-produtor-QrYY3.jpeg"
+      },
+      {
+        "id": "2fbcef4675319aee8d91dd1b",
+        "data": "2026-12-14",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Brasil reduz importações de fertilizantes em 15,4% em 2026, aponta StoneX",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433019-brasil-reduz-importacoes-de-fertilizantes-em-15-4-em-2026-aponta-stone-x.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "resumo": "Preços internacionais elevados e relações de troca pouco atrativas limitaram as compras de insumos; queda nas importações de nitrogenados acende alerta para o…",
+        "publicadoEm": "2026-12-14T15:52:17",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/fertilizantes-graos-er0o3.jpeg"
+      },
+      {
+        "id": "216f353c7c215ab884951cbd",
+        "data": "2026-12-14",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Crédito rural terá novas exigências do Prodes a partir de 2027",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/432982-credito-rural-tera-novas-exigencias-do-prodes-a-partir-de-2027.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Política agrícola e crédito"
+        ],
+        "resumo": "A Famato orienta produtores a consultar antecipadamente a situação dos imóveis no Prodes e verificar a documentação necessária",
+        "publicadoEm": "2026-12-14T10:44:24",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/credito-rural-paisagem-propriedade-rural-fh9vD.jpg"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+        "resumo": "Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS",
+        "id": "67a5ee9fd5da077cf986209d",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-14T14:35:00-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+        "resumo": "Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação…",
+        "id": "cea400a50a823c3f98653678",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-14T11:11:00-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "Conab",
+        "titulo": "AVISO DE PAUTA – 3º Levantamento da Safra de Grãos 2026/27",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/aviso-de-pauta-2013-3o-levantamento-da-safra-de-graos-2026-27",
+        "resumo": "Leia a publicação no portal de origem.",
+        "id": "284fdca3c7be2a5d69181386",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-14T18:47:13-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/aviso-de-pauta-2013-3o-levantamento-da-safra-de-graos-2026-27"
+      },
+      {
+        "data": "2026-12-14",
+        "fonte": "MAPA",
+        "titulo": "Mapa amplia políticas de desenvolvimento rural e fortalece a agropecuária sustentável",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-amplia-politicas-de-desenvolvimento-rural-e-fortalece-a-agropecuaria-sustentavel",
+        "resumo": "Balanço da Secretaria de Desenvolvimento Rural destaca ações de sustentabilidade, inovação, conectividade, infraestrutura e valorização das cadeias produtivas",
+        "id": "ed5a9aa49a54431f8b8d62f6",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-14T14:04:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-amplia-politicas-de-desenvolvimento-rural-e-fortalece-a-agropecuaria-sustentavel",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-amplia-politicas-de-desenvolvimento-rural-e-fortalece-a-agropecuaria-sustentavel/retrospectiva-sdr-banner-top-1.png/@@images/30439931-bdb4-4ffd-b55b-61a6023e39d6.png"
       }
     ],
     "2026-12-13": [
@@ -428,6 +836,39 @@ window.radarLocal = {
         "publicadoEm": "2026-12-11T14:23:23+00:00",
         "id": "333eba7b53cc7e9d66c466ee",
         "imagem": "https://portal.jota.info/wp-content/uploads/2026/12/0d7a5470-jpg-0-150x150.jpeg"
+      },
+      {
+        "id": "171690cade2666dc2349a95a",
+        "data": "2026-12-11",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Petróleo despenca e agrava pressão sobre óleos vegetais; desafios são grandes para o complexo soja em 2027",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/432907-petroleo-despenca-e-agrava-pressao-sobre-oleos-vegetais-desafios-sao-grandes-para-o-complexo-soja-em-2027.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "resumo": "Óleo de soja perdeu cerca de US$ 80/t no FOB sul-americano em dois meses; produção recorde de palma e concorrência entre exportadores no radar",
+        "publicadoEm": "2026-12-11T11:22:52",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/oleos-vegetais-MrJNT.jpg"
+      },
+      {
+        "data": "2026-12-11",
+        "fonte": "MAPA",
+        "titulo": "Ministro André de Paula inaugura novo Centro de Análise e Previsão do Tempo do Inmet",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-inaugura-novo-centro-de-analise-e-previsao-do-tempo-do-inmet",
+        "resumo": "Modernização recebeu investimento de R$ 4,8 milhões e integra o conjunto de ações do Mapa para reduzir os impactos do EI Niño na agropecuária",
+        "id": "82dc2eb8b6c02967306bb3f7",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-11T10:30:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-inaugura-novo-centro-de-analise-e-previsao-do-tempo-do-inmet",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-inaugura-novo-centro-de-analise-e-previsao-do-tempo-do-inmet/avisodepauta_interno.png/@@images/4aac9e56-ff91-489f-94e2-4bb3372197f5.png"
       }
     ],
     "2026-12-10": [
@@ -463,6 +904,74 @@ window.radarLocal = {
         ],
         "publicadoEm": "2026-12-10T14:47:12-03:00",
         "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/santa-catarina-conab-doa-80-toneladas-de-leite-em-po-e-40-toneladas-de-feijao-em-dezembro"
+      },
+      {
+        "id": "4ca5a3763815c7a67fcbabf9",
+        "data": "2026-12-10",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Plantio de soja no RS avança para 82% da área, enquanto safra de trigo é reduzida, diz Emater",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/432879-plantio-de-soja-no-rs-avanca-para-82-da-area-enquanto-safra-de-trigo-e-reduzida-diz-emater.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "resumo": "Por Roberto Samora SÃO PAULO, 10 Dez (Reuters) - A semeadura de soja no Rio Grande do Sul da safra 2026/27 atingiu nesta semana 82% da área total projetada, mantendo-se…",
+        "publicadoEm": "2026-12-10T18:09:01",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/soja-germinado-9PxJP.jpeg"
+      },
+      {
+        "id": "42db77336194dd437dfffe07",
+        "data": "2026-12-10",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Crédito rural em Goiás cai 40,9% e pressiona planejamento dos produtores",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/432870-credito-rural-em-goias-cai-40-9-e-pressiona-planejamento-dos-produtores.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Política agrícola e crédito"
+        ],
+        "resumo": "Para Filipe Denki, planejamento e renegociação preventiva são decisivos em cenário de crédito mais restrito",
+        "publicadoEm": "2026-12-10T17:08:59",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/8dcd436d66518b912929142b73728e9f.jpg"
+      },
+      {
+        "id": "ed9c1682dcb7244aff281332",
+        "data": "2026-12-10",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Emater/RS-Ascar aponta direrenças nas produtividades da safra de inverno entre as regiões",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/432867-emater-rs-ascar-aponta-direrencas-nas-produtividades-da-safra-de-inverno-entre-as-regioes.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "resumo": "A colheita de trigo está em conclusão no Rio Grande do Sul, restando por colher 1% da área cultivada, em especial nos Campos de Cima da Serra. De acordo com o…",
+        "publicadoEm": "2026-12-10T17:03:03",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/bab4771db00e4eaf547a9fc8f1a9c5c5.jpg"
+      },
+      {
+        "id": "10d6264c6d153d0c8642c075",
+        "data": "2026-12-10",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Reforma Tributária: o que muda para o produtor rural e como se preparar?",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/432861-reforma-tributaria-o-que-muda-para-o-produtor-rural-e-como-se-preparar.html",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Produção e safra"
+        ],
+        "resumo": "A Reforma Tributária representa uma das maiores transformações no sistema de impostos brasileiro das últimas décadas. Criada com o objetivo de simplificar a tributação…",
+        "publicadoEm": "2026-12-10T16:00:03",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/unnamed-JsWiu.png"
       }
     ],
     "2026-12-09": [
@@ -1280,6 +1789,72 @@ window.radarLocal = {
   },
   "normas": [
     {
+      "id": "inlabs:52656850",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 13/2026",
+      "data": "2026-12-15",
+      "assunto": "Dispõe sobre a aplicação do Índice Nacional de Preços ao Consumidor Amplo na atualização monetária dos valores previstos nos regulamentos da Contribuição Social sobre Bens e Serviços e do Imposto sobre Bens e Serviços, e sobre a divulgação dos valores atualizados.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52656850",
+          "data": "2026-12-15",
+          "secao": "DO1",
+          "edicao": "235",
+          "pagina": "85",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=515&pagina=85"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=515&pagina=85"
+    },
+    {
+      "id": "inlabs:52649926",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 725/2026",
+      "data": "2026-12-15",
+      "assunto": "PORTARIA Nº 725 SVP/11, DE 10 DE DEZEMBRO DE 2026 O COMANDANTE DA 11ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pela Portaria nº 458-DGP/ C Ex, de 10 de agosto de 2023, e tendo em vista o cumprimento proferido nos autos do Processo Judicial n° 1071031-48.2021.4.01.3400, em trâmite na 2ª Vara Federal Cível da Seção Judiciária do Distrito Federal, resolve: REFORMAR PROVISORIAMENTE o Sd LUAN CHRISTIAN GALDINO CAZAR (Idt 1110368675), na graduação de Soldado, calculados com base no soldo da graduação de 3º Sargento, com fulcro nos artigos 108, V e VI, 109, § 2º, 110, § 1º e § 2º, \"c\", e art. 111, I e II, ambos da Lei nº 6.880/1980 (Estatuto dos Militares), concedendo ainda o benefício da Isenção do Imposto de Renda, previsto no inciso XIV do art. 6 da Lei nº 7.713, de 22 de ",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52649926",
+          "data": "2026-12-15",
+          "secao": "DO2",
+          "edicao": "235",
+          "pagina": "8",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=529&pagina=8"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=529&pagina=8"
+    },
+    {
+      "id": "inlabs:52650007",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 724/2026",
+      "data": "2026-12-15",
+      "assunto": "PORTARIA Nº 724 SVP/11, DE 10 DE DEZEMBRO DE 2026 O COMANDANTE DA 11ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pela Portaria nº 458-DGP/ C Ex, de 10 de agosto de 2023, e tendo em vista o cumprimento proferido nos autos do Processo Judicial nº 1106207-83.2024.4.01.3400, em trâmite na 22ª Vara Federal Cível da Seção Judiciária do Distrito Federal, resolve: REFORMAR TEMPORARIAMENTE o Cb SALUSTIANO DOS SANTOS SOUZA (Idt 1102739552), na graduação de Cabo, com proventos no soldo correspondente a Cabo, nos termos do art. 106, inciso II c/c art. 108, III e art. 109, ambos da Lei nº 6.880/1980 (Estatuto dos Militares), concedendo ainda o benefício da Isenção do Imposto de Renda, previsto no inciso XIV do art. 6 da Lei nº 7.713, de 22 de dezembro de 1988, nos termos do Parecer d",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52650007",
+          "data": "2026-12-15",
+          "secao": "DO2",
+          "edicao": "235",
+          "pagina": "7",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=529&pagina=7"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=529&pagina=7"
+    },
+    {
       "id": "inlabs:52625883",
       "tipo": "Resolução",
       "numero": "BCB nº 618/2026",
@@ -1429,6 +2004,15 @@ window.radarLocal = {
           "pagina": "9",
           "natureza": "publicação original",
           "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=529&pagina=9"
+        },
+        {
+          "id": "52650097",
+          "data": "2026-12-15",
+          "secao": "DO2",
+          "edicao": "235",
+          "pagina": "7",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=529&pagina=7"
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=529&pagina=9"
@@ -10826,7 +11410,7 @@ window.radarLocal = {
       "movimentacao": "2026-12-08",
       "assunto": "Propõe ajustes no IBS e na CBS para produtores rurais, cooperativas, insumos agropecuários e obrigações acessórias.",
       "casa": "Câmara dos Deputados",
-      "situacao": "Apresentação de Proposição",
+      "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662753",
       "codigo": 2662753,
       "numeroApi": 337,
@@ -10874,6 +11458,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-14T09:55:01+00:00",
+  "atualizadoEm": "2026-12-15T07:00:53+00:00",
   "projetosPendentes": []
 };
