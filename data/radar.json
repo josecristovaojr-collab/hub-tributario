@@ -66,6 +66,176 @@
         "publicadoEm": "2026-12-15T09:00:00-03:00",
         "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab",
         "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab/15-12-26-graos-destaque-novo-site-1.jpeg/@@images/4723122d-3146-43bc-8d87-ba9e610416a9.jpeg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Agência Brasil",
+        "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
+        "resumo": "Pressionado pelos juros altos e pela provável queda na safra, o Produto Interno Bruto (PIB) brasileiro deve crescer 0,5% em 2027, segundo uma projeção feita pela Confederação Nacional da Indústria (CNI) e divulgada…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-15T11:53:00-03:00",
+        "id": "e19a823a97ee9fa5f57a262e",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Agência Brasil",
+        "titulo": "Mudanças do Clima: Casa Civil estuda auxilio para agricultura familiar",
+        "resumo": "A ministra do Desenvolvimento Agrário (MDA), Fernanda Machiaveli, informou que a Casa Civil estuda implantar um auxílio de amparo aos agricultores familiares que perderam suas plantações após emergências climáticas como…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-15T11:25:00-03:00",
+        "id": "1b12ed890c59bf67f4c02383",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Portal Contábeis",
+        "titulo": "Receita regulamenta emissão da NFS-e e DPS por prestadores de serviço",
+        "resumo": "Ato Conjunto nº 12/2026 estabelece regras para emissão da NFS-e, envio da DPS, uso do emissor nacional e cancelamento de notas. Leia mais em https://www.contabeis.com.br/noticias/81803/receita-regulamenta-emissao-da-…",
+        "url": "https://www.contabeis.com.br/noticias/81803/receita-regulamenta-emissao-da-nfs-e-e-dps-por-prestadores-de-servico/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-15T11:30:02-03:00",
+        "id": "a9aee2744a007d83d954bb78",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74717-4464baace97fc57f22767d22f797315b.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Portal Contábeis",
+        "titulo": "IBS e CBS: quando retificar ou cancelar a Duimp",
+        "resumo": "Ato da Receita Federal e do CGIBS define quais dados da Duimp podem ser corrigidos e quando o cancelamento é obrigatório ou vedado. Leia mais em https://www.contabeis.com.br/noticias/81799/ibs-e-cbs-quando-retificar-ou-…",
+        "url": "https://www.contabeis.com.br/noticias/81799/ibs-e-cbs-quando-retificar-ou-cancelar-a-duimp/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-15T11:00:02-03:00",
+        "id": "45a233357f5466b05aa2830b",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74713-fb6556e0b686cbddb806335d5abc9608.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "JOTA",
+        "titulo": "STJ garante alíquota reduzida de IRPJ e CSLL para cirurgias odontológicas",
+        "resumo": "Decisão se deu no rito dos repetitivos, o que vincula demais instâncias do Judiciário e do administrativo fiscal",
+        "url": "https://www.jota.info/saude/stj-garante-aliquota-reduzida-de-irpj-e-csll-para-cirurgias-odontologicas",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-15T13:02:51+00:00",
+        "id": "4e10747ebc5f1c9a411fed21",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/cirurgia-dentaria-150x150.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "ConJur",
+        "titulo": "Empresas podem usar saldo credor de PIS e Cofins para compensar débitos da CBS",
+        "resumo": "Empresas que possuírem, em 31 de dezembro de 2026, saldos credores da não-cumulatividade de PIS/Pasep e Cofins ainda não utilizados poderão empregá-los na compensação de débitos próprios da Contribuição sobre Bens e…",
+        "url": "https://conjur.com.br/2026-dez-15/empresas-podem-usar-saldo-credor-de-pis-cofins-para-compensar-debitos-da-cbs/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-15T13:43:27+00:00",
+        "id": "03657776d9a0f2d76897fb1c",
+        "canonico": "https://conjur.com.br/2026-dez-15/empresas-podem-usar-saldo-credor-de-pis-cofins-para-compensar-debitos-da-cbs/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/06/working-business-lady-scaled-1-1.jpg"
+      },
+      {
+        "id": "ab2c2f9b12ac49c35472750a",
+        "data": "2026-12-15",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Importações de soja pela Índia devem cair pela metade com compradores evitando cargas do Níger",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433059-importacoes-de-soja-pela-india-devem-cair-pela-metade-com-compradores-evitando-cargas-do-niger.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "resumo": "Por Rajendra Jadhav MUMBAI, 15 Dez (Reuters) - As importações de soja pela Índia na safra 2026/27 devem cair pela metade em relação aos níveis recordes do ano passado,…",
+        "publicadoEm": "2026-12-15T09:43:17",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/soja-ttLw4.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "MAPA",
+        "titulo": "Mapa destina oito tratores agrícolas a municípios paranaenses pelo Promaq",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-oito-tratores-agricolas-a-municipios-paranaenses-pelo-promaq",
+        "resumo": "Com investimento de mais de R$ 1 milhão, os equipamentos vão fortalecer a agricultura familiar e ampliar o acesso à mecanização agrícola",
+        "id": "d33026129afc59ec90532df0",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-15T11:12:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-oito-tratores-agricolas-a-municipios-paranaenses-pelo-promaq",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-oito-tratores-agricolas-a-municipios-paranaenses-pelo-promaq/whatsapp-image-2026-12-15-at-10-20-50.jpeg/@@images/4185e8d5-a262-411f-92cb-0683c88a015c.jpeg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "MAPA",
+        "titulo": "Exportações do agronegócio brasileiro batem recorde em novembro e somam US$ 164,6 bilhões no ano",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano",
+        "resumo": "Com US$ 15,4 bilhões em vendas externas no mês, setor registra crescimento de 16,3% em relação a novembro de 2025 e alcança maior valor da série histórica para o período",
+        "id": "f719982bb85d8e110f43f21d",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-15T10:38:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano/capa-site-1150-x-700-2.png/@@images/7558db4d-7f3f-4906-9d12-3fea67db25c3.png"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "MAPA",
+        "titulo": "Abertura de mercado agropecuário para o Brasil no Equador, Filipinas e Marrocos",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-equador-filipinas-e-marrocos",
+        "resumo": "Com estes anúncios, o agronegócio brasileiro alcança 736 aberturas de mercado desde o início de 2023",
+        "id": "578bbca8b0ef9ac092132fc1",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-15T10:00:30-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-equador-filipinas-e-marrocos",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-equador-filipinas-e-marrocos/capa-site-1150-x-700-1.png/@@images/bdf3f9b8-1b9c-426e-abd3-6bf38c993bc1.png"
       }
     ],
     "2026-12-14": [
@@ -11525,6 +11695,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-15T12:45:37+00:00",
+  "atualizadoEm": "2026-12-15T15:59:35+00:00",
   "projetosPendentes": []
 }
