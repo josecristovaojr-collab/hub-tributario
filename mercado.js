@@ -28,10 +28,10 @@
   let selecionadas = [];
   let consulta;
   const previsoes = new Map();
-  try { preferencias = JSON.parse(localStorage.getItem(chave)) ?? {}; } catch {}
+  try { preferencias = JSON.parse(ContaHub.dados.getItem(chave)) ?? {}; } catch {}
 
   function salvar() {
-    try { localStorage.setItem(chave, JSON.stringify(preferencias)); } catch {}
+    try { ContaHub.dados.setItem(chave, JSON.stringify(preferencias)); } catch {}
   }
   function decimal(valor) {
     if (typeof valor !== 'string' || !/^[+-]?(?:\d{1,3}(?:\.\d{3})+|\d+)(?:,\d+)?$/.test(valor.trim())) return null;
@@ -40,7 +40,7 @@
   }
   async function completarCotacoes() {
     let cache;
-    try { cache = JSON.parse(localStorage.getItem(cacheCotacoes)); } catch {}
+    try { cache = JSON.parse(ContaHub.dados.getItem(cacheCotacoes)); } catch {}
     const antigas = Array.isArray(cache?.registros) ? cache.registros : [];
     const registros = new Map();
     const chaveSerie = r => [r.serie, r.praca, r.unidade, r.referencia].join('|');
@@ -70,7 +70,7 @@
         const k = chaveSerie(r), anterior = registros.get(k);
         if (!anterior || anterior.preco !== r.preco || anterior.variacao !== r.variacao) registros.set(k, r);
       }
-      try { localStorage.setItem(cacheCotacoes, JSON.stringify({ consulta: agora, registros: [...registros.values()].slice(-10000) })); } catch {}
+      try { ContaHub.dados.setItem(cacheCotacoes, JSON.stringify({ consulta: agora, registros: [...registros.values()].slice(-10000) })); } catch {}
     }
     acervo.cotacoes = [...registros.values()].sort((a, b) => b.referencia.localeCompare(a.referencia));
   }

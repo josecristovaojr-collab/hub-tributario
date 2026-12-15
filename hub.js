@@ -77,7 +77,7 @@ function lerCores(dados) {
 }
 
 try {
-  const salvo = localStorage.getItem(chaveKanban);
+  const salvo = ContaHub.dados.getItem(chaveKanban);
   snapshotKanban = salvo;
   if (salvo !== null) {
     const dados = JSON.parse(salvo);
@@ -91,14 +91,14 @@ try {
     coresColunas = lerCores(dados.coresColunas);
     if (lixeiraKanban.length !== dados.lixeira.length) salvar(tarefas);
   } else {
-    const chaveAnterior = localStorage.getItem(chaveTarefas) === null ? 'meu-dia-tarefas-v1' : chaveTarefas;
-    const anterior = localStorage.getItem(chaveAnterior);
-    const cores = localStorage.getItem(chaveCores);
+    const chaveAnterior = ContaHub.dados.getItem(chaveTarefas) === null ? 'meu-dia-tarefas-v1' : chaveTarefas;
+    const anterior = ContaHub.dados.getItem(chaveAnterior);
+    const cores = ContaHub.dados.getItem(chaveCores);
     tarefas = Kanban.migrar(anterior === null ? [] : JSON.parse(anterior), etiquetasKanban);
     coresColunas = lerCores(JSON.parse(cores));
     if (anterior !== null || cores !== null) {
       const copia = 'hub-kanban-copia-migracao-v1';
-      if (localStorage.getItem(copia) === null) localStorage.setItem(copia, JSON.stringify({ chaveAnterior, anterior, cores }));
+      if (ContaHub.dados.getItem(copia) === null) ContaHub.dados.setItem(copia, JSON.stringify({ chaveAnterior, anterior, cores }));
       if (!salvar(tarefas)) throw new Error();
     }
   }
@@ -118,12 +118,12 @@ function salvar(proximas, cores = null, extra = {}) {
     preferencias: extra.preferencias ?? preferenciasKanban
   };
   try {
-    if (localStorage.getItem(chaveKanban) !== snapshotKanban) {
+    if (ContaHub.dados.getItem(chaveKanban) !== snapshotKanban) {
       avisar('O Kanban mudou em outra guia. Recarregue a página antes de salvar.');
       return false;
     }
     const serializado = JSON.stringify(dados);
-    localStorage.setItem(chaveKanban, serializado);
+    ContaHub.dados.setItem(chaveKanban, serializado);
     snapshotKanban = serializado;
   } catch {
     avisar('O navegador não conseguiu salvar o Kanban. Confira o armazenamento.');
@@ -168,7 +168,7 @@ buscar('#tema').addEventListener('click', () => {
   document.documentElement.dataset.tema = tema;
   atualizarTema();
   try {
-    localStorage.setItem('hub-tema', tema);
+    ContaHub.dados.setItem('hub-tema', tema);
   } catch {
     avisar('O navegador não conseguiu salvar a escolha do tema.');
   }
@@ -1008,7 +1008,7 @@ let radarAtivo = 'tributario';
 let relacoesNoticias = new Map();
 
 try {
-  const salvo = JSON.parse(localStorage.getItem(chaveLeitura) ?? '{}');
+  const salvo = JSON.parse(ContaHub.dados.getItem(chaveLeitura) ?? '{}');
   if (salvo && typeof salvo === 'object' && !Array.isArray(salvo)) leituraNoticias = salvo;
 } catch {
   // O navegador pode restringir o armazenamento local.
@@ -1027,7 +1027,7 @@ function atualizarLeitura(novos, redesenhar = true) {
     leituraNoticias[chaveNoticia(noticia)] = { ...lerEstado(noticia), ...alteracao };
   }
   try {
-    localStorage.setItem(chaveLeitura, JSON.stringify(leituraNoticias));
+    ContaHub.dados.setItem(chaveLeitura, JSON.stringify(leituraNoticias));
   } catch {
     anunciar('O navegador não conseguiu salvar o estado de leitura.');
   }

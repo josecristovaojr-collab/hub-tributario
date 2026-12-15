@@ -1,5 +1,9 @@
 # Planejamento do Hub Tributário
 
+## Conta e sincronização em 15/12/2026
+
+Conexão pública configurada no Hub e no workflow. Sessão por aba e armazenamento segregado por usuário, envio e importação manuais, cópia anterior recuperável e conferência de revisão. Acesso anônimo às tabelas privadas recusado, função administrativa falsa e nenhuma configuração ativa na primeira leitura. Validar com duas contas autorizadas o isolamento RLS real, recuperação por e-mail e operações do administrador. Sem migração automática do espaço local. Aprimoramentos legislativos continuam suspensos.
+
 ## Retomada de 14/12/2026
 
 Segunda entrega ce26829 publicada pelo Actions 49452117541 com 27 testes Python e testes do Kanban aprovados. Confirmados no Pages os favoritos municipais, configuração principal e download CSV. Testes locais confirmaram leitura e favoritos em ambos os radares e cadastro, pesquisa e edição de relato. Diagnóstico de 14/12 em Cuiabá com 11 de 12 conectores respondendo, incluindo 8 itens pertinentes de Notícias Agrícolas. Agência Câmara respondeu HTTP 404.

@@ -14,7 +14,7 @@
   let relatos = [];
   let editando;
   try {
-    const registros = JSON.parse(localStorage.getItem(chaveRelatos));
+    const registros = JSON.parse(ContaHub.dados.getItem(chaveRelatos));
     if (Array.isArray(registros)) relatos = registros;
   } catch {}
   const formulario = $('relato-form');
@@ -61,125 +61,125 @@
     const anterior = relatos.find(r => r.id === editando);
     const registro = { ...valores, id: editando ?? Kanban.uid(), data: anterior?.data ?? new Date().toISOString() };
     const novos = [registro, ...relatos.filter(r => r.id !== registro.id)];
-    try { localStorage.setItem(chaveRelatos, JSON.stringify(novos)); }
+    try { ContaHub.dados.setItem(chaveRelatos, JSON.stringify(novos)); }
     catch { avisar('O navegador não conseguiu salvar o relato.'); return; }
     relatos = novos; limparRelato(); renderizarRelatos(); anunciar('Relato salvo neste navegador.');
   });
 
-  const cfg = window.hubConfiguracao ?? {};
-  const configurado = /^https:\/\/[a-z0-9]+\.supabase\.co$/.test(cfg.supabaseUrl ?? '')
-    && /^sb_publishable_[A-Za-z0-9_-]+$/.test(cfg.publishableKey ?? '');
-  const chaveSessao = 'hub-sessao-v1';
-  const chavesPrivadas = ['hub-kanban-v2', 'hub-tarefas-v1', 'meu-dia-tarefas-v1', 'hub-cores-colunas-v1',
-    'hub-noticias-leitura-v1', 'hub-tema', 'hub-mercado-preferencias-v1', chaveRelatos];
-  let sessao, revisao, admin = false;
+  const { dados: armazenamento, usuario, api } = ContaHub;
+  const chaves = ['hub-kanban-v2','hub-noticias-leitura-v1','hub-tema','hub-mercado-preferencias-v1',chaveRelatos];
+  let admin = false, ocupado = false;
   const estado = texto => { $('conta-estado').textContent = texto; };
-  function persistirSessao(valor) {
-    sessao = valor;
-    try {
-      if (valor) sessionStorage.setItem(chaveSessao, JSON.stringify(valor));
-      else sessionStorage.removeItem(chaveSessao);
-    } catch {}
-  }
-  async function api(rota, metodo = 'GET', dados, opcoes = {}) {
-    if (!configurado || !/^\/(?:auth|rest)\/v1\//.test(rota)) throw new Error('Integração indisponível.');
-    const cabecalhos = { apikey: cfg.publishableKey, 'Content-Type': 'application/json', ...opcoes };
-    if (sessao?.access_token) cabecalhos.Authorization = 'Bearer ' + sessao.access_token;
-    const r = await fetch(cfg.supabaseUrl + rota, { method: metodo, headers: cabecalhos,
-      body: dados === undefined ? undefined : JSON.stringify(dados), redirect: 'error', cache: 'no-store' });
-    if (!r.ok) throw new Error('Solicitação recusada (' + r.status + ').');
-    return r.status === 204 || r.headers.get('Content-Length') === '0' ? null : r.json();
-  }
-  async function identificar() {
-    if (sessao?.expires_at && sessao.expires_at * 1000 < Date.now() + 60000 && sessao.refresh_token) {
-      persistirSessao(await api('/auth/v1/token?grant_type=refresh_token', 'POST', { refresh_token: sessao.refresh_token }));
-    }
-    const usuario = await api('/auth/v1/user');
-    sessao.user = usuario;
-    revisao = undefined;
-    admin = await api('/rest/v1/rpc/hub_e_administrador', 'POST', {}) === true;
-  }
-  function mostrarConta(mensagem) {
-    $('conta-form').hidden = !configurado || Boolean(sessao?.user);
-    $('conta-acoes').hidden = !sessao?.user;
+  const conta = $('conta-form'), painel = $('configuracoes-hub');
+  const nome = usuario?.email || usuario?.id;
+  const contaDetalhes = conta.closest('details');
+  function mostrarConta() {
+    conta.hidden = !ContaHub.habilitada || Boolean(usuario) || ContaHub.recuperacao;
+    $('conta-acoes').hidden = !usuario;
     $('admin-controles').hidden = !admin;
-    $('admin-estado').textContent = admin ? 'Administração autenticada.' : 'Operações administrativas disponíveis após configuração e autorização do proprietário.';
-    estado(mensagem ?? (!configurado ? 'Sincronização desativada. Os dados permanecem neste navegador.'
-      : sessao?.user ? 'Sessão iniciada. A sincronização exige uma ação explícita.' : 'Entre para acessar sua conta.'));
+    $('admin-estado').textContent = admin ? 'Administração autenticada. Configurações ativas são públicas.'
+      : 'Somente administradores autorizados podem configurar as fontes.';
+    $('conta-identidade').textContent = usuario ? 'Conta · ' + nome : 'Espaço local sem conta';
+    $('configurar-hub').title = usuario ? 'Configurações · ' + nome : 'Configurações · Local';
+    $('conta-restaurar').hidden = !usuario || !armazenamento.getItem('copia');
+    $('conta-legado').hidden = !admin;
   }
   $('configurar-hub').addEventListener('click', () => {
-    renderizarRelatos(); mostrarConta(); $('configuracoes-hub').showModal();
-    if (admin) listarConfiguracoes().catch(erro => estado(erro.message));
+    renderizarRelatos(); mostrarConta(); painel.showModal();
+    if (admin) listarConfiguracoes().catch(e => estado(e.message));
   });
-  const conta = $('conta-form');
   conta.addEventListener('submit', async evento => {
     evento.preventDefault();
-    try {
-      persistirSessao(await api('/auth/v1/token?grant_type=password', 'POST',
-        { email: conta.elements.email.value.trim(), password: conta.elements.senha.value }));
-      await identificar(); mostrarConta();
-      if (admin) await listarConfiguracoes();
-    } catch (erro) { persistirSessao(null); admin = false; mostrarConta(erro.message); }
+    const b = conta.querySelector('[type=submit]');
+    if (b.disabled) return;
+    b.disabled = true;
+    try { await ContaHub.entrar(conta.elements.email.value.trim(), conta.elements.senha.value); }
+    catch (e) { estado(e.message); b.disabled = false; }
     finally { conta.elements.senha.value = ''; }
   });
-  $('conta-recuperar').addEventListener('click', async () => {
+  $('conta-recuperar').onclick = async () => {
     if (!conta.elements.email.reportValidity()) return;
     try {
-      const retorno = location.origin + location.pathname;
-      await api('/auth/v1/recover?redirect_to=' + encodeURIComponent(retorno), 'POST', { email: conta.elements.email.value.trim() });
+      await api('/auth/v1/recover?redirect_to=' + encodeURIComponent('https://josecristovaojr-collab.github.io/hub-tributario/'), 'POST', {email:conta.elements.email.value.trim()});
       estado('Se a conta existir, o serviço enviará as instruções de recuperação.');
-    } catch (erro) { estado(erro.message); }
-  });
-  $('conta-sair').addEventListener('click', async () => {
-    try { await api('/auth/v1/logout', 'POST'); } catch {}
-    persistirSessao(null); admin = false; revisao = undefined; mostrarConta();
-  });
-  const caminhoPrivado = () => '/rest/v1/hub_dados_privados?usuario=eq.' + encodeURIComponent(sessao.user.id);
-  const capturar = () => Object.fromEntries(chavesPrivadas.flatMap(chave => {
-    const valor = localStorage.getItem(chave); return valor === null ? [] : [[chave, valor]];
-  }));
-  $('conta-enviar').addEventListener('click', async () => {
-    if (!sessao?.user) return;
-    try {
-      const [existe] = await api(caminhoPrivado() + '&select=revisao');
-      if (existe && revisao !== existe.revisao) {
-        estado('A conta já tem dados ou foi atualizada em outro dispositivo. Importe a versão atual antes de enviar.');
-        return;
-      }
-      if (!confirm('Enviar as tarefas, os relatos e as preferências deste navegador para sua conta privada?')) return;
-      const dados = { dados: capturar(), alterado_em: new Date().toISOString(), revisao: (revisao ?? 0) + 1 };
-      const retorno = existe
-        ? await api(caminhoPrivado() + '&revisao=eq.' + revisao, 'PATCH', dados, { Prefer: 'return=representation' })
-        : await api('/rest/v1/hub_dados_privados', 'POST', { ...dados, usuario: sessao.user.id }, { Prefer: 'return=representation' });
-      if (!retorno?.length) { estado('Outra sessão atualizou os dados. Nenhuma versão foi sobrescrita.'); return; }
-      revisao = retorno[0].revisao; estado('Versão enviada e confirmada pelo servidor.');
-    } catch (erro) { estado(erro.message); }
-  });
-  $('conta-baixar').addEventListener('click', async () => {
-    if (!sessao?.user) return;
-    try {
-      const [nuvem] = await api(caminhoPrivado() + '&select=revisao,dados');
-      if (!nuvem) { estado('A conta ainda não possui dados sincronizados.'); return; }
-      const entradas = Object.entries(nuvem.dados);
-      if (entradas.some(([k, v]) => !chavesPrivadas.includes(k) || typeof v !== 'string')) throw new Error('Formato da cópia incompatível.');
-      for (const [k, v] of entradas) if (k !== 'hub-tema') JSON.parse(v);
-      const anterior = capturar();
-      const divergente = entradas.some(([k, v]) => anterior[k] !== undefined && anterior[k] !== v);
-      if (!confirm('Importar a versão da conta neste navegador?' + (divergente ? ' Os dados locais diferentes serão copiados antes da importação.' : ''))) return;
-      localStorage.setItem('hub-sincronizacao-copia-' + Date.now(), JSON.stringify(anterior));
-      const alteradas = [];
+    } catch (e) { estado(e.message); }
+  };
+  $('conta-sair').onclick = ContaHub.sair;
+  const caminho = '/rest/v1/hub_dados_privados?usuario=eq.' + encodeURIComponent(usuario?.id);
+  function capturar(origem = armazenamento) {
+    return Object.fromEntries(chaves.flatMap(k => {
+      const v = origem.getItem(k); return v === null ? [] : [[k,v]];
+    }));
+  }
+  function validar(dados) {
+    if (!dados || typeof dados !== 'object' || Array.isArray(dados)) throw Error('Cópia inválida.');
+    for (const [k,v] of Object.entries(dados)) {
+      if (!chaves.includes(k) || typeof v !== 'string') throw Error('Cópia incompatível.');
+      if (k === 'hub-tema' && ['claro','escuro'].includes(v)) continue;
+      const x = JSON.parse(v);
+      if (!x || typeof x !== 'object' || (k === chaveRelatos) !== Array.isArray(x) ||
+          (k === 'hub-kanban-v2' && (x.versao !== 2 || ![x.tarefas,x.etiquetas,x.lixeira].every(Array.isArray)))) throw Error('Dados incompatíveis. Nada foi importado.');
+    }
+  }
+  const revisao = () => Number(armazenamento.getItem('revisao') || 0);
+  function substituir(dados, versao, aviso) {
+    validar(dados);
+    if (!confirm(aviso + ' A versão local desta conta ficará disponível em Restaurar cópia.')) return;
+    const antes = capturar(), r = revisao();
+    armazenamento.setItem('copia', JSON.stringify({ dados:antes, revisao:r }));
+    function aplicar(conjunto, rev) {
+      for (const k of chaves) armazenamento.removeItem(k);
+      for (const [k,v] of Object.entries(conjunto)) armazenamento.setItem(k,v);
+      armazenamento.setItem('revisao', String(rev));
+    }
+    try { aplicar(dados,versao); }
+    catch (e) { aplicar(antes,r); throw e; }
+    ContaHub.reiniciar();
+  }
+  function operacao(id, acao) {
+    $(id).onclick = async () => {
+      if (!usuario || ocupado) return;
+      ocupado = true;
       try {
-        for (const [k, v] of entradas) { localStorage.setItem(k, v); alteradas.push(k); }
-      } catch (erro) {
-        for (const k of alteradas) if (Object.hasOwn(anterior, k)) localStorage.setItem(k, anterior[k]); else localStorage.removeItem(k);
-        throw erro;
-      }
-      sessionStorage.setItem('hub-revisao-' + sessao.user.id, String(nuvem.revisao));
-      revisao = nuvem.revisao;
-      estado('Dados importados. Recarregue a página para usá-los.');
-    } catch (erro) { estado(erro.message); }
+        const inicial = JSON.stringify(capturar()), rev = revisao();
+        await acao(() => {
+          if (inicial !== JSON.stringify(capturar()) || rev !== revisao()) throw Error('Os dados locais mudaram. Revise antes de tentar novamente.');
+        }, rev);
+      } catch (e) { estado(e.message); }
+      finally { ocupado = false; }
+    };
+  }
+  operacao('conta-enviar',async (conferir, rev) => {
+    const [existe] = await api(caminho + '&select=revisao');
+    conferir();
+    if ((existe?.revisao ?? 0) !== rev) throw Error('Conflito de versões. Importe a versão da conta antes de enviar. Nada foi sobrescrito.');
+    const dados = capturar();
+    validar(dados);
+    if (!Object.keys(dados).length) throw Error('Não há dados desta conta para enviar.');
+    if (!confirm('Enviar somente os dados de ' + nome + ' e substituir a versão na nuvem?')) return;
+    const corpo = {dados, revisao:rev+1, alterado_em:new Date().toISOString()};
+    const retorno = await api(existe ? caminho + '&revisao=eq.' + rev : '/rest/v1/hub_dados_privados',
+      existe ? 'PATCH' : 'POST', existe ? corpo : {...corpo,usuario:usuario.id}, {Prefer:'return=representation'});
+    if (retorno?.[0]?.revisao !== rev+1) throw Error('Conflito de versões. Nenhuma versão foi sobrescrita.');
+    if (revisao() === rev) armazenamento.setItem('revisao',String(rev+1));
+    estado('Envio confirmado. Versão ' + (rev+1) + '.');
   });
-
+  operacao('conta-baixar', async conferir => {
+    const [nuvem] = await api(caminho + '&select=revisao,dados');
+    if (!nuvem) throw Error('A conta ainda não possui dados sincronizados.');
+    conferir();
+    substituir(nuvem.dados,nuvem.revisao,'Importar a versão ' + nuvem.revisao + ' de ' + nome + '?');
+  });
+  operacao('conta-restaurar',async () => {
+    const anterior = JSON.parse(armazenamento.getItem('copia'));
+    substituir(anterior.dados,anterior.revisao,'Restaurar a cópia anterior neste navegador?');
+  });
+  operacao('conta-legado',async () => {
+    if (!admin || await api('/rest/v1/rpc/hub_e_administrador','POST',{}) !== true) return;
+    const dados = capturar(localStorage);
+    if (!Object.keys(dados).length) throw Error('Espaço local vazio.');
+    substituir(dados,revisao(),'Copiar o espaço sem conta para ' + nome + ' neste navegador? Faça isso somente se todos os dados forem seus. O original permanece no espaço sem conta. Nenhum envio será feito.');
+  });
   async function listarConfiguracoes() {
     if (!admin) return;
     const caixa = $('admin-fontes');
@@ -268,32 +268,31 @@
       evento.target.reset(); await listarConfiguracoes();
     } catch (erro) { estado(erro.message); }
   });
-  if (configurado) {
-    try { sessao = JSON.parse(sessionStorage.getItem(chaveSessao)); } catch {}
-    const retorno = new URLSearchParams(location.hash.slice(1));
-    if (retorno.get('type') === 'recovery' && retorno.get('access_token')) {
-      const acesso = retorno.get('access_token');
-      history.replaceState(null, '', '#kanban');
-      persistirSessao({ access_token: acesso, refresh_token: retorno.get('refresh_token') });
-      $('configuracoes-hub').showModal();
-      conta.hidden = true;
-      estado('Defina uma nova senha no formulário abaixo.');
-      const form = el('form'), senha = el('input');
-      senha.type = 'password'; senha.minLength = 12; senha.required = true;
-      senha.autocomplete = 'new-password'; senha.setAttribute('aria-label', 'Nova senha');
-      const gravar = el('button', 'Definir nova senha'); gravar.type = 'submit';
-      form.append(senha, gravar); $('conta-estado').after(form);
-      form.addEventListener('submit', async evento => {
-        evento.preventDefault();
-        try { await api('/auth/v1/user', 'PUT', { password: senha.value }); form.remove(); persistirSessao(null); mostrarConta('Senha atualizada. Entre novamente.'); }
-        catch (erro) { estado(erro.message); }
-        finally { senha.value = ''; }
-      });
-    } else if (sessao?.access_token) identificar().then(() => {
-      const salva = sessionStorage.getItem('hub-revisao-' + sessao.user.id);
-      if (salva !== null) revisao = Number(salva);
-      mostrarConta();
-    }).catch(() => { persistirSessao(null); mostrarConta(); });
-    else mostrarConta();
-  } else mostrarConta();
+  mostrarConta();
+  estado(ContaHub.mensagem || (usuario ? 'Sincronização manual. Envie neste dispositivo e importe no outro.'
+    : ContaHub.habilitada ? 'Os dados sem conta ficam neste navegador e são visíveis para quem usar este perfil. Entrar abre um espaço separado.'
+    : 'Para entrar, acesse o Hub publicado.'));
+  if (usuario) {
+    api('/rest/v1/rpc/hub_e_administrador','POST',{}).then(ok => {
+      admin = ok === true; mostrarConta();
+      if (admin && painel.open) return listarConfiguracoes();
+    }).catch(() => { $('admin-estado').textContent = 'Não foi possível validar a administração.'; });
+  }
+  if (ContaHub.recuperacao || ContaHub.mensagem) {
+    contaDetalhes.open = true;
+    painel.showModal();
+  }
+  if (ContaHub.recuperacao) {
+    estado('Defina a nova senha desta conta.');
+    const form = el('form'), senha = el('input');
+    senha.type='password'; senha.minLength=12; senha.required=true; senha.autocomplete='new-password';
+    senha.setAttribute('aria-label','Nova senha');
+    const gravar = el('button','Definir nova senha'); gravar.type='submit';
+    form.append(senha,gravar); $('conta-estado').after(form);
+    form.onsubmit = async e => {
+      e.preventDefault(); gravar.disabled = true;
+      try { await ContaHub.redefinir(senha.value); } catch (erro) { estado(erro.message); }
+      finally { senha.value=''; gravar.disabled=false; }
+    };
+  }
 })();

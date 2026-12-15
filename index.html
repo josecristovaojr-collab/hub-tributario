@@ -4,19 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hub Tributário</title>
-  <script>
-    try { if (localStorage.getItem('hub-tema') === 'claro') document.documentElement.dataset.tema = 'claro'; } catch {}
-  </script>
   <link rel="stylesheet" href="hub.css">
   <script src="data/radar-local.js" defer></script>
   <script src="kanban-modelo.js?v=2" defer></script>
   <script src="data/mercado-local.js" defer></script>
-  <script src="hub.js?v=mercado1" defer></script>
-  <script src="mercado.js" defer></script>
-  <script src="hub-config.js" defer></script>
-  <script src="configuracoes-hub.js" defer></script>
+  <script src="hub-config.js?v=15" defer></script>
+  <script src="conta-hub.js?v=15" defer></script>
 </head>
-<body>
+<body hidden>
   <header class="cabecalho">
     <div class="largura topo">
       <a class="marca" href="#kanban"><span aria-hidden="true">▦</span> Hub Tributário</a>
@@ -231,6 +226,7 @@
       </form>
     </details>
     <details><summary>Conta e sincronização</summary>
+      <strong id="conta-identidade"></strong>
       <p id="conta-estado" role="status"></p>
       <form id="conta-form" hidden>
         <label>E-mail<input name="email" type="email" autocomplete="username" required></label>
@@ -238,7 +234,9 @@
         <button type="submit">Entrar</button><button type="button" id="conta-recuperar">Recuperar acesso</button>
       </form>
       <div id="conta-acoes" hidden><button type="button" id="conta-enviar">Enviar dados locais</button>
-        <button type="button" id="conta-baixar">Importar dados da conta</button><button type="button" id="conta-sair">Sair</button></div>
+        <button type="button" id="conta-baixar">Importar dados da conta</button><button type="button" id="conta-restaurar" hidden>Restaurar cópia</button>
+        <button type="button" id="conta-legado" hidden>Copiar dados do espaço sem conta</button>
+        <button type="button" id="conta-sair">Sair</button></div>
     </details>
     <details><summary>Fontes e atualização</summary><p id="admin-estado"></p>
       <div id="admin-controles" hidden>
