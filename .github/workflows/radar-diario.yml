@@ -24,6 +24,7 @@ on:
           - documentacao
           - cotacoes
           - clima
+          - diagnostico
       dias_inlabs:
         description: Dias por lote do INLabs, de 7 a 21
         type: number
@@ -125,7 +126,7 @@ jobs:
           HUB_MODULO: ${{ inputs.modulo || 'tudo' }}
         run: python3 scripts/atualizar_mercado.py --modo "$HUB_MODULO"
       - name: Publicar atualização no repositório
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && inputs.modulo != 'diagnostico'
         run: |
           if git diff --quiet -- data/radar.json data/radar-local.js data/mercado.json data/mercado-local.js; then
             exit 0
@@ -148,7 +149,7 @@ jobs:
           path: ${{ runner.temp }}/hub-inlabs-hashes.json
           key: inlabs-${{ hashFiles('scripts/coletar_inlabs.py', 'scripts/relevancia_tributaria.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Preparar somente arquivos públicos do Hub
-        if: vars.PUBLICAR_RADAR_PAGES == 'true'
+        if: vars.PUBLICAR_RADAR_PAGES == 'true' && inputs.modulo != 'diagnostico'
         run: |
           mkdir -p site/data
           cp index.html painel.html hub.css hub.js kanban-modelo.js mercado.js hub-config.js configuracoes-hub.js site/
@@ -157,13 +158,13 @@ jobs:
             cp data/mercado.json data/mercado-local.js site/data/
           fi
       - uses: actions/upload-pages-artifact@v4
-        if: vars.PUBLICAR_RADAR_PAGES == 'true'
+        if: vars.PUBLICAR_RADAR_PAGES == 'true' && inputs.modulo != 'diagnostico'
         with:
           path: site
 
   publicar-pages:
     needs: atualizar
-    if: vars.PUBLICAR_RADAR_PAGES == 'true' && github.ref == 'refs/heads/main'
+    if: vars.PUBLICAR_RADAR_PAGES == 'true' && github.ref == 'refs/heads/main' && inputs.modulo != 'diagnostico'
     runs-on: ubuntu-latest
     permissions:
       pages: write

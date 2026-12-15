@@ -18,5 +18,6 @@ No GitHub, abra **Actions → Radar Tributário diário → Run workflow**, sele
 
 A Central consulta o JSON público de cotações do IMEA via Notícias Agrícolas e guarda o histórico disponível no navegador. Previsão e estimativas vêm do Open-Meteo, sob sua modalidade gratuita para uso não comercial. Avisos oficiais têm link para o INMET.
 
-O coletor de instantâneos compartilhados `scripts/atualizar_mercado.py` mantém `data/mercado.json` e `data/mercado-local.js`. A geração e publicação iniciais dependem da confirmação solicitada. Após aprovar e publicar os arquivos, use a variável de repositório `HUB_ATIVAR_MERCADO=true` para que as execuções passem a atualizar o histórico compartilhado.
-A coleta compartilhada roda por padr?o. Para pausar, defina HUB_ATIVAR_MERCADO=false no reposit?rio.
+O coletor scripts/atualizar_mercado.py mantém data/mercado.json e data/mercado-local.js. A coleta compartilhada roda por padrão. Para pausar, defina HUB_ATIVAR_MERCADO=false no repositório.
+
+No Actions, selecione diagnostico para consultar os conectores de notícias sem alterar os dados nem publicar. As categorias de legislação e documentação são reservas para uso futuro. Os conectores atuais atuam nos radares. A ação de exclusão remove apenas a categoria indicada de novas candidatas. A prioridade destaca notícias elegíveis. Nenhuma das ações exclui o histórico.

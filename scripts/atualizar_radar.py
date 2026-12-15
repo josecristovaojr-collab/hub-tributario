@@ -367,9 +367,8 @@ def coletar_noticias_agricolas():
                 "resumo": textwrap.shorten(resumo, width=170, placeholder="…") or "Leia no portal de origem."}
         if momento := hora_publicacao(publicacao):
             item["publicadoEm"] = momento
-        foto = url_imagem(bruto.get("foto"), url)
-        if foto:
-            item["_imagensFeed"] = [foto]
+        fotos = [url_imagem(bruto.get(campo), url) for campo in ("foto", "foto_facebook")]
+        item["_imagensFeed"] = list(dict.fromkeys(foto for foto in fotos if foto))
         yield item
 
 
@@ -561,12 +560,28 @@ def gravar(dados):
         temporario.replace(caminho)
 
 
+def aplicar_diretrizes(item, regras):
+    texto = normalizar(item["titulo"] + " " + item["resumo"])
+    for regra in regras:
+        categoria = regra.get("categoria")
+        termos = regra.get("expressoes")
+        if categoria not in item["radares"] or not isinstance(termos, list):
+            continue
+        if not any(isinstance(t, str) and len(normalizar(t).strip()) >= 5
+                   and normalizar(t).strip() in texto for t in termos):
+            continue
+        if regra.get("acao") == "excluir":
+            item["radares"].remove(categoria)
+        elif "Prioridade editorial" not in item.setdefault("assuntos", []):
+            item["assuntos"].append("Prioridade editorial")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--validar", action="store_true")
     parser.add_argument("--inlabs", type=Path)
     parser.add_argument("--historico-noticias", action="store_true")
-    parser.add_argument("--modo", choices=("tudo", "tributario", "agro", "legislacao", "documentacao"), default="tudo")
+    parser.add_argument("--modo", choices=("tudo", "tributario", "agro", "legislacao", "documentacao", "diagnostico"), default="tudo")
     argumentos = parser.parse_args()
     dados = json.loads(ARQUIVO.read_text(encoding="utf-8"))
     if argumentos.validar:
@@ -577,7 +592,7 @@ def main():
         return
     configuracao = carregar_configuracao()
     modo = argumentos.modo
-    consultar_noticias = modo in {"tudo", "tributario", "agro"}
+    consultar_noticias = modo in {"tudo", "tributario", "agro", "diagnostico"}
     consultar_normas = modo in {"tudo", "legislacao", "documentacao"}
     artigos = []
     limites = {}
@@ -585,6 +600,9 @@ def main():
 
     def fontes_ativas(conjunto):
         for fonte, endereco in conjunto.items():
+            if modo == "diagnostico":
+                yield fonte, endereco
+                continue
             categorias = configuracao.categorias(endereco)
             if categorias is not None:
                 limites[fonte] = categorias
@@ -594,7 +612,9 @@ def main():
 
     for fonte, endereco in fontes_ativas(FONTES if consultar_noticias else {}):
         try:
-            artigos.extend(coletar(fonte, endereco))
+            recebidos = list(coletar(fonte, endereco))
+            artigos.extend(recebidos)
+            print(f"Fonte de notícias {fonte}: {len(recebidos)} item(ns) pertinente(s).")
             sucessos += 1
         except (OSError, ValueError, ET.ParseError) as erro:
             print(f"Falha em {fonte}: {erro}", file=sys.stderr)
@@ -615,6 +635,11 @@ def main():
             sucessos += 1
         except (OSError, ValueError, LookupError) as erro:
             print(f"Falha na página de notícias de {fonte}: {erro}", file=sys.stderr)
+    if modo == "diagnostico":
+        print(f"Diagnóstico em {datetime.now(timezone.utc).isoformat()}: {sucessos}/{1+len(FONTES)+len(PAGINAS_NOTICIAS)} fontes responderam. Sem gravação.")
+        if sucessos < 1 + len(FONTES) + len(PAGINAS_NOTICIAS):
+            print("::warning::Uma ou mais fontes indisponíveis. Consulte os registros acima.")
+        return
     com_imagem = {chave for chave, item in conhecidos.items() if item.get("imagem")}
     candidatos = {
         chave_url(item["url"]): item for item in artigos
@@ -633,15 +658,7 @@ def main():
     for item in artigos:
         if item["fonte"] in limites:
             item["radares"] = [r for r in item["radares"] if r in limites[item["fonte"]]]
-        # Diretrizes priorizam registros pertinentes, sem promover falsos positivos.
-        texto = (item["titulo"] + " " + item["resumo"]).casefold()
-        for d in configuracao.diretrizes:
-            expressoes = d.get("expressoes")
-            if (d.get("categoria") in item["radares"] and isinstance(expressoes, list)
-                    and any(isinstance(e, str) and len(e.strip()) >= 5 and e.casefold().strip() in texto for e in expressoes)):
-                item.setdefault("assuntos", [])
-                if "Prioridade editorial" not in item["assuntos"]:
-                    item["assuntos"].append("Prioridade editorial")
+        aplicar_diretrizes(item, configuracao.diretrizes)
     artigos = [item for item in artigos if item["data"] >= limite_historico and item["radares"]
                and (modo == "tudo" or modo in item["radares"])]
     novas, atualizadas = acrescentar(dados["noticias"], artigos)

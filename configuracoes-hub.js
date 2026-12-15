@@ -196,6 +196,17 @@
           formFonte.elements.nome.focus();
         }));
       }
+      if (x.tipo === 'diretriz') {
+        linha.append(document.createTextNode(' · ' + x.dados.categoria + ' · ' + (x.dados.acao || 'priorizar') + ' · ' + x.dados.expressoes.join(', ')),
+          botao('Usar como nova versão', () => {
+            const c = $('admin-diretriz').elements;
+            c.texto.value = x.dados.texto;
+            c.expressoes.value = x.dados.expressoes.join('\n');
+            c.categoria.value = x.dados.categoria;
+            c.acao.value = x.dados.acao || 'priorizar';
+            c.texto.focus();
+          }));
+      }
       linha.append(botao(x.ativo ? 'Desativar' : 'Ativar', async () => {
         try { await api('/rest/v1/hub_configuracoes?id=eq.' + Number(x.id), 'PATCH', { ativo: !x.ativo }); await listarConfiguracoes(); }
         catch (erro) { estado(erro.message); }
@@ -204,6 +215,13 @@
     }
   }
   const conectores = new Map([
+    ['https://www2.camara.gov.br/agencia-app/agenciaCamaraRSS/ECONOMIA', ['Agência Câmara', 'RSS']],
+    ['https://www12.senado.leg.br/noticias/rss.xml', ['Agência Senado', 'RSS']],
+    ['https://www.contabeis.com.br/rss/noticias/', ['Portal Contábeis', 'RSS']],
+    ['https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS', ['Receita Federal', 'RSS']],
+    ['https://www.jota.info/feed', ['JOTA', 'RSS']],
+    ['https://conjur.com.br/feed/', ['ConJur', 'RSS']],
+    ['https://www.gov.br/fazenda/pt-br/assuntos/noticias', ['Ministério da Fazenda', 'Página pública']],
     ['https://www.noticiasagricolas.com.br/noticias/agronegocio.json', ['Notícias Agrícolas', 'JSON']],
     ['https://www.gov.br/conab/pt-br/assuntos/noticias', ['Conab', 'Página pública']],
     ['https://www.gov.br/agricultura/pt-br/assuntos/noticias', ['MAPA', 'Página pública']],
@@ -237,10 +255,15 @@
     const campos = evento.currentTarget.elements;
     const texto = campos.texto.value.trim();
     const expressoes = campos.expressoes.value.split(/\r?\n/).map(v => v.trim()).filter(Boolean);
-    if (!texto || !expressoes.length) return;
+    if (!texto || !expressoes.length || expressoes.some(t => t.length < 5)) {
+      campos.expressoes.setCustomValidity('Informe expressões com pelo menos cinco caracteres.');
+      campos.expressoes.reportValidity();
+      campos.expressoes.oninput = () => campos.expressoes.setCustomValidity('');
+      return;
+    }
     try {
       await api('/rest/v1/hub_configuracoes', 'POST', {
-        tipo: 'diretriz', ativo: false, dados: { texto, expressoes, categoria: campos.categoria.value }
+        tipo: 'diretriz', ativo: false, dados: { texto, expressoes, categoria: campos.categoria.value, acao: campos.acao.value }
       });
       evento.target.reset(); await listarConfiguracoes();
     } catch (erro) { estado(erro.message); }

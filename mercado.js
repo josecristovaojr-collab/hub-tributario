@@ -91,7 +91,7 @@
   function resumoCotacoes() {
     const caixa = $('cotacoes-resumo');
     caixa.replaceChildren();
-    const itens = acervo.cotacoes.filter(r => (!preferencias.produto || r.produto === preferencias.produto)
+    const itens = acervo.cotacoes.filter(r => preferencias.todas || (!preferencias.produto || r.produto === preferencias.produto)
       && (!preferencias.praca || r.praca === preferencias.praca) && (!preferencias.fonte || r.fonte === preferencias.fonte));
     if (!itens.length) caixa.append(elemento('p', 'Sem cotações para esta seleção.'));
     const vistos = new Set();
@@ -190,18 +190,29 @@
     opcoes('cotacao-praca', distintos(filtrados, 'praca'), null, $('cotacao-praca').value || preferencias.praca);
     renderizarCotacoes();
   }
+  $('cotacao-todas').checked = preferencias.todas ?? !preferencias.produto;
+  preferencias.todas = $('cotacao-todas').checked;
+  $('cotacao-todas').onchange = () => {
+    preferencias.todas = $('cotacao-todas').checked; salvar(); resumoCotacoes();
+  };
+  if (preferencias.periodo) $('cotacao-periodo').value = preferencias.periodo;
   for (const id of ['cotacao-produto', 'cotacao-fonte', 'cotacao-praca', 'cotacao-periodo', 'cotacao-comparacao']) {
     $(id).addEventListener('change', () => {
       preferencias.produto = $('cotacao-produto').value;
       preferencias.fonte = $('cotacao-fonte').value;
       preferencias.praca = $('cotacao-praca').value;
       if (id === 'cotacao-produto' || id === 'cotacao-fonte') preencherCotacoes(); else renderizarCotacoes();
+      preferencias.praca = $('cotacao-praca').value;
+      preferencias.periodo = $('cotacao-periodo').value;
       salvar(); resumoCotacoes();
     });
   }
   $('cotacao-csv').addEventListener('click', () => {
     const campos = ['produto', 'praca', 'municipio', 'regiao', 'referencia', 'preco', 'moeda', 'unidade', 'variacao', 'fonte', 'coletadoEm', 'url'];
-    const aspas = valor => '"' + String(valor ?? '').replaceAll('"', '""') + '"';
+    const aspas = valor => {
+      const prefixo = typeof valor === 'string' && /^\s*[=+@-]/.test(valor) ? "'" : '';
+      return '"' + prefixo + String(valor ?? '').replaceAll('"', '""') + '"';
+    };
     const csv = [campos.join(';'), ...selecionadas.map(r => campos.map(c => aspas(r[c])).join(';'))].join('\r\n');
     const url = URL.createObjectURL(new Blob(['\uFEFF', csv], { type: 'text/csv;charset=utf-8' }));
     const a = elemento('a'); a.href = url; a.download = 'cotacoes-hub-tributario.csv'; a.click();
@@ -210,7 +221,7 @@
   function renderizarClima(previsao) {
     const detalhes = $('clima-detalhes');
     const resumo = $('clima-resumo');
-    resumo.parentElement.hidden = Boolean(preferencias.ocultarClima);
+    resumo.hidden = Boolean(preferencias.ocultarClima);
     const valido = previsao?.dias?.time?.length;
     const aviso = valido ? previsao.municipio + ' · Previsão Open-Meteo · Consulta em ' + horario(previsao.coletadoEm)
       : 'Previsão indisponível. Consulte os avisos oficiais do INMET.';
@@ -233,10 +244,11 @@
     detalhes.append(tabelaClima);
   }
   async function consultarClima(municipio) {
+    consulta?.abort();
+    consulta = null;
     const cache = previsoes.get(municipio) ?? (municipio === 'Cuiabá' ? acervo.clima : null);
     renderizarClima(cache);
     if (cache && Date.now() - Date.parse(cache.coletadoEm) < 30 * 60000) return;
-    consulta?.abort();
     const pedido = new AbortController(); consulta = pedido;
     const [latitude, longitude] = cidades[municipio];
     const url = new URL('https://api.open-meteo.com/v1/forecast');
@@ -256,15 +268,44 @@
     } finally { clearTimeout(limite); }
   }
   opcoes('clima-municipio', Object.keys(cidades), null, preferencias.municipio ?? 'Cuiabá');
+  const acompanhados = new Set((Array.isArray(preferencias.cidades) ? preferencias.cidades : [])
+    .filter(c => Object.hasOwn(cidades, c)));
+  const cidade = $('clima-municipio');
+  preferencias.principal = Object.hasOwn(cidades, preferencias.principal) ? preferencias.principal : cidade.value;
+  function favoritos() {
+    const lista = $('clima-favoritos');
+    lista.replaceChildren();
+    for (const nome of new Set([preferencias.principal, ...acompanhados])) {
+      const b = elemento('button', nome + (nome === preferencias.principal ? ' · principal' : ''));
+      b.type = 'button';
+      b.onclick = () => { cidade.value = nome; cidade.form.requestSubmit(); };
+      lista.append(b);
+    }
+    $('clima-seguir').disabled = cidade.value === preferencias.principal;
+    $('clima-seguir').textContent = acompanhados.has(cidade.value) ? 'Deixar de acompanhar' : 'Acompanhar município';
+    $('clima-principal').disabled = cidade.value === preferencias.principal;
+  }
+  cidade.onchange = favoritos;
+  $('clima-seguir').onclick = () => {
+    if (acompanhados.has(cidade.value)) acompanhados.delete(cidade.value); else acompanhados.add(cidade.value);
+    preferencias.cidades = [...acompanhados]; salvar(); favoritos();
+  };
+  $('clima-principal').onclick = () => {
+    acompanhados.add(preferencias.principal);
+    preferencias.cidades = [...acompanhados];
+    preferencias.principal = cidade.value;
+    cidade.form.requestSubmit();
+  };
+  favoritos();
   $('clima-ocultar').checked = Boolean(preferencias.ocultarClima);
   $('clima-ocultar').addEventListener('change', () => {
     preferencias.ocultarClima = $('clima-ocultar').checked;
-    salvar(); $('clima-resumo').parentElement.hidden = preferencias.ocultarClima;
+    salvar(); $('clima-resumo').hidden = preferencias.ocultarClima;
   });
   $('clima-form').addEventListener('submit', evento => {
     evento.preventDefault();
     preferencias.municipio = $('clima-municipio').value;
-    salvar(); consultarClima(preferencias.municipio);
+    salvar(); favoritos(); consultarClima(preferencias.municipio);
   });
   let carregamento;
   function navegarMercado() {
@@ -274,7 +315,9 @@
         .then(dados => { if (Array.isArray(dados?.cotacoes)) acervo = dados; }).catch(() => {})).then(completarCotacoes);
     carregamento.then(() => {
       resumoCotacoes(); preencherCotacoes();
-      if (location.hash !== '#cotacoes') consultarClima($('clima-municipio').value);
+      if (location.hash === '#agro') cidade.value = preferencias.principal;
+      favoritos();
+      if (location.hash === '#agro' || location.hash === '#clima') consultarClima(cidade.value);
     });
   }
   window.addEventListener('hashchange', navegarMercado);

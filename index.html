@@ -135,6 +135,7 @@
           <label>Comparar com<select id="cotacao-comparacao"></select></label>
           <button type="button" id="cotacao-csv">Exportar CSV</button>
         </div>
+        <label class="marcar"><input id="cotacao-todas" type="checkbox"> Mostrar todos os produtos no resumo do Radar Agro</label>
         <p id="cotacao-status" role="status"></p><div id="cotacao-grafico"></div><div id="cotacao-tabela"></div>
       </section>
       <section id="area-clima" hidden>
@@ -143,6 +144,9 @@
           <button type="submit">Consultar previsão</button>
           <label class="marcar"><input id="clima-ocultar" type="checkbox"> Ocultar resumo no Radar Agro</label>
         </form>
+        <div class="linha"><button type="button" id="clima-seguir">Acompanhar município</button>
+          <button type="button" id="clima-principal">Definir como principal</button></div>
+        <div class="linha" id="clima-favoritos"></div>
         <div id="clima-detalhes" aria-live="polite"></div>
         <p><a href="https://alertas2.inmet.gov.br/" target="_blank" rel="noopener">Avisos oficiais do INMET</a></p>
       </section>
@@ -238,7 +242,7 @@
     </details>
     <details><summary>Fontes e atualização</summary><p id="admin-estado"></p>
       <div id="admin-controles" hidden>
-        <p>Execute e acompanhe a atualização manual na interface autenticada do GitHub Actions.</p>
+        <p>No GitHub Actions, escolha o módulo desejado ou use diagnostico para testar os conectores sem alterar o acervo. Veja data, contagens e falhas na etapa de atualização de notícias.</p>
         <a href="https://github.com/josecristovaojr-collab/hub-tributario/actions/workflows/radar-diario.yml" target="_blank" rel="noopener">Abrir execuções e Run workflow</a>
         <div id="admin-fontes"></div>
         <form id="admin-fonte">
@@ -254,7 +258,8 @@
           <button type="submit">Salvar configuração da fonte</button>
         </form>
         <form id="admin-diretriz"><label>Diretriz de pesquisa<textarea name="texto" rows="2" required></textarea></label>
-          <label>Expressões explícitas, uma por linha<textarea name="expressoes" rows="2" required></textarea></label>
+          <label>Expressões confirmadas, uma por linha, com ao menos 5 caracteres<textarea name="expressoes" rows="2" required></textarea></label>
+          <label>Ação sobre notícias elegíveis<select name="acao"><option value="priorizar">Destacar</option><option value="excluir">Excluir da entrada na categoria</option></select></label>
           <label>Categoria<select name="categoria"><option value="tributario">Radar Tributário</option><option value="agro">Radar Agro</option></select></label>
           <button type="submit">Salvar versão da diretriz</button></form>
       </div>

@@ -1,6 +1,16 @@
 # Planejamento do Hub Tributário
 
-## Consolidação de 14/12/2026
+## Retomada de 14/12/2026
+
+Prioridade vigente. Preservar a biblioteca publicada e os coletores existentes. Ficam para depois a classificação seletiva, novos filtros, biblioteca inteligente, pesquisa de normas oficiais com confirmação, seleções pessoais, promoção administrativa e vínculos temáticos por sinônimos e metadados. Protótipo preservado na cópia de restauração local.
+
+Conciliação com 3242fca. Conferidos os campos, referências e listas de todos os registros locais. O acervo remoto contém os dados anteriores e foi mantido sem reenvio. JSON e cópia JavaScript equivalentes. Primeira coleta com 31 cotações em quatro produtos e previsão de Cuiabá.
+
+Entrega 3f477cd publicada pelo Actions 49448304996. Edge público em 1280 e 390 px confirmou preços, clima e download CSV. Em perfil local temporário passaram arraste, movimento em tela estreita, status, prazo, urgência, foco, adição, troca e remoção de etiquetas em lote, exclusão, desfazer, restauração e envio persistente das três origens. Relato local criado em teste.
+
+Segunda entrega. Municípios acompanhados, principal e preferências do resumo configuráveis. Diagnóstico dos 12 conectores via Actions, sem gravar acervo. Ações editoriais por expressão confirmada e categoria. Configuração global exige Supabase e testes de isolamento em duas contas. A próxima coleta real deverá confirmar as fontes individualmente. Gráficos exigem pelo menos duas datas de fechamento. Instruções anteriores sobre a primeira gravação de mercado estão superadas.
+
+## Registro anterior de 14/12/2026, substituído pela retomada
 
 - O escopo atual da biblioteca é Reforma Tributária do Consumo, legislação nacional fundamental seletiva e legislação mato-grossense. A primeira aba é Reforma Tributária, com inclusão por vínculo normativo e exclusão visual de atos alheios. Nacional inclui os documentos da reforma e os fundamentos nacionais. Mato-Grossense preserva as faixas e subfaixas estaduais. As alterações, referências e versões são preservadas no acervo restaurável. A coleta futura do INLabs aplica um recorte nacional mais estrito. Nenhuma repetição dos 120 dias foi iniciada.
 - A Central de Cotações e a previsão integram o Radar Agro. A API pública do Notícias Agrícolas forneceu soja, milho, boi gordo e algodão do IMEA. O painel separa fechamento e data de coleta, permite comparação somente entre praças da mesma série e disponibiliza CSV. A previsão de Cuiabá respondeu com sete dias no Open-Meteo. O acesso ao endpoint de previsão do INMET falhou. O portal oficial de avisos continua acessível por link.
