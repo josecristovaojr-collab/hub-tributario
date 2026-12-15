@@ -18,6 +18,8 @@ from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 from atualizar_legislacao import acrescentar_normas, atualizar_projetos, confirmar_pendentes, integrar_publicacoes_dou, listar_normas
 from classificar_noticias import classificar_noticia
+from configuracao_coletores import carregar as carregar_configuracao
+from relevancia_tributaria import normalizar
 
 ARQUIVO = Path(__file__).resolve().parents[1] / "data" / "radar.json"
 FONTES = {
@@ -42,6 +44,7 @@ PAGINAS_NOTICIAS = {
     "MAPA": "https://www.gov.br/agricultura/pt-br/assuntos/noticias",
 }
 PAGINACAO_AGRO = {"Conab": 20, "MAPA": 30}
+NOTICIAS_AGRICOLAS = "https://www.noticiasagricolas.com.br/noticias/agronegocio.json"
 
 
 class TextoHTML(HTMLParser):
@@ -345,6 +348,31 @@ def coletar(fonte, endereco):
     return list(ler_feed(xml, fonte, endereco_final))
 
 
+def coletar_noticias_agricolas():
+    requisicao = Request(NOTICIAS_AGRICOLAS, headers={"User-Agent": "HubTributario/1.0"})
+    with urlopen(requisicao, timeout=15) as resposta:
+        lista = json.loads(resposta.read(LIMITE_FEED))["noticias"]
+    for bruto in lista[:50]:
+        titulo = texto_limpo(bruto.get("assunto"))
+        resumo = texto_limpo(bruto.get("lead") or bruto.get("materia"))
+        classe = classificar_noticia(titulo, resumo)
+        url = bruto.get("link", "")
+        partes = urlsplit(url)
+        publicacao = bruto.get("data", "")
+        data = dia_publicacao(publicacao)
+        if not titulo or not data or not classe["radares"] or partes.scheme != "https" or partes.hostname != "www.noticiasagricolas.com.br":
+            continue
+        item = {"id": id_noticia("Notícias Agrícolas", repr(chave_url(url))), "data": data,
+                "fonte": "Notícias Agrícolas", "titulo": titulo, "url": url, **classe,
+                "resumo": textwrap.shorten(resumo, width=170, placeholder="…") or "Leia no portal de origem."}
+        if momento := hora_publicacao(publicacao):
+            item["publicadoEm"] = momento
+        foto = url_imagem(bruto.get("foto"), url)
+        if foto:
+            item["_imagensFeed"] = [foto]
+        yield item
+
+
 def id_noticia(fonte, identificador):
     return hashlib.sha256((fonte + "\n" + identificador).encode()).hexdigest()[:24]
 
@@ -538,6 +566,7 @@ def main():
     parser.add_argument("--validar", action="store_true")
     parser.add_argument("--inlabs", type=Path)
     parser.add_argument("--historico-noticias", action="store_true")
+    parser.add_argument("--modo", choices=("tudo", "tributario", "agro", "legislacao", "documentacao"), default="tudo")
     argumentos = parser.parse_args()
     dados = json.loads(ARQUIVO.read_text(encoding="utf-8"))
     if argumentos.validar:
@@ -546,16 +575,39 @@ def main():
         if json.loads(local) != dados:
             sys.exit("A cópia local do Radar difere do histórico.")
         return
+    configuracao = carregar_configuracao()
+    modo = argumentos.modo
+    consultar_noticias = modo in {"tudo", "tributario", "agro"}
+    consultar_normas = modo in {"tudo", "legislacao", "documentacao"}
     artigos = []
+    limites = {}
     sucessos = 0
-    for fonte, endereco in FONTES.items():
+
+    def fontes_ativas(conjunto):
+        for fonte, endereco in conjunto.items():
+            categorias = configuracao.categorias(endereco)
+            if categorias is not None:
+                limites[fonte] = categorias
+                if not set(categorias) & ({"agro", "tributario"} if modo == "tudo" else {modo}):
+                    continue
+            yield fonte, endereco
+
+    for fonte, endereco in fontes_ativas(FONTES if consultar_noticias else {}):
         try:
             artigos.extend(coletar(fonte, endereco))
             sucessos += 1
         except (OSError, ValueError, ET.ParseError) as erro:
             print(f"Falha em {fonte}: {erro}", file=sys.stderr)
+    if list(fontes_ativas({"Notícias Agrícolas": NOTICIAS_AGRICOLAS} if consultar_noticias else {})):
+        try:
+            recebido = list(coletar_noticias_agricolas())
+            artigos.extend(recebido)
+            sucessos += 1
+            print(f"Fonte Notícias Agrícolas: {len(recebido)} item(ns) pertinente(s).")
+        except (OSError, ValueError, KeyError, TypeError, AttributeError) as erro:
+            print(f"Falha em Notícias Agrícolas: {erro}", file=sys.stderr)
     conhecidos = {chave_url(item["url"]): item for grupo in dados["noticias"].values() for item in grupo}
-    for fonte, endereco in PAGINAS_NOTICIAS.items():
+    for fonte, endereco in fontes_ativas(PAGINAS_NOTICIAS if consultar_noticias else {}):
         try:
             recebidos = coletar_pagina(fonte, endereco, conhecidos, paginas=8 if argumentos.historico_noticias else 1)
             artigos.extend(recebidos)
@@ -578,10 +630,26 @@ def main():
             if "radares" not in registro:
                 registro.update(classificar_noticia(registro["titulo"], registro["resumo"]))
     limite_historico = (datetime.now(timezone.utc).date() - timedelta(days=59)).isoformat()
-    artigos = [item for item in artigos if item["data"] >= limite_historico]
+    for item in artigos:
+        if item["fonte"] in limites:
+            item["radares"] = [r for r in item["radares"] if r in limites[item["fonte"]]]
+        # Diretrizes priorizam registros pertinentes, sem promover falsos positivos.
+        texto = (item["titulo"] + " " + item["resumo"]).casefold()
+        for d in configuracao.diretrizes:
+            expressoes = d.get("expressoes")
+            if (d.get("categoria") in item["radares"] and isinstance(expressoes, list)
+                    and any(isinstance(e, str) and len(e.strip()) >= 5 and e.casefold().strip() in texto for e in expressoes)):
+                item.setdefault("assuntos", [])
+                if "Prioridade editorial" not in item["assuntos"]:
+                    item["assuntos"].append("Prioridade editorial")
+    artigos = [item for item in artigos if item["data"] >= limite_historico and item["radares"]
+               and (modo == "tudo" or modo in item["radares"])]
     novas, atualizadas = acrescentar(dados["noticias"], artigos)
-    normas = acrescentar_normas(dados["normas"], listar_normas(datetime.now(timezone.utc).year))
-    if argumentos.inlabs:
+    candidatas = listar_normas(datetime.now(timezone.utc).year) if consultar_normas else ()
+    if modo == "documentacao":
+        candidatas = (n for n in candidatas if n.get("versoes") or n.get("tipo") in {"Ato Técnico Conjunto", "Nota Técnica", "Informe Técnico"})
+    normas = acrescentar_normas(dados["normas"], candidatas)
+    if argumentos.inlabs and modo in {"tudo", "legislacao"}:
         try:
             publicacoes = json.loads(argumentos.inlabs.read_text(encoding="utf-8"))
         except (OSError, ValueError):
@@ -590,15 +658,15 @@ def main():
             resumo = integrar_publicacoes_dou(dados["normas"], publicacoes)
             normas += resumo["novos"] + resumo["atualizados"]
             print("INLabs incorporação: " + json.dumps(resumo, ensure_ascii=False, sort_keys=True))
-    projetos = atualizar_projetos(dados["projetos"]) + confirmar_pendentes(dados)
+    projetos = atualizar_projetos(dados["projetos"]) + confirmar_pendentes(dados) if modo in {"tudo", "legislacao"} else 0
     if sucessos or normas or projetos:
         dados["atualizadoEm"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         dados["noticias"] = dict(sorted(dados["noticias"].items(), reverse=True))
         gravar(dados)
-    else:
+    elif consultar_noticias:
         sys.exit("Nenhuma atualização bem-sucedida. O acervo foi preservado.")
     print(f"{novas} notícia(s), {atualizadas} notícia(s) enriquecida(s), {normas} norma(s), "
-          f"{projetos} projeto(s) atualizado(s). Fontes de notícias consultadas: {sucessos}/{len(FONTES) + len(PAGINAS_NOTICIAS)}.")
+          f"{projetos} projeto(s) atualizado(s). Fontes de notícias consultadas: {sucessos}/{1 + len(FONTES) + len(PAGINAS_NOTICIAS)}.")
 
 
 if __name__ == "__main__":

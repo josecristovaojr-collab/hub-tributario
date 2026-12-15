@@ -10,7 +10,11 @@
   <link rel="stylesheet" href="hub.css">
   <script src="data/radar-local.js" defer></script>
   <script src="kanban-modelo.js?v=2" defer></script>
-  <script src="hub.js?v=kanban2" defer></script>
+  <script src="data/mercado-local.js" defer></script>
+  <script src="hub.js?v=mercado1" defer></script>
+  <script src="mercado.js" defer></script>
+  <script src="hub-config.js" defer></script>
+  <script src="configuracoes-hub.js" defer></script>
 </head>
 <body>
   <header class="cabecalho">
@@ -19,10 +23,12 @@
       <nav class="navegacao" aria-label="Menu principal">
         <a href="#kanban" data-area="kanban">Kanban</a>
         <a href="#noticias" data-area="radar">Radar Tributário</a>
+        <a href="#reforma" data-area="legislacao">Legislação Tributária</a>
         <a href="#agro" data-area="agro">Radar Agro</a>
       </nav>
       <div class="relogio"><time id="hora" aria-label="Hora local"></time><span id="data-atual"></span></div>
       <button type="button" id="tema"></button>
+      <button type="button" id="configurar-hub" aria-label="Configurações do Hub" title="Configurações do Hub">⚙</button>
     </div>
   </header>
   <main class="largura">
@@ -87,6 +93,10 @@
         <a href="#reforma">Legislação Tributária</a>
       </nav>
       <div id="noticias" hidden>
+        <div id="indicadores-agro" hidden>
+          <details open><summary>Cotações</summary><div id="cotacoes-resumo"></div><a href="#cotacoes">Central de Cotações</a></details>
+          <details open><summary>Clima</summary><div id="clima-resumo"></div><a href="#clima">Previsão e municípios</a></details>
+        </div>
         <div class="barra busca-noticias">
           <label class="busca-com-icone">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg>
@@ -115,6 +125,27 @@
         <div id="lista-noticias" class="noticias"></div>
         <button id="mais-noticias" class="mais-noticias" type="button" hidden>Carregar mais</button>
       </div>
+      <section id="area-cotacoes" hidden>
+        <a href="#agro">Voltar ao Radar Agro</a>
+        <div class="barra linha mercado-filtros">
+          <label>Produto<select id="cotacao-produto"></select></label>
+          <label>Praça<select id="cotacao-praca"></select></label>
+          <label>Fonte<select id="cotacao-fonte"></select></label>
+          <label>Período<select id="cotacao-periodo"><option value="7">7 dias</option><option value="30" selected>30 dias</option><option value="90">90 dias</option><option value="365">1 ano</option><option value="0">Histórico completo</option></select></label>
+          <label>Comparar com<select id="cotacao-comparacao"></select></label>
+          <button type="button" id="cotacao-csv">Exportar CSV</button>
+        </div>
+        <p id="cotacao-status" role="status"></p><div id="cotacao-grafico"></div><div id="cotacao-tabela"></div>
+      </section>
+      <section id="area-clima" hidden>
+        <a href="#agro">Voltar ao Radar Agro</a>
+        <form id="clima-form" class="barra linha"><label>Município<select id="clima-municipio"></select></label>
+          <button type="submit">Consultar previsão</button>
+          <label class="marcar"><input id="clima-ocultar" type="checkbox"> Ocultar resumo no Radar Agro</label>
+        </form>
+        <div id="clima-detalhes" aria-live="polite"></div>
+        <p><a href="https://alertas2.inmet.gov.br/" target="_blank" rel="noopener">Avisos oficiais do INMET</a></p>
+      </section>
       <div id="reforma" hidden>
         <div id="ambitos-legislacao" class="linha filtros chips" role="group" aria-label="Âmbito da legislação">
           <button type="button" data-ambito="nacional" aria-pressed="true">Nacional</button>
@@ -178,5 +209,57 @@
     </form>
   </dialog>
   <dialog id="gerencia-kanban" aria-labelledby="titulo-gerencia"><h2 id="titulo-gerencia"></h2><div id="conteudo-gerencia"></div><form method="dialog"><button>Fechar</button></form></dialog>
+  <dialog id="configuracoes-hub" aria-labelledby="titulo-configuracoes">
+    <h2 id="titulo-configuracoes">Configurações do Hub</h2>
+    <details open><summary>Problemas e sugestões</summary>
+      <label>Pesquisar relatos<input id="relato-pesquisa" type="search"></label>
+      <label>Filtrar status<select id="relato-filtro"><option value="">Todos</option></select></label>
+      <div id="relatos-lista"></div>
+      <form id="relato-form">
+        <label>Título<input name="titulo" required maxlength="160"></label>
+        <label>Descrição<textarea name="descricao" rows="3" required></textarea></label>
+        <div class="campos"><label>Tipo<select name="tipo"><option>Problema</option><option>Sugestão</option></select></label>
+          <label>Módulo<select name="modulo"><option>Kanban</option><option>Radar Tributário</option><option>Radar Agro</option><option>Legislação Tributária</option><option>Cotações</option><option>Clima</option><option>Hub</option></select></label>
+          <label>Status<select name="status"></select></label></div>
+        <label>Observações<textarea name="observacoes" rows="2"></textarea></label>
+        <label>Informações técnicas opcionais<textarea name="tecnica" rows="2"></textarea></label>
+        <div class="linha"><button class="primario" type="submit">Salvar relato local</button><button type="button" id="relato-novo">Novo relato</button></div>
+      </form>
+    </details>
+    <details><summary>Conta e sincronização</summary>
+      <p id="conta-estado" role="status"></p>
+      <form id="conta-form" hidden>
+        <label>E-mail<input name="email" type="email" autocomplete="username" required></label>
+        <label>Senha<input name="senha" type="password" autocomplete="current-password" required></label>
+        <button type="submit">Entrar</button><button type="button" id="conta-recuperar">Recuperar acesso</button>
+      </form>
+      <div id="conta-acoes" hidden><button type="button" id="conta-enviar">Enviar dados locais</button>
+        <button type="button" id="conta-baixar">Importar dados da conta</button><button type="button" id="conta-sair">Sair</button></div>
+    </details>
+    <details><summary>Fontes e atualização</summary><p id="admin-estado"></p>
+      <div id="admin-controles" hidden>
+        <p>Execute e acompanhe a atualização manual na interface autenticada do GitHub Actions.</p>
+        <a href="https://github.com/josecristovaojr-collab/hub-tributario/actions/workflows/radar-diario.yml" target="_blank" rel="noopener">Abrir execuções e Run workflow</a>
+        <div id="admin-fontes"></div>
+        <form id="admin-fonte">
+          <label>Conector de notícias<select name="url" required></select></label>
+          <label>Nome de exibição<input name="nome" maxlength="90" required></label>
+          <fieldset><legend>Categorias</legend>
+            <label class="marcar"><input type="checkbox" name="categoria" value="tributario" checked> Radar Tributário</label>
+            <label class="marcar"><input type="checkbox" name="categoria" value="agro" checked> Radar Agro</label>
+            <label class="marcar"><input type="checkbox" name="categoria" value="legislacao" checked> Legislação</label>
+            <label class="marcar"><input type="checkbox" name="categoria" value="documentacao" checked> Documentação técnica</label>
+          </fieldset>
+          <label class="marcar"><input type="checkbox" name="habilitada" checked> Habilitada</label>
+          <button type="submit">Salvar configuração da fonte</button>
+        </form>
+        <form id="admin-diretriz"><label>Diretriz de pesquisa<textarea name="texto" rows="2" required></textarea></label>
+          <label>Expressões explícitas, uma por linha<textarea name="expressoes" rows="2" required></textarea></label>
+          <label>Categoria<select name="categoria"><option value="tributario">Radar Tributário</option><option value="agro">Radar Agro</option></select></label>
+          <button type="submit">Salvar versão da diretriz</button></form>
+      </div>
+    </details>
+    <form method="dialog"><button>Fechar</button></form>
+  </dialog>
 </body>
 </html>

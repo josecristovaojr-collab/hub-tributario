@@ -1541,27 +1541,34 @@ buscar('#buscar-normas').addEventListener('input', () => { if (dadosRadar) rende
 
 function navegar() {
   const rota = location.hash.slice(1);
-  const agro = rota === 'agro';
+  const mercado = rota === 'cotacoes' || rota === 'clima';
+  const agro = rota === 'agro' || mercado;
   const radar = rota === 'noticias' || rota === 'reforma' || agro;
   radarAtivo = agro ? 'agro' : 'tributario';
   buscar('#area-kanban').hidden = radar;
   buscar('#area-radar').hidden = !radar;
-  buscar('#noticias').hidden = rota !== 'noticias' && !agro;
+  buscar('#noticias').hidden = rota !== 'noticias' && rota !== 'agro';
   buscar('#reforma').hidden = rota !== 'reforma';
   buscar('#abas-radar').hidden = agro;
-  buscar('#titulo-radar').textContent = agro ? 'Radar Agro' : 'Radar Tributário';
+  buscar('#indicadores-agro').hidden = rota !== 'agro';
+  buscar('#area-cotacoes').hidden = rota !== 'cotacoes';
+  buscar('#area-clima').hidden = rota !== 'clima';
+  buscar('#noticias').classList.toggle('noticias-agro', rota === 'agro');
+  buscar('#titulo-radar').textContent = rota === 'cotacoes' ? 'Central de Cotações'
+    : rota === 'clima' ? 'Clima e previsões' : agro ? 'Radar Agro' : 'Radar Tributário';
   document.querySelectorAll('.navegacao a, .abas a').forEach(link => {
     const atual = link.dataset.area
-      ? link.dataset.area === (agro ? 'agro' : radar ? 'radar' : 'kanban')
+      ? link.dataset.area === (agro ? 'agro' : rota === 'reforma' ? 'legislacao' : radar ? 'radar' : 'kanban')
       : link.hash === '#' + rota;
     if (atual) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
-  if (radar) {
+  if (radar && !mercado) {
     pedidoRadar ??= carregarRadar();
     if (dadosRadar) {
       montarOpcoesNoticias();
       reiniciarNoticias();
+      if (rota === 'reforma') renderizarNormas();
     }
   }
 }

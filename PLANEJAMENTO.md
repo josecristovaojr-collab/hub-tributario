@@ -1,5 +1,13 @@
 # Planejamento do Hub Tributário
 
+## Consolidação de 14/12/2026
+
+- O escopo atual da biblioteca é Reforma Tributária do Consumo, legislação nacional fundamental seletiva e legislação mato-grossense. A primeira aba é Reforma Tributária, com inclusão por vínculo normativo e exclusão visual de atos alheios. Nacional inclui os documentos da reforma e os fundamentos nacionais. Mato-Grossense preserva as faixas e subfaixas estaduais. As alterações, referências e versões são preservadas no acervo restaurável. A coleta futura do INLabs aplica um recorte nacional mais estrito. Nenhuma repetição dos 120 dias foi iniciada.
+- A Central de Cotações e a previsão integram o Radar Agro. A API pública do Notícias Agrícolas forneceu soja, milho, boi gordo e algodão do IMEA. O painel separa fechamento e data de coleta, permite comparação somente entre praças da mesma série e disponibiliza CSV. A previsão de Cuiabá respondeu com sete dias no Open-Meteo. O acesso ao endpoint de previsão do INMET falhou. O portal oficial de avisos continua acessível por link.
+- A primeira gravação do histórico compartilhado de mercado foi bloqueada pela revisão automática e aguarda confirmação. A consulta direta e o histórico local do navegador foram verificados. A automação de histórico público fica desativada até aprovação.
+- A engrenagem oferece relatos locais com edição, pesquisa, status e cópia. O Supabase tem configuração inicial, regras RLS, sincronização manual com revisão e formulários preparados. A administração depende de projeto Supabase, usuário proprietário e validação de isolamento com duas contas. Após configuração, os conectores de notícias aprovados recebem versões de fonte e as diretrizes explicitamente parametrizadas marcam prioridade editorial sem contornar o filtro. Cadastro e diagnóstico unificados das demais fontes ainda requerem ampliação.
+- O Actions mantém 05h30, 12h15 e 18h00 em Cuiabá. A atualização manual oficial está preparada por módulo. Permanecem as lacunas históricas registradas, a implantação efetiva da conta, o histórico público de preços, a ampliação de fontes e a cobertura de testes de todos os comandos do Kanban e dos estados compartilhados dos radares.
+
 ## Ordem atual de desenvolvimento
 
 ### Pendências dos módulos mantidas durante o Kanban
@@ -24,6 +32,8 @@ As especificações e os registros históricos abaixo permanecem como referênci
 O quadro mantém cinco colunas e permite edição rápida, etiquetas múltiplas, Foco de Hoje, prazos por Cuiabá, checklist, referências, histórico, operações coletivas e lixeira com desfazer. A colagem usa regras locais e exige prévia editável antes de salvar. Os radares e a biblioteca encaminham referências ao editor com aviso de provável duplicidade.
 
 A migração usa o armazenamento do próprio navegador e mantém as chaves legadas e uma cópia local. A gravação é feita em um único documento e interrompida se outra guia tiver alterado essa versão. O teste em localhost migrou uma tarefa fictícia, preservou etiqueta e prazo após movimentação e salvou uma subtarefa. Em outro endereço local isolado, foram testados prévia, importação, persistência, seleção coletiva, exclusão recuperável, desfazer e tela cheia.
+
+O GitHub Pages publicou o Kanban no commit `35ecb4b`. Os testes de coleta e do modelo do Kanban passaram no Actions. Os arquivos públicos conferiram com os locais, e o JSON de notícias e legislação foi idêntico ao anterior à publicação. No Edge, foram conferidos o Kanban público em janela privada, os temas claro e escuro, os filtros combinados com pesquisa por subtarefa, a largura de 400 px e a abertura do editor a partir do Radar Agro com o link original. A verificação individual de todos os comandos de edição coletiva, do arraste por mouse e da integração de cada origem continua pendente. [Implantação](https://github.com/josecristovaojr-collab/hub-tributario/actions/runs/49207658793)
 
 ## Situação da implementação
 

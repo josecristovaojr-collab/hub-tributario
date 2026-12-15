@@ -12,6 +12,18 @@ on:
     branches: [main]
   workflow_dispatch:
     inputs:
+      modulo:
+        description: Módulo para atualizar
+        type: choice
+        default: tudo
+        options:
+          - tudo
+          - tributario
+          - agro
+          - legislacao
+          - documentacao
+          - cotacoes
+          - clima
       dias_inlabs:
         description: Dias por lote do INLabs, de 7 a 21
         type: number
@@ -58,7 +70,7 @@ jobs:
       - name: Testar migração, prazos e colagem do Kanban
         run: node scripts/test_kanban.cjs
       - name: Restaurar impressões dos ZIPs já processados
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && (inputs.modulo == '' || inputs.modulo == 'tudo' || inputs.modulo == 'legislacao')
         uses: actions/cache/restore@v4
         with:
           path: ${{ runner.temp }}/hub-inlabs-hashes.json
@@ -66,7 +78,7 @@ jobs:
           restore-keys: inlabs-${{ hashFiles('scripts/coletar_inlabs.py', 'scripts/relevancia_tributaria.py') }}-
       - name: Consultar e interpretar edições do INLabs
         id: inlabs
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && (inputs.modulo == '' || inputs.modulo == 'tudo' || inputs.modulo == 'legislacao')
         continue-on-error: true
         env:
           INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
@@ -92,26 +104,38 @@ jobs:
             echo "hashes=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Atualizar notícias, legislação e proposições
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && inputs.modulo != 'cotacoes' && inputs.modulo != 'clima'
         env:
           HUB_HISTORICO_NOTICIAS: ${{ inputs.historico_noticias }}
+          HUB_MODULO: ${{ inputs.modulo || 'tudo' }}
+          HUB_SUPABASE_URL: ${{ vars.HUB_SUPABASE_URL }}
+          HUB_SUPABASE_PUBLISHABLE_KEY: ${{ vars.HUB_SUPABASE_PUBLISHABLE_KEY }}
         run: |
           argumentos=()
           if [[ "$HUB_HISTORICO_NOTICIAS" == true ]]; then
             argumentos+=(--historico-noticias)
           fi
-          python3 scripts/atualizar_radar.py --inlabs "$RUNNER_TEMP/hub-inlabs-registros.json" "${argumentos[@]}"
+          python3 scripts/atualizar_radar.py --modo "$HUB_MODULO" --inlabs "$RUNNER_TEMP/hub-inlabs-registros.json" "${argumentos[@]}"
       - name: Validar o acervo e a cópia local
         run: python3 scripts/atualizar_radar.py --validar
+      - name: Atualizar cotações e previsão de Cuiabá
+        if: github.event_name != 'push' && (inputs.modulo == '' || inputs.modulo == 'tudo' || inputs.modulo == 'cotacoes' || inputs.modulo == 'clima') && vars.HUB_ATIVAR_MERCADO != 'false'
+        continue-on-error: true
+        env:
+          HUB_MODULO: ${{ inputs.modulo || 'tudo' }}
+        run: python3 scripts/atualizar_mercado.py --modo "$HUB_MODULO"
       - name: Publicar atualização no repositório
         if: github.event_name != 'push'
         run: |
-          if git diff --quiet -- data/radar.json data/radar-local.js; then
+          if git diff --quiet -- data/radar.json data/radar-local.js data/mercado.json data/mercado-local.js; then
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- data/radar.json data/radar-local.js
+          if test -f data/mercado.json && test -f data/mercado-local.js; then
+            git add -- data/mercado.json data/mercado-local.js
+          fi
           git commit -m "Atualiza histórico do Radar Tributário"
           git pull --rebase
           python3 scripts/atualizar_radar.py --validar
@@ -127,8 +151,11 @@ jobs:
         if: vars.PUBLICAR_RADAR_PAGES == 'true'
         run: |
           mkdir -p site/data
-          cp index.html painel.html hub.css hub.js kanban-modelo.js site/
+          cp index.html painel.html hub.css hub.js kanban-modelo.js mercado.js hub-config.js configuracoes-hub.js site/
           cp data/radar.json data/radar-local.js site/data/
+          if test -f data/mercado.json && test -f data/mercado-local.js; then
+            cp data/mercado.json data/mercado-local.js site/data/
+          fi
       - uses: actions/upload-pages-artifact@v4
         if: vars.PUBLICAR_RADAR_PAGES == 'true'
         with:

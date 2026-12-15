@@ -62,6 +62,24 @@ button:hover:not(:disabled), .navegacao a:hover, .abas a:hover { box-shadow: ins
 #tema { background: #0f3425; color: white; border-color: #81b799; }
 .primario, button[aria-pressed=true], .abas a[aria-current=page] { color: var(--sobre-acao); background: var(--acao); border-color: var(--acao); }
 #quadro { display: grid; grid-template-columns: repeat(5, minmax(205px, 1fr)); gap: 12px; overflow-x: auto; padding: 4px 4px 14px; margin-inline: -4px; align-items: start; }
+#configuracoes-hub { width: min(800px, 94vw); }
+#configuracoes-hub details { margin-block: 12px; padding: 10px; border: 1px solid var(--linha); border-radius: 8px; }
+#configuracoes-hub form > label { margin-block: 6px; }
+#relatos-lista article { margin-block: 8px; border-bottom: 1px solid var(--linha); padding-block: 6px; }
+.noticias-agro:not([hidden]) { display: grid; grid-template-columns: minmax(0, 3fr) minmax(205px, 1fr); column-gap: 16px; }
+.noticias-agro > :not(#indicadores-agro) { grid-column: 1; min-width: 0; }
+#indicadores-agro { grid-column: 2; grid-row: 1 / span 6; min-width: 0; }
+#indicadores-agro details { border: 1px solid var(--linha); background: var(--cartao); padding: 10px; border-radius: 10px; margin-bottom: 10px; }
+#indicadores-agro p { margin-block: 8px; font-size: .88rem; }
+.mercado-filtros { margin-block: 10px; }
+#cotacao-tabela, #clima-detalhes { overflow-x: auto; }
+#cotacao-tabela table, #clima-detalhes table { width: 100%; border-collapse: collapse; }
+#cotacao-tabela td, #cotacao-tabela th, #clima-detalhes td, #clima-detalhes th { text-align: left; padding: 8px; border-bottom: 1px solid var(--linha); }
+#cotacao-grafico canvas { max-width: 100%; height: auto; }
+@media(max-width: 850px) {
+  .noticias-agro:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
+  #indicadores-agro { grid-column: 1; grid-row: auto; }
+}
 .ferramentas-kanban, #acoes-selecao { margin-block: 8px; }
 .etiqueta, .opcao-etiqueta { border-inline-start: 3px solid var(--cor-etiqueta); }
 .opcao-etiqueta { display: inline-flex; align-items: center; gap: 5px; padding-inline: 6px; }
