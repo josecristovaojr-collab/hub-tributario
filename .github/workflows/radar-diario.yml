@@ -109,8 +109,8 @@ jobs:
         env:
           HUB_HISTORICO_NOTICIAS: ${{ inputs.historico_noticias }}
           HUB_MODULO: ${{ inputs.modulo || 'tudo' }}
-          HUB_SUPABASE_URL: ${{ vars.HUB_SUPABASE_URL }}
-          HUB_SUPABASE_PUBLISHABLE_KEY: ${{ vars.HUB_SUPABASE_PUBLISHABLE_KEY }}
+          HUB_SUPABASE_URL: ${{ vars.HUB_SUPABASE_URL || 'https://grsmudtltnwykofdrhbv.supabase.co' }}
+          HUB_SUPABASE_PUBLISHABLE_KEY: ${{ vars.HUB_SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_CMzAw0PyxbSggSCys1I5BA_ZlinVQAp' }}
         run: |
           argumentos=()
           if [[ "$HUB_HISTORICO_NOTICIAS" == true ]]; then
@@ -152,7 +152,7 @@ jobs:
         if: vars.PUBLICAR_RADAR_PAGES == 'true' && inputs.modulo != 'diagnostico'
         run: |
           mkdir -p site/data
-          cp index.html painel.html hub.css hub.js kanban-modelo.js mercado.js hub-config.js configuracoes-hub.js site/
+          cp index.html painel.html hub.css hub.js kanban-modelo.js mercado.js hub-config.js conta-hub.js configuracoes-hub.js site/
           cp data/radar.json data/radar-local.js site/data/
           if test -f data/mercado.json && test -f data/mercado-local.js; then
             cp data/mercado.json data/mercado-local.js site/data/
