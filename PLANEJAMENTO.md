@@ -2,6 +2,10 @@
 
 ## Retomada de 14/12/2026
 
+Segunda entrega ce26829 publicada pelo Actions 49452117541 com 27 testes Python e testes do Kanban aprovados. Confirmados no Pages os favoritos municipais, configuração principal e download CSV. Testes locais confirmaram leitura e favoritos em ambos os radares e cadastro, pesquisa e edição de relato. Diagnóstico de 14/12 em Cuiabá com 11 de 12 conectores respondendo, incluindo 8 itens pertinentes de Notícias Agrícolas. Agência Câmara respondeu HTTP 404.
+ 
+Histórico inicial com 62 preços de 11 e 14/12. Os 31 anteriores foram obtidos dos quatro arquivos IMEA via Notícias Agrícolas salvos em 14/12, 00h01 em Cuiabá. A data de coleta corresponde ao momento de gravação do arquivo de origem.
+
 Prioridade vigente. Preservar a biblioteca publicada e os coletores existentes. Ficam para depois a classificação seletiva, novos filtros, biblioteca inteligente, pesquisa de normas oficiais com confirmação, seleções pessoais, promoção administrativa e vínculos temáticos por sinônimos e metadados. Protótipo preservado na cópia de restauração local.
 
 Conciliação com 3242fca. Conferidos os campos, referências e listas de todos os registros locais. O acervo remoto contém os dados anteriores e foi mantido sem reenvio. JSON e cópia JavaScript equivalentes. Primeira coleta com 31 cotações em quatro produtos e previsão de Cuiabá.
