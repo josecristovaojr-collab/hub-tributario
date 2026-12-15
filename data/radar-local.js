@@ -1,6 +1,74 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-15": [
+      {
+        "data": "2026-12-15",
+        "fonte": "Portal Contábeis",
+        "titulo": "Reforma Tributária: ato reúne regras de 18 documentos fiscais",
+        "resumo": "Ato Conjunto RFB/CGIBS nº 12 detalha emissão, eventos e procedimentos de documentos fiscais eletrônicos e prevê transição para cancelamentos até 2028. Leia mais em https://www.contabeis.com.br/noticias/81800/reforma-…",
+        "url": "https://www.contabeis.com.br/noticias/81800/reforma-tributaria-ato-reune-regras-de-18-documentos-fiscais/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-15T09:30:02-03:00",
+        "id": "8287859469e7a9ca1b5791c5",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74714-35967e30f708ddda505b3d62d98e0f95.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Portal Contábeis",
+        "titulo": "CBS: empresas poderão usar créditos de PIS e Cofins",
+        "resumo": "Receita Federal regulamenta uso de saldos credores de PIS e Cofins para compensar débitos da CBS . Leia mais em https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/",
+        "url": "https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-15T09:15:02-03:00",
+        "id": "f9cf2ab741dddb3b3a171dda",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74715-ba8700cb16541f819200e9da916cc2c2.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "JOTA",
+        "titulo": "Carf nega amortização de ágio em redução de capital",
+        "resumo": "Caso envolve compra das ações da Latasa em 2003. Empresa buscava deduzir 50% dos valores da base do IRPJ/CSLL",
+        "url": "https://www.jota.info/tributos/carf-nega-amortizacao-de-agio-em-reducao-de-capital",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-15T09:34:31+00:00",
+        "id": "d91deffa09d4146c2b1b9e35",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/06/pexels-jakubzerdzicki-20552602-calculadora-acoes-150x150.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Conab",
+        "titulo": "Produção brasileira de grãos deve registrar 365,3 milhões de toneladas no ciclo 2026/27, segundo a Conab",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab",
+        "resumo": "Levantamento prevê um incremento de 4,3 milhões de toneladas em relação ao volume obtido na última temporada. Resultado é influenciado pela ampliação da área cultivada, estimada em 85,3 milhões de hectares",
+        "id": "5a0e53b366d781c33c57af03",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-15T09:00:00-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab",
+        "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab/15-12-26-graos-destaque-novo-site-1.jpeg/@@images/4723122d-3146-43bc-8d87-ba9e610416a9.jpeg"
+      }
+    ],
     "2026-12-14": [
       {
         "data": "2026-12-14",
@@ -170,8 +238,8 @@ window.radarLocal = {
         "resumo": "Ato Conjunto RFB/CGIBS 12/2026 prevê prazo para emissão consolidada de notas e dispensas específicas de NF-e até 2028. Leia mais em https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-…",
         "url": "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Fiscal operacional",
@@ -915,8 +983,8 @@ window.radarLocal = {
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "resumo": "Por Roberto Samora SÃO PAULO, 10 Dez (Reuters) - A semeadura de soja no Rio Grande do Sul da safra 2026/27 atingiu nesta semana 82% da área total projetada, mantendo-se…",
         "publicadoEm": "2026-12-10T18:09:01",
@@ -948,8 +1016,8 @@ window.radarLocal = {
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "resumo": "A colheita de trigo está em conclusão no Rio Grande do Sul, restando por colher 1% da área cultivada, em especial nos Campos de Cima da Serra. De acordo com o…",
         "publicadoEm": "2026-12-10T17:03:03",
@@ -962,8 +1030,8 @@ window.radarLocal = {
         "titulo": "Reforma Tributária: o que muda para o produtor rural e como se preparar?",
         "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/432861-reforma-tributaria-o-que-muda-para-o-produtor-rural-e-como-se-preparar.html",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Consumo",
@@ -11458,6 +11526,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-15T07:00:53+00:00",
+  "atualizadoEm": "2026-12-15T12:45:37+00:00",
   "projetosPendentes": []
 };
