@@ -1,5 +1,40 @@
 {
   "noticias": {
+    "2026-12-16": [
+      {
+        "data": "2026-12-16",
+        "fonte": "JOTA",
+        "titulo": "O ajuste fiscal que entra pela porta da reforma do consumo",
+        "resumo": "EC 143/26 condiciona a compensação, adia o Imposto Seletivo e cria uma Cide-Digital; princípios da EC 132 ficam pelo caminho",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/o-ajuste-fiscal-que-entra-pela-porta-da-reforma-do-consumo",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-16T08:30:33+00:00",
+        "id": "7c18937f655722793291f876",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/01/2149114622-150x150.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "ConJur",
+        "titulo": "Inconstitucionalidade na incidência de IBS e CBS sobre prestação de serviços por pessoas físicas",
+        "resumo": "A Emenda Constitucional 132/2023, embora tenha sido aprovada sob a promessa de simplificação do sistema tributário nacional, tornou-o certamente mais complexo. No plano infraconstitucional, a Lei Complementar 214/2025,…",
+        "url": "https://conjur.com.br/2026-dez-16/incidencia-de-ibs-e-cbs-sobre-a-prestacao-de-servicos-por-pessoas-fisicas-inconstitucionalidade/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-16T09:02:30+00:00",
+        "id": "e0ac5ef7f27a6c62ce6825ff",
+        "canonico": "https://conjur.com.br/2026-dez-16/incidencia-de-ibs-e-cbs-sobre-a-prestacao-de-servicos-por-pessoas-fisicas-inconstitucionalidade/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/07/reforma-tributaria-final-scaled-1.jpg"
+      }
+    ],
     "2026-12-15": [
       {
         "data": "2026-12-15",
@@ -12197,6 +12232,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-16T07:46:12+00:00",
+  "atualizadoEm": "2026-12-16T09:45:27+00:00",
   "projetosPendentes": []
 }
