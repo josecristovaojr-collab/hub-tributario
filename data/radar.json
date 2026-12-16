@@ -73,13 +73,13 @@
         "resumo": "O governo federal sancionou, sem vetos, a Lei nº 15.588 , que institui a Cide-Digital – tributação que vai incidir sobre as grandes plataformas digitais ou big techs. A legislação também amplia a contribuição do setor…",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Consumo",
-          "Renda e patrimonio",
-          "Produção e safra"
+          "Produção e safra",
+          "Renda e patrimonio"
         ],
         "publicadoEm": "2026-12-16T10:09:00-03:00",
         "id": "7b79b0ce6e7db3a5d32b064a",
@@ -144,8 +144,8 @@
           "tributario"
         ],
         "assuntos": [
-          "Consumo",
-          "Aduana"
+          "Aduana",
+          "Consumo"
         ],
         "publicadoEm": "2026-12-16T14:00:01-03:00",
         "id": "c03778fe620ea6d554f6d25a",
@@ -306,8 +306,8 @@
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Política agrícola e crédito"
+          "Política agrícola e crédito",
+          "Produção e safra"
         ],
         "resumo": "Entidade defende investimentos em tecnologia, recomposição das equipes e melhoria da infraestrutura",
         "publicadoEm": "2026-12-16T12:53:09",
@@ -323,8 +323,8 @@
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "resumo": "Estudo do Insper aponta possível custo adicional de R$ 1,6 bilhão ao ano para soja e milho; levantamento da CNA indica elevação de até 23,2% nos gastos com mão de obra…",
         "publicadoEm": "2026-12-16T11:51:02",
@@ -362,6 +362,73 @@
         ],
         "publicadoEm": "2026-12-16T14:26:56-03:00",
         "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Portal Contábeis",
+        "titulo": "SC muda regras para benefícios e créditos de ICMS",
+        "resumo": "Lei condiciona prorrogação de incentivos fiscais e altera regras sobre estoque e subfaturamento no ICMS . Leia mais em https://www.contabeis.com.br/noticias/81867/sc-muda-regras-para-beneficios-e-creditos-de-icms/",
+        "url": "https://www.contabeis.com.br/noticias/81867/sc-muda-regras-para-beneficios-e-creditos-de-icms/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-16T17:15:02-03:00",
+        "id": "0d401ece8780d0533d288421",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74782-d077afdd811f730879cf20533c83fcf8.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "ConJur",
+        "titulo": "Receita e Comitê Gestor permitem recolhimento de CBS/IBS por estimativa em 2027",
+        "resumo": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) instituíram um regime transitório de recolhimento da Contribuição Social sobre Bens e Serviços (CBS) e do IBS. A medida permite que os…",
+        "url": "https://conjur.com.br/2026-dez-16/receita-e-comite-gestor-definem-recolhimento-de-cbs-ibs-por-estimativa-em-2027/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-16T19:56:52+00:00",
+        "id": "dca665a4610cb39f5e38e967",
+        "canonico": "https://conjur.com.br/2026-dez-16/receita-e-comite-gestor-definem-recolhimento-de-cbs-ibs-por-estimativa-em-2027/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/10/calculator-money-financial-calculations-1-scaled.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "MAPA",
+        "titulo": "Brasil amplia acesso do agronegócio aos mercados internacionais e diversifica exportações",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-amplia-acesso-do-agronegocio-aos-mercados-internacionais-e-diversifica-exportacoes",
+        "resumo": "Exportações do setor somaram US$ 664,5 bilhões entre 2023 e novembro de 2026. No período, o país conquistou 736 aberturas de mercado em 102 destinos",
+        "id": "21d66dd75942f045d9d43c94",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-16T18:12:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-amplia-acesso-do-agronegocio-aos-mercados-internacionais-e-diversifica-exportacoes",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-amplia-acesso-do-agronegocio-aos-mercados-internacionais-e-diversifica-exportacoes/retrospectiva-scri-banner-top.png/@@images/038a087b-9a40-46cd-8d75-d38f6e0471d0.png"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "MAPA",
+        "titulo": "Estoques de CPR ultrapassam R$ 600 bilhões em novembro",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/estoques-de-cpr-ultrapassam-r-600-bilhoes-em-novembro",
+        "resumo": "Boletim do Mapa registra 339 mil cédulas, com ticket médio de R$ 1,78 milhão; emissões somaram R$ 164 bilhões nos cinco primeiros meses da safra 2026/27",
+        "id": "337e99c8a77ef4b49386a612",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-16T16:49:49-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/estoques-de-cpr-ultrapassam-r-600-bilhoes-em-novembro",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/estoques-de-cpr-ultrapassam-r-600-bilhoes-em-novembro/2be1620a-3632-4597-ad47-e5282ba201f6.png/@@images/687a3fb1-4cfe-440e-aa5d-0caff1ca4343.png"
       }
     ],
     "2026-12-15": [
@@ -12561,6 +12628,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-16T19:37:20+00:00",
+  "atualizadoEm": "2026-12-16T23:06:43+00:00",
   "projetosPendentes": []
 }
