@@ -244,12 +244,12 @@
         "resumo": "Uma mudança aprovada pelo Congresso Nacional no pacote de ajuste fiscal poderá eliminar 300 mil vagas gratuitas em cursos de curta duração do Serviço Nacional de Aprendizagem Industrial (Senai) a partir de 2027,…",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
-          "Renda e patrimonio",
-          "Produção e safra"
+          "Produção e safra",
+          "Renda e patrimonio"
         ],
         "publicadoEm": "2026-12-15T17:27:00-03:00",
         "id": "d9e80a344c7225930c846adf",
@@ -281,9 +281,9 @@
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
           "Mercado e comércio",
-          "Política agrícola e crédito"
+          "Política agrícola e crédito",
+          "Produção e safra"
         ],
         "publicadoEm": "2026-12-15T15:53:00-03:00",
         "id": "989e811f8c31280590a9acce",
@@ -459,8 +459,8 @@
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "resumo": "O Custo Operacional Efetivo (COE) da soja em Mato Grosso foi estimado em R$ 5.750,75 por hectare na segunda projeção para a safra 2027/28, divulgada nesta terça-feira…",
         "publicadoEm": "2026-12-15T17:18:31",
@@ -473,8 +473,8 @@
         "titulo": "Reforma Tributária muda regras da nota fiscal rural e pode afetar preço pago aos produtores em 2027",
         "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433079-reforma-tributaria-muda-regras-da-nota-fiscal-rural-e-pode-afetar-preco-pago-aos-produtores-em-2027.html",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Consumo",
@@ -2416,6 +2416,72 @@
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=529&pagina=16"
+    },
+    {
+      "id": "inlabs:52683156",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 135/2026",
+      "data": "2026-12-16",
+      "assunto": "Altera o Ato COTEPE/ICMS nº 67, de 3 de dezembro de 2019, que divulga relação das empresas nacionais que produzem, comercializam e importam materiais aeronáuticos, beneficiárias de redução de base de cálculo do ICMS.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52683156",
+          "data": "2026-12-16",
+          "secao": "DO1",
+          "edicao": "236",
+          "pagina": "66",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=515&pagina=66"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=515&pagina=66"
+    },
+    {
+      "id": "inlabs:52683876",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 136/2026",
+      "data": "2026-12-16",
+      "assunto": "Altera o Anexo II do Ato COTEPE/ICMS nº 43, de 27 de abril de 2023, que estabelece os requisitos e relaciona os contribuintes beneficiados pelo diferimento previsto no Convênio ICMS nº 199/22 e no Convênio ICMS nº 15/23, e a suspensão para armazenagem do EAC nos termos do Convênio nº 15/23 no cumprimento de obrigações, que dispõe sobre o regime de tributação monofásica do ICMS a ser aplicado nas operações com combustíveis nos termos da Lei Complementar nº 192, de 11 de março de 2022.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52683876",
+          "data": "2026-12-16",
+          "secao": "DO1",
+          "edicao": "236",
+          "pagina": "66",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=515&pagina=66"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=515&pagina=66"
+    },
+    {
+      "id": "inlabs:52687299",
+      "tipo": "Ato Declaratório",
+      "numero": "INTERPRETATIVO RFB nº 10/2026",
+      "data": "2026-12-16",
+      "assunto": "Dispõe sobre a apropriação de crédito presumido por contribuintes optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional na hipótese que especifica.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52687299",
+          "data": "2026-12-16",
+          "secao": "DO1",
+          "edicao": "236",
+          "pagina": "66",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=515&pagina=66"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=515&pagina=66"
     },
     {
       "id": "inlabs:52656850",
@@ -12131,6 +12197,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-16T04:33:01+00:00",
+  "atualizadoEm": "2026-12-16T07:46:12+00:00",
   "projetosPendentes": []
 }
