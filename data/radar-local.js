@@ -34,6 +34,335 @@ window.radarLocal = {
         "id": "e0ac5ef7f27a6c62ce6825ff",
         "canonico": "https://conjur.com.br/2026-dez-16/incidencia-de-ibs-e-cbs-sobre-a-prestacao-de-servicos-por-pessoas-fisicas-inconstitucionalidade/",
         "imagem": "https://conjur.com.br/wp-content/uploads/2026/07/reforma-tributaria-final-scaled-1.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Agência Brasil",
+        "titulo": "Brasil criou 5,6 milhões de empregos com carteira desde 2023, diz MTE",
+        "resumo": "O Brasil registrou saldo positivo de 5,665 milhões de empregos com carteira assinada entre janeiro de 2023 e outubro de 2026. O resultado consta do balanço dos quatro anos de gestão apresentado nesta quarta-feira (16)…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-16T15:01:00-03:00",
+        "id": "52c0c4537931ade6e0fc9c5c",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Agência Brasil",
+        "titulo": "Luiz Marinho critica resistência empresarial à redução da jornada",
+        "resumo": "O ministro do Trabalho e Emprego, Luiz Marinho, comparou nesta quarta-feira (16) a resistência de setores empresariais à redução da jornada de trabalho com a oposição enfrentada por outras conquistas dos trabalhadores…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-16T14:49:00-03:00",
+        "id": "81a25b558c918502b3a108c0",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Agência Brasil",
+        "titulo": "Alckmin sanciona lei que institui imposto para big techs",
+        "resumo": "O governo federal sancionou, sem vetos, a Lei nº 15.588 , que institui a Cide-Digital – tributação que vai incidir sobre as grandes plataformas digitais ou big techs. A legislação também amplia a contribuição do setor…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Renda e patrimonio",
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-16T10:09:00-03:00",
+        "id": "7b79b0ce6e7db3a5d32b064a",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Portal Contábeis",
+        "titulo": "SC define destino do saldo de ICMS no fechamento de empresas",
+        "resumo": "Lei 20.140/2026 determina estorno de créditos do estoque e cancelamento de saldo credor residual no encerramento de estabelecimentos. Leia mais em https://www.contabeis.com.br/noticias/81861/sc-define-destino-do-saldo-…",
+        "url": "https://www.contabeis.com.br/noticias/81861/sc-define-destino-do-saldo-de-icms-no-fechamento-de-empresas/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-16T16:30:01-03:00",
+        "id": "231ab53ac8ca727e27d514ef",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74776-2a62a5ff40393932fbfc0101a3cb9e15.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Portal Contábeis",
+        "titulo": "SC prorroga benefícios fiscais de ICMS",
+        "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Projetos aprovados pela Alesc ampliam incentivos para setores como alimentos, indústria e transporte. Leia mais em https://www.contabeis.com.br/noticias/81857/sc-…",
+        "url": "https://www.contabeis.com.br/noticias/81857/sc-prorroga-beneficios-fiscais-de-icms/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-16T16:15:02-03:00",
+        "id": "639e385b94b4844bfbd6cc1b",
+        "imagem": "https://images.unsplash.com/photo-1618771623063-6c3faa854a61?cs=srgb&ixid=M3wxMTAzOTcwfDB8MXxzZWFyY2h8MXx8YXNzZW1ibGVpYSUyMGxlZ2lzbGF0aXZhfGVufDF8MHx8fDE3OTc0MjYwMzJ8MA&ixlib=rb-4.1.0&w=1740&fm=jpg&q=88&fit=crop&h=900&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Portal Contábeis",
+        "titulo": "Passagens aéreas terão regra para IBS e CBS",
+        "resumo": "Projeto define que alíquotas serão as da data de emissão do bilhete aéreo. Leia mais em https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
+        "url": "https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-16T15:45:02-03:00",
+        "id": "7ca178d76577f831872a118a",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74770-fd9ffda1338e0b4f3b997d114ef033c3.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Portal Contábeis",
+        "titulo": "Taxa das blusinhas: prazo para relatório da Fazenda vence sem divulgação",
+        "resumo": "Lei previa avaliação das remessas internacionais até 10 de dezembro. A falta do relatório não altera o Imposto de Importação nem o ICMS . Leia mais em https://www.contabeis.com.br/noticias/81848/taxa-das-blusinhas-…",
+        "url": "https://www.contabeis.com.br/noticias/81848/taxa-das-blusinhas-prazo-para-relatorio-da-fazenda-vence-sem-divulgacao/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Aduana"
+        ],
+        "publicadoEm": "2026-12-16T14:00:01-03:00",
+        "id": "c03778fe620ea6d554f6d25a",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74763-627ef731f8305151bf91d836452e7832.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Portal Contábeis",
+        "titulo": "IBS e CBS: veja calendário de pagamento de 2027",
+        "resumo": "Ato conjunto define prazos de recolhimento e pagamento estimado de IBS e CBS entre janeiro e outubro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81846/ibs-e-cbs-veja-calendario-de-pagamento-de-2027/",
+        "url": "https://www.contabeis.com.br/noticias/81846/ibs-e-cbs-veja-calendario-de-pagamento-de-2027/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-16T11:45:02-03:00",
+        "id": "5a6f654fc9c9dfcca344219c",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74761-f16c9f7ba22300fb1863be31752f802e.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Portal Contábeis",
+        "titulo": "Simples Nacional: Receita esclarece isenção do AFRMM",
+        "resumo": "Solução de Consulta Cosit nº 230/2026 diferencia isenção do AFRMM e responsabilidade solidária na importação. Leia mais em https://www.contabeis.com.br/noticias/81845/simples-nacional-receita-esclarece-isencao-do-afrmm/",
+        "url": "https://www.contabeis.com.br/noticias/81845/simples-nacional-receita-esclarece-isencao-do-afrmm/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-16T11:15:01-03:00",
+        "id": "4ed0ab7f078c83c3962f0c1c",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74760-fa8ecea326cf17a835481c006b753ffe.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Portal Contábeis",
+        "titulo": "STJ define quando crédito judicial ilíquido entra no IRPJ e na CSLL",
+        "resumo": "No Tema 1.362, STJ fixa o deferimento da habilitação pela Receita como marco do IRPJ e da CSLL sobre crédito judicial ilíquido sujeito à compensação. Leia mais em https://www.contabeis.com.br/noticias/81844/stj-define-…",
+        "url": "https://www.contabeis.com.br/noticias/81844/stj-define-quando-credito-judicial-iliquido-entra-no-irpj-e-na-csll/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-16T11:00:01-03:00",
+        "id": "90127c5fc1eebbf3d8b17f01",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/credito-liquido-irpj.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Portal Contábeis",
+        "titulo": "IBS/CBS: índice provisório pode exigir ajuste em até 30 dias",
+        "resumo": "Ato prevê documento fiscal de ajuste quando o IPCA oficial difere do índice provisório usado no IBS e na CBS . Prazo conta da divulgação pelo IBGE. Leia mais em https://www.contabeis.com.br/noticias/81842/ibs-cbs-…",
+        "url": "https://www.contabeis.com.br/noticias/81842/ibs-cbs-indice-provisorio-pode-exigir-ajuste-em-ate-30-dias/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-16T10:45:02-03:00",
+        "id": "a35c18e42cf7b1acd01cc48f",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74757-78db25d31886d566bbffc7877d49fe1d.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "JOTA",
+        "titulo": "Dias Toffoli nega liminar para adiar cobrança da CBS e do IBS em 2027",
+        "resumo": "Decisão será submetida ao referendo do plenário virtual a partir das 11 horas de quinta-feira (17/12)",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-nega-liminar-para-adiar-cobranca-da-cbs-e-do-ibs-em-2027",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-16T12:45:41+00:00",
+        "id": "760f31b398a6a376820dd495",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/dias-toffoli-reforma-tributaria-150x150.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "ConJur",
+        "titulo": "Reforma tributária e reequilíbrio contratual na visão do TCU: mais rigor na prova, não nos requisitos legais",
+        "resumo": "Os contratos administrativos entram em 2027 com parâmetros concretos para o reequilíbrio decorrente da reforma tributária. No Acórdão 3.290/26, de 2 de dezembro, o Plenário do TCU definiu referenciais para examinar…",
+        "url": "https://conjur.com.br/2026-dez-16/reforma-tributaria-e-reequilibrio-contratual-na-visao-do-tcu-mais-rigor-na-prova-nao-nos-requisitos-legais/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-16T18:18:10+00:00",
+        "id": "07c80b7a2293f10c4e3ee69b",
+        "canonico": "https://conjur.com.br/2026-dez-16/reforma-tributaria-e-reequilibrio-contratual-na-visao-do-tcu-mais-rigor-na-prova-nao-nos-requisitos-legais/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/07/reforma-tributaria-final-scaled-1.jpg"
+      },
+      {
+        "id": "b4295a6d2b2b0f1e46076c05",
+        "data": "2026-12-16",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Sindilat/RS premia vencedores do 12º Prêmio de Jornalismo, entre eles Guilherme Dorigatti, do Notícias Agrícolas",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433175-sindilat-rs-premia-vencedores-do-12-premio-de-jornalismo-entre-eles-guilherme-dorigatti-do-noticias-agricolas.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "resumo": "O Sindicato da Indústria de Laticínios do Rio Grande do Sul (Sindilat/RS) anunciou os vencedores do 12º Prêmio Sindilat de Jornalismo, que reconhece trabalhos…",
+        "publicadoEm": "2026-12-16T16:00:14",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/12-premio-sindilat-de-jornalismo-DE9i7.jpg"
+      },
+      {
+        "id": "a0e9f0f6f4f305c3c36f01eb",
+        "data": "2026-12-16",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "FAEP: Escala 5×2 impõe mudanças na rotina de trabalho e eleva custos no campo",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433158-faep-escala-5-2-impoe-mudancas-na-rotina-de-trabalho-e-eleva-custos-no-campo.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "resumo": "Produtores rurais reorganizam jornadas e ampliam contratações para garantir a continuidade das atividades diante da nova legislação",
+        "publicadoEm": "2026-12-16T12:58:41",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/produtor-rural-zvdmL.jpeg"
+      },
+      {
+        "id": "73bbdd6fbe6e05b0a6504033",
+        "data": "2026-12-16",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "El Niño acende alerta para a safra 2026/27 e reforça importância do planejamento da fertilidade do solo",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433156-el-nino-acende-alerta-para-a-safra-2026-27-e-reforca-importancia-do-planejamento-da-fertilidade-do-solo.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "resumo": "Com previsão de intensidade muito forte, fenômeno climático exige atenção dos produtores e planejamento antecipado para reduzir riscos e preservar o potencial produtivo…",
+        "publicadoEm": "2026-12-16T12:55:37",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/1b71a236157964e82f19a02010ed3aa9.jpg"
+      },
+      {
+        "id": "313879644dc64d6fbf78877c",
+        "data": "2026-12-16",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Anffa Sindical alerta para gargalos estruturais que comprometem a modernização da defesa agropecuária",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433155-anffa-sindical-alerta-para-gargalos-estruturais-que-comprometem-a-modernizacao-da-defesa-agropecuaria.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ],
+        "resumo": "Entidade defende investimentos em tecnologia, recomposição das equipes e melhoria da infraestrutura",
+        "publicadoEm": "2026-12-16T12:53:09",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/auditores-fiscais-agropecuarios-anffa-sindical-ravst.jpg"
+      },
+      {
+        "id": "7bc9138b6bb85b1652e14c83",
+        "data": "2026-12-16",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Escala 5x2 entra em vigor nesta quarta e agro enfrenta aumento de custos e escassez de mão de obra às vésperas da colheita",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433143-escala-5-x-2-entra-em-vigor-nesta-quarta-e-agro-enfrenta-aumento-de-custos-e-escassez-de-mao-de-obra-as-vesperas-da-colheita.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "resumo": "Estudo do Insper aponta possível custo adicional de R$ 1,6 bilhão ao ano para soja e milho; levantamento da CNA indica elevação de até 23,2% nos gastos com mão de obra…",
+        "publicadoEm": "2026-12-16T11:51:02",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/safrista-WTcci.jpg"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Portal Tributação sobre o Consumo ficará indisponível até 31/12, mas acesso ao sistema de opção pelo regime regular permanece disponível",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/portal-tributacao-sobre-o-consumo-ficara-indisponivel-ate-31-12-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
+        "resumo": "Contribuintes poderão continuar acessando o sistema de Opção pelo Regime Regular do IBS e da CBS por meio do Portal do Simples Nacional e do Portal de Serviços da Receita Federal",
+        "id": "86d3a8bbc88dbfa4ce6f1caf",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-16T15:26:15-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/portal-tributacao-sobre-o-consumo-ficara-indisponivel-ate-31-12-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel"
+      },
+      {
+        "data": "2026-12-16",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+        "resumo": "Regime transitório dá mais tempo para quitar o saldo definitivo dos novos tributos, e o contribuinte deve recolher um valor estimado no mês seguinte ao de cada apuração",
+        "id": "04b62ff38055ddd3ce392dbe",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-16T14:26:56-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
       }
     ],
     "2026-12-15": [
@@ -12233,6 +12562,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-16T09:45:27+00:00",
+  "atualizadoEm": "2026-12-16T19:37:20+00:00",
   "projetosPendentes": []
 };
