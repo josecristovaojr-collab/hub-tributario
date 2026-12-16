@@ -78,8 +78,8 @@ window.radarLocal = {
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "publicadoEm": "2026-12-15T11:53:00-03:00",
         "id": "e19a823a97ee9fa5f57a262e",
@@ -92,13 +92,13 @@ window.radarLocal = {
         "resumo": "A ministra do Desenvolvimento Agrário (MDA), Fernanda Machiaveli, informou que a Casa Civil estuda implantar um auxílio de amparo aos agricultores familiares que perderam suas plantações após emergências climáticas como…",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Consumo",
-          "Produção e safra",
-          "Política agrícola e crédito"
+          "Política agrícola e crédito",
+          "Produção e safra"
         ],
         "publicadoEm": "2026-12-15T11:25:00-03:00",
         "id": "1b12ed890c59bf67f4c02383",
@@ -179,8 +179,8 @@ window.radarLocal = {
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "resumo": "Por Rajendra Jadhav MUMBAI, 15 Dez (Reuters) - As importações de soja pela Índia na safra 2026/27 devem cair pela metade em relação aos níveis recordes do ano passado,…",
         "publicadoEm": "2026-12-15T09:43:17",
@@ -237,6 +237,288 @@ window.radarLocal = {
         "publicadoEm": "2026-12-15T10:00:30-03:00",
         "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-equador-filipinas-e-marrocos",
         "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-equador-filipinas-e-marrocos/capa-site-1150-x-700-1.png/@@images/bdf3f9b8-1b9c-426e-abd3-6bf38c993bc1.png"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Agência Brasil",
+        "titulo": "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai",
+        "resumo": "Uma mudança aprovada pelo Congresso Nacional no pacote de ajuste fiscal poderá eliminar 300 mil vagas gratuitas em cursos de curta duração do Serviço Nacional de Aprendizagem Industrial (Senai) a partir de 2027,…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Renda e patrimonio",
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-15T17:27:00-03:00",
+        "id": "d9e80a344c7225930c846adf",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Agência Brasil",
+        "titulo": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
+        "resumo": "O programa Minha Casa, Minha Vida alcançou 2,9 milhões de moradias contratadas e 1,9 milhão de unidades entregues desde 2023. O programa chegou a 5.328 municípios, com investimentos de R$ 452,5 bilhões , segundo balanço…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-15T16:20:00-03:00",
+        "id": "df577629b80aec982561d530",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Agência Brasil",
+        "titulo": "Fundo Amazônia destina R$ 96 milhões para projetos sustentáveis",
+        "resumo": "A Companhia Nacional de Abastecimento (Conab) e o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) assinaram nesta terça-feira (15) o contrato de 40 projetos selecionados pela chamada pública Florestas e…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio",
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-15T15:53:00-03:00",
+        "id": "989e811f8c31280590a9acce",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Portal Contábeis",
+        "titulo": "Ajuste fiscal: Câmara conclui votação de projeto",
+        "resumo": "Câmara conclui votação de projeto de ajuste fiscal com Cide-Digital, aumento da CSLL dos bancos e tributação de títulos e fundos. Leia mais em https://www.contabeis.com.br/noticias/81828/ajuste-fiscal-camara-conclui-…",
+        "url": "https://www.contabeis.com.br/noticias/81828/ajuste-fiscal-camara-conclui-votacao-de-projeto/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-15T19:30:02-03:00",
+        "id": "90fadc6a1ab36c8b1eccd281",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74743-2f7bbc36fe8a6a692e6939b2b3372571.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Portal Contábeis",
+        "titulo": "ISS-TP 2027: autônomos de Porto Alegre têm desconto",
+        "resumo": "Prefeitura oferece 5% de desconto no pagamento à vista do ISS-TP até 5 de janeiro. Tributo também pode ser parcelado em até 12 vezes. Leia mais em https://www.contabeis.com.br/noticias/81824/iss-tp-2027-autonomos-de-…",
+        "url": "https://www.contabeis.com.br/noticias/81824/iss-tp-2027-autonomos-de-porto-alegre-tem-desconto/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-15T17:00:01-03:00",
+        "id": "fa9bab955b3b4c739c1f6268",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74739-215bb46ae85cee0588e563f1ee40c47e.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Portal Contábeis",
+        "titulo": "CMO eleva em R$ 15,1 bi receita prevista para 2027",
+        "resumo": "Revisão do Orçamento de 2027 incorpora receitas de medidas do pacote fiscal, como Cide-Digital, aumento da CSLL dos bancos e tributação de investimentos. Leia mais em https://www.contabeis.com.br/noticias/81823/cmo-…",
+        "url": "https://www.contabeis.com.br/noticias/81823/cmo-eleva-em-r-15-1-bi-receita-prevista-para-2027/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-15T16:30:01-03:00",
+        "id": "cdf6ee924a09b1e22168de00",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74738-96228d219cfbb1c381000dde5664304b.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Portal Contábeis",
+        "titulo": "Senado analisa aumento de dedução do IR para reciclagem",
+        "resumo": "Projeto eleva de 1% para 4% o limite de dedução do IRPJ para empresas que financiam projetos de reciclagem e torna incentivo permanente. Leia mais em https://www.contabeis.com.br/noticias/81820/senado-analisa-aumento-…",
+        "url": "https://www.contabeis.com.br/noticias/81820/senado-analisa-aumento-de-deducao-do-ir-para-reciclagem/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-15T15:30:02-03:00",
+        "id": "355ee68303c725b5e8fa0a9a",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74735-9011c9b4e7fed8a13736d4ab6182d2d2.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Portal Contábeis",
+        "titulo": "Pernambuco limita isenção de IPVA para carros elétricos",
+        "resumo": "Lei estadual mantém isenção para elétricos de até R$ 150 mil e prevê cobrança gradual para modelos acima desse valor a partir de abril de 2027. Leia mais em https://www.contabeis.com.br/noticias/81818/pernambuco-limita-…",
+        "url": "https://www.contabeis.com.br/noticias/81818/pernambuco-limita-isencao-de-ipva-para-carros-eletricos/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-15T15:00:02-03:00",
+        "id": "72247b8fdeebe2e86168daab",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74733-7c14d288bb03d1ec56f74abc39d55b56.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Portal Contábeis",
+        "titulo": "SC adia ICMS de empresas atingidas por desastres climáticos",
+        "resumo": "Foto: Aldward Castillo / Unsplash · Licença Unsplash Decreto permite prorrogar o imposto até julho de 2027, mas exige comunicação prévia à Fazenda e laudo que comprove os prejuízos. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81816/sc-adia-icms-de-empresas-atingidas-por-desastres-climaticos/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-15T14:45:01-03:00",
+        "id": "d69960eeb408d6fda959f7c8",
+        "imagem": "https://images.unsplash.com/photo-1761252987176-c450c43f5cbb?cs=srgb&ixid=M3wxMTAzOTcwfDB8MXxzZWFyY2h8MXx8ZGVzYXN0cmVzJTIwY2xpbSVDMyVBMXRpY29zfGVufDF8MHx8fDE3OTczNDI3OTh8MA&ixlib=rb-4.1.0&w=1740&fm=jpg&q=88&fit=crop&h=900&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Portal Contábeis",
+        "titulo": "SC cria campos na GIA-ST para créditos de ICMS indevidos",
+        "resumo": "Portaria SEF 424/2026 inclui campos para registrar créditos autorizados de restituição de ICMS - ST e DIFAL na declaração. Leia mais em https://www.contabeis.com.br/noticias/81814/sc-cria-campos-na-gia-st-para-creditos-…",
+        "url": "https://www.contabeis.com.br/noticias/81814/sc-cria-campos-na-gia-st-para-creditos-de-icms-indevidos/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-15T14:00:02-03:00",
+        "id": "69ec7f7abe6826d18b528cca",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74728-f13e21fec501310be511d2eb2cbaea55.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "JOTA",
+        "titulo": "Imposto Seletivo pode favorecer equilíbrio fiscal entre diferentes setores",
+        "resumo": "Encontro promovido pela ACT Promoção da Saúde aponta que o tributo pode reduzir a carga de outros produtos",
+        "url": "https://www.jota.info/coberturas-especiais/imposto-seletivo-pode-favorecer-equilibrio-fiscal-entre-diferentes-setores",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-15T22:15:19+00:00",
+        "id": "f5a72cc732b4d620307673ab",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/maquina-de-refrigerante-seksan-mongkhonkhamsaogettyimages-150x150.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "JOTA",
+        "titulo": "Especialistas defendem Imposto Seletivo para prevenir doenças e reduzir custos no SUS",
+        "resumo": "Encontro promovido pela ACT Promoção da Saúde apontou a política tributária como uma das medidas mais eficazes para diminuir o consumo de produtos nocivos",
+        "url": "https://www.jota.info/coberturas-especiais/especialistas-defendem-imposto-seletivo-para-prevenir-doencas-e-reduzir-custos-no-sus",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-15T18:29:04+00:00",
+        "id": "4f5ffaa88e885f5b33d6bbd0",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/cigarro-iss-credito-marianvejcik-gettyimages-150x150.jpg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "JOTA",
+        "titulo": "CNI calcula que pacote fiscal deve segurar gastos, mas considera parte do impacto incerta",
+        "resumo": "Entidade estima endividamento público de 87,5% do PIB em 2027 e aponta que R$ 36,9 bilhões da economia de despesa dependem de medidas de resultado duvidoso",
+        "url": "https://www.jota.info/tributos-e-empresas/mercado/cni-calcula-que-pacote-fiscal-deve-segurar-gastos-mas-considera-parte-do-impacto-incerta",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Política fiscal"
+        ],
+        "publicadoEm": "2026-12-15T17:42:42+00:00",
+        "id": "a40c9e22fac49f1c8a9ca312",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/notas-de-real-magnific-150x150.jpg"
+      },
+      {
+        "id": "2cb413b4c4413c6ac15b1825",
+        "data": "2026-12-15",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Imea: Custo de produção da soja sobe 0,44% na estimativa para a safra 27/28 em MT",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433110-imea-custo-de-producao-da-soja-sobe-0-44-na-estimativa-para-a-safra-27-28-em-mt.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "resumo": "O Custo Operacional Efetivo (COE) da soja em Mato Grosso foi estimado em R$ 5.750,75 por hectare na segunda projeção para a safra 2027/28, divulgada nesta terça-feira…",
+        "publicadoEm": "2026-12-15T17:18:31",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/lavoura-de-milho-NNeg8.jpg"
+      },
+      {
+        "id": "db99a899e36845742dba15e9",
+        "data": "2026-12-15",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Reforma Tributária muda regras da nota fiscal rural e pode afetar preço pago aos produtores em 2027",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433079-reforma-tributaria-muda-regras-da-nota-fiscal-rural-e-pode-afetar-preco-pago-aos-produtores-em-2027.html",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Produção e safra"
+        ],
+        "resumo": "A menos de três semanas do início de uma nova etapa da Reforma Tributária, produtores rurais, cooperativas e agroindústrias precisam adaptar seus procedimentos fiscais…",
+        "publicadoEm": "2026-12-15T13:17:38",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/lavoura-e-produtor-QrYY3.jpeg"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina no domingo (20/12)",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+        "resumo": "Microempresas e empresas de pequeno porte têm até domingo (20/12) para rever suas escolhas quanto ao regime de tributação aplicável a partir de janeiro de 2027",
+        "id": "0a3df86de462cc706468d962",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-15T17:40:00-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
+      },
+      {
+        "data": "2026-12-15",
+        "fonte": "MAPA",
+        "titulo": "Defesa Agropecuária avança em sanidade, modernização e proteção das cadeias produtivas",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/defesa-agropecuaria-avanca-em-sanidade-modernizacao-e-protecao-das-cadeias-produtivas",
+        "resumo": "Reconhecimento internacional como país livre de febre aftosa sem vacinação, expansão dos sistemas de inspeção e modernização dos serviços estão entre os principais resultados de 2023 a 2026",
+        "id": "6d4a9434cca07e368001d479",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-15T18:21:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/defesa-agropecuaria-avanca-em-sanidade-modernizacao-e-protecao-das-cadeias-produtivas",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/defesa-agropecuaria-avanca-em-sanidade-modernizacao-e-protecao-das-cadeias-produtivas/retrospectiva-sda-banner-top.png/@@images/727042d8-b8f0-454b-8308-182f54f88ea1.png"
       }
     ],
     "2026-12-14": [
@@ -2027,6 +2309,116 @@ window.radarLocal = {
   },
   "normas": [
     {
+      "id": "inlabs:52671553",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 701/2026",
+      "data": "2026-12-16",
+      "assunto": "PORTARIA Nº 701 SVP/11, DE 1º DE DEZEMBRO DE 2026 O COMANDANTE DA 11ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pelo Chefe do Departamento-Geral do Pessoal, por meio da Portaria nº 458-DGP/C Ex, de 10 de agosto de 2023, e de acordo com o art. 7º do Decreto nº 10.750, de 19 de julho de 2021, e tendo em vista o cumprimento de decisão judicial proferida nos autos do Processo nº. 0000780-61.2017.4.01.3400, tramitado perante a 2ª Vara Federal Cível da SJDF, resolve: REFORMAR DEFINITIVAMENTE A Primeira Tenente MARIA BEATRIZ GEHRE GALVAO (Idt 1100068152), com proventos integrais correspondentes ao posto que possuía na ativa (Primeiro-Tenente), a contar da data do licenciamento em 14 de setembro de 2016, com fundamento nos artigos Art 104, inciso II do Art 106, Inciso III do Ar",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52671553",
+          "data": "2026-12-16",
+          "secao": "DO2",
+          "edicao": "236",
+          "pagina": "17",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=529&pagina=17"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=529&pagina=17"
+    },
+    {
+      "id": "inlabs:52671670",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 702/2026",
+      "data": "2026-12-16",
+      "assunto": "PORTARIA Nº 702 SVP/11, DE 1º DE DEZEMBRO DE 2026 O COMANDANTE DA 11ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pelo Chefe do Departamento-Geral do Pessoal, por meio da Portaria nº 458-DGP/C Ex, de 10 de agosto de 2023, e de acordo com o art. 7º do Decreto nº 10.750, de 19 de julho de 2021, e tendo em vista o cumprimento de decisão judicial proferida nos autos do Processo nº. 1076679-09.2021.4.01.3400, tramitado perante a 9ª Vara Federal Cível da SJDF, resolve: REFORMAR DEFINITIVAMENTE O Cabo GILMAR ALVES SOBRINHO (Idt 1101266458), com proventos integrais correspondentes à graduação que possuía na ativa (Cabo), com fundamento no art. 104, inciso II do art. 106, inciso III do art. 108 e art. 109, todos da Lei nº 6.880, de 9 de dezembro de 1980 (Estatuto dos Militares), c",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52671670",
+          "data": "2026-12-16",
+          "secao": "DO2",
+          "edicao": "236",
+          "pagina": "17",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=529&pagina=17"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=529&pagina=17"
+    },
+    {
+      "id": "inlabs:52673956",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 49/2026",
+      "data": "2026-12-16",
+      "assunto": "PORTARIA Nº 49 SVP/1ª RM/Cmdo 1ª RM, de 9 DE DEZEMBRO DE 2026 O COMANDANTE DA 1ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pela Portaria DGP/C Ex Nr 458-DGP, de 10 de agosto de 2023, em cumprimento de Decisão Judicial relativa ao Processo nº 0013886-42.2007.4.01.3400, da 8ª Vara Federal Cível da SJDF, transitado em julgado em 04 DEZ 24, que determinou a reforma do Autor, em caráter definitivo, de acordo com a Nota Jurídica Nº 30538/2026/PRU1R/PGU/AGU, de 02 DEZ 26, Parecer de Força Executória Nº 00293/2025/COREMNE/PRU1R/PGU/AGU, de 05 JUN 25 e o DIEx Simplificado Nº 26914-Subseção DU /AsseApAsJurd/Cmdo 1ª RM, de 4 Dez 26, resolve: 1 - RETIFICAR a Portaria nº 077-SVP/1ª RM/Cmdo 1ª RM, de 10 DEZ 25, publicada no Diário Oficial da União nº 243, de 22 DEZ 25, ONDE SE LÊ: \" ",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Leste/1ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52673956",
+          "data": "2026-12-16",
+          "secao": "DO2",
+          "edicao": "236",
+          "pagina": "16",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=529&pagina=16"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=529&pagina=16"
+    },
+    {
+      "id": "inlabs:52674592",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 729/2026",
+      "data": "2026-12-16",
+      "assunto": "PORTARIA Nº 729 SVP/11, DE 15 DE DEZEMBRO DE 2026 O COMANDANTE DA 11ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pela Portaria nº 458-DGP/ C Ex, de 10 de agosto de 2023, tendo em vista o cumprimento proferido nos autos do Processo Judicial nº 1071031-48.2021.4.01.3400, em trâmite na 2ª Vara Federal Cível da Seção Judiciária do Distrito Federal, resolve: RETIFICAR a Portaria nº 725 SVP/11, DE 10 DE DEZEMBRO DE 2026, publicada no Diário Oficial da União, Edição nº 235, em 15 de dezembro de 2026, referente a reforma judicial do Sd LUAN CHRISTIAN GALDINO CAZARIN (Idt 1110368675) para a forma transcrita abaixo: Onde se lê: REFORMAR provisoriamente, o Sd LUAN CHRISTIAN GALDINO CAZAR (Idt 1110368675), na graduação de Soldado, calculados com base no soldo da graduação de 3º Sarg",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52674592",
+          "data": "2026-12-16",
+          "secao": "DO2",
+          "edicao": "236",
+          "pagina": "17",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=529&pagina=17"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=529&pagina=17"
+    },
+    {
+      "id": "inlabs:52675304",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 211/2026",
+      "data": "2026-12-16",
+      "assunto": "PORTARIA Nº 211 SAP.1.3-SVP9, DE 30 DE NOVEMBRO DE 2026 O COMANDANTE DA 9ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pela Portaria-DGP/C Ex Nº 458, de 10 de agosto de 2023, e de acordo com o art. 104, inciso II do art. 106, inciso III do art. 108 e art. 109 da Lei nº 6.880, de 9 de dezembro de 1980, alterada pela Lei nº 13.954, de 16 de dezembro de 2019, resolve: 1- REFORMAR o Capitão da reserva remunerada (Idt nº 0306981846 MD/EB) VOLMIR JOSÉ FINATTO, a contar de 10 de setembro de 2026, em face de ter sido julgado \"Incapaz definitivamente para o serviço do Exército. Não é inválido\", conforme Ata de Inspeção de Saúde nº 165/2026, Sessão nº 030/2026, de 10 de setembro de 2026, do MPGu IV/Campo Grande (H Mil A Campo Grande), Ata homologatória nº 72/2026, Sessão nº 029/202",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/9ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52675304",
+          "data": "2026-12-16",
+          "secao": "DO2",
+          "edicao": "236",
+          "pagina": "16",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=529&pagina=16"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=529&pagina=16"
+    },
+    {
       "id": "inlabs:52656850",
       "tipo": "Ato Conjunto",
       "numero": "RFB/CGIBS nº 13/2026",
@@ -2091,6 +2483,50 @@ window.radarLocal = {
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=529&pagina=7"
+    },
+    {
+      "id": "inlabs:52660996",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 14/2026",
+      "data": "2026-12-15",
+      "assunto": "Fixa os fatores de redução e as margens presumidas aplicáveis à base de cálculo da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS na importação de serviços financeiros remunerados por margem.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52660996",
+          "data": "2026-12-15",
+          "secao": "DO1E",
+          "edicao": "235-A",
+          "pagina": "15",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=600&pagina=15"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=600&pagina=15"
+    },
+    {
+      "id": "inlabs:52673245",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 15/2026",
+      "data": "2026-12-15",
+      "assunto": "Dispõe sobre regime transitório de recolhimento da Contribuição Social sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) aplicável aos períodos de apuração de janeiro a outubro de 2027.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52673245",
+          "data": "2026-12-15",
+          "secao": "DO1E",
+          "edicao": "235-A",
+          "pagina": "15",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=600&pagina=15"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=600&pagina=15"
     },
     {
       "id": "inlabs:52625883",
@@ -11696,6 +12132,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-15T15:59:35+00:00",
+  "atualizadoEm": "2026-12-16T04:33:01+00:00",
   "projetosPendentes": []
 };
