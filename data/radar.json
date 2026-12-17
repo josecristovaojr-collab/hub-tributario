@@ -243,6 +243,269 @@
         "resumo": "Levantamento abrange 42,4 milhões de hectares e identifica ganhos médios de 310 kg/ha após o cultivo de leguminosas e de 150 kg/ha após a canola",
         "publicadoEm": "2026-12-17T07:11:05",
         "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/campos-dourados-ao-amanhecer-OXdYB.png"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Agência Brasil",
+        "titulo": "BRB continuará público após acordo para enfrentar crise, diz Celina",
+        "resumo": "O Banco de Brasília (BRB) continuará sob controle público e não será privatizado, segundo a governadora do Distrito Federal, Celina Leão. O anúncio foi feito nesta quinta-feira (17), após uma rodada de negociações com o…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-17T16:48:00-03:00",
+        "id": "252999fd3dbfaee8f27a5ae6",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Agência Brasil",
+        "titulo": "Fazenda defende limitar verbas indenizatórias a 20% acima do teto",
+        "resumo": "O ministro da Fazenda, Dario Durigan, propôs estabelecer um limite adicional de 20% sobre o teto constitucional para restringir os pagamentos de verbas indenizatórias a servidores públicos e autoridades dos Três…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Politica fiscal",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-17T16:07:00-03:00",
+        "id": "a7666a6f8d28d432ce226b01",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Agência Brasil",
+        "titulo": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
+        "resumo": "Influenciadas pelos gastos com a guerra no Oriente Médio, as contas do governo federal devem encerrar 2026 com déficit primário de R$ 50 bilhões a R$ 60 bilhões, disse nesta quinta-feira (17) o ministro da Fazenda,…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-17T15:17:00-03:00",
+        "id": "3e129f16fb306ecafc3fd515",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Agência Brasil",
+        "titulo": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil",
+        "resumo": "O ministro da Fazenda, Dario Durigan, elogiou nesta quinta-feira (17) a decisão da Organização Mundial do Comércio (OMC) de abrir um painel para analisar as tarifas adicionais impostas pelos Estados Unidos a produtos…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-17T15:07:00-03:00",
+        "id": "0eb7fb5ac42d3e480a097296",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Agência Brasil",
+        "titulo": "Governo pode devolver outorgas para facilitar fim das bets",
+        "resumo": "O governo está aberto a negociar a devolução das outorgas pagas pelas empresas de apostas esportivas, as chamadas bets , disse nesta quinta-feira (17) o ministro da Fazenda, Dario Durigan. Segundo ele, o ressarcimento…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-pode-devolver-outorgas-para-facilitar-fim-das-bets",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-17T14:31:00-03:00",
+        "id": "4001d12af7aa6f87d4792d40",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-pode-devolver-outorgas-para-facilitar-fim-das-bets"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Agência Brasil",
+        "titulo": "Durigan estima impacto de R$ 100 bi de aumento do teto do Simples",
+        "resumo": "A eventual elevação do teto do Simples Nacional para R$ 7 milhões por ano pode gerar impacto fiscal de até R$ 100 bilhões por ano, disse nesta sexta-feira (17) o ministro da Fazenda, Dario Durigan. Em café da manhã de…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-estima-impacto-de-r-100-bi-de-aumento-do-teto-do-simples",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Regimes e agro",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-17T14:21:00-03:00",
+        "id": "9757b035dcab1f3ce35eec76",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-estima-impacto-de-r-100-bi-de-aumento-do-teto-do-simples"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Portal Contábeis",
+        "titulo": "Reforma Tributária exige análise de contratos públicos",
+        "resumo": "Nota técnica reúne critérios para avaliar impactos do IBS e da CBS em contratos administrativos. Leia mais em https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
+        "url": "https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-17T17:00:01-03:00",
+        "id": "0ea2efd0f92d2775a428c51b",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74828-01ff86d9ea42dbf894c92d2a6ba6bf24.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Portal Contábeis",
+        "titulo": "MG automatiza concessão de regime especial de ICMS-ST",
+        "resumo": "Resolução permite solicitar regime especial automatizado para dilatar prazo de recolhimento do ICMS - ST . Leia mais em https://www.contabeis.com.br/noticias/81903/mg-automatiza-concessao-de-regime-especial-de-icms-st/",
+        "url": "https://www.contabeis.com.br/noticias/81903/mg-automatiza-concessao-de-regime-especial-de-icms-st/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-17T16:45:02-03:00",
+        "id": "6b6f8ae0b41fc195e979b81b",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74818-bcb484a7ae1e96a288be0d979ac35f69.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Portal Contábeis",
+        "titulo": "STJ admite deduzir bônus e remuneração variável do IRPJ",
+        "resumo": "Decisão da 2ª Turma reconhece a dedutibilidade de remunerações variáveis de diretores e conselheiros contratados no lucro real , desde que cumpridos requisitos. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81902/stj-admite-deduzir-bonus-e-remuneracao-variavel-do-irpj/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-17T16:30:02-03:00",
+        "id": "dca79aacdaf9180def692555",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74817-e7c4fb42335428815c430994c3d28e4c.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Portal Contábeis",
+        "titulo": "Fazenda pode habilitar crédito antes da execução fiscal",
+        "resumo": "STJ permite preferência do crédito tributário em execução de terceiros, mas exige execução fiscal para saque. Leia mais em https://www.contabeis.com.br/noticias/81900/fazenda-pode-habilitar-credito-antes-da-execucao-…",
+        "url": "https://www.contabeis.com.br/noticias/81900/fazenda-pode-habilitar-credito-antes-da-execucao-fiscal/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-17T16:15:02-03:00",
+        "id": "6ad17d8966d5fb7485eec3e2",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74815-e9d6b707773de202968aff3125783a64.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Portal Contábeis",
+        "titulo": "Governo propõe comitê para avaliar benefícios fiscais",
+        "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Grupo de trabalho da Fazenda e do Planejamento discute modelo de governança, metas e critérios para monitorar incentivos tributários concedidos pela União. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81901/governo-propoe-comite-para-avaliar-beneficios-fiscais/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-17T16:00:01-03:00",
+        "id": "752128c1d2473bc4493249ed",
+        "imagem": "https://images.unsplash.com/photo-1740592906155-6688025ddfc5?cs=srgb&ixid=M3wxMTAzOTcwfDB8MXxzZWFyY2h8M3x8YmVuZWYlQzMlQURjaW9zJTIwZmlzY2Fpc3xlbnwxfDB8fHwxNzk3NTE0OTAwfDA&ixlib=rb-4.1.0&w=1740&fm=jpg&q=88&fit=crop&h=900&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "ConJur",
+        "titulo": "Receita veda uso de créditos judiciais de PIS e Cofins para quitar CBS",
+        "resumo": "As empresas que possuem créditos decorrentes do pagamento indevido de PIS e Cofins não podem utilizá-los para quitar débitos da Contribuição sobre Bens e Serviços (CBS), ainda que os valores tenham sido reconhecidos…",
+        "url": "https://conjur.com.br/2026-dez-17/receita-veda-uso-de-creditos-judiciais-de-pis-e-cofins-para-quitar-cbs/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-17T17:34:39+00:00",
+        "id": "f53c92bcdfb619dca1390095",
+        "canonico": "https://conjur.com.br/2026-dez-17/receita-veda-uso-de-creditos-judiciais-de-pis-e-cofins-para-quitar-cbs/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2023/12/receita-federal-fachada-sede-bra.jpeg"
+      },
+      {
+        "id": "d1f266cf47610c582f4ed453",
+        "data": "2026-12-17",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Cleitinho escolhe Luciana Martins para Secretaria de Agricultura de MG; foco será ampliar renda do produtor e agregar valor à produção",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433247-cleitinho-escolhe-luciana-martins-para-secretaria-de-agricultura-de-mg-foco-sera-ampliar-renda-do-produtor-e-agregar-valor-a-producao.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "resumo": "Com 21 anos de atuação no agronegócio e experiência no cooperativismo, executiva pretende atrair investimentos industriais para o interior mineiro, ampliar exportações e…",
+        "publicadoEm": "2026-12-17T15:36:11",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/luciana-martins-destaque-gbqWz.png"
+      },
+      {
+        "id": "457442fce81ea17974f345d6",
+        "data": "2026-12-17",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "UE eleva previsão de exportação de trigo em 26/27 e projata nova mínima para safra de milho",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433263-ue-eleva-previsao-de-exportacao-de-trigo-em-2627-e-projata-nova-minima-para-safra-de-milho.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "resumo": "PARIS, 17 Dez (Reuters) - A Comissão Europeia elevou, nesta quinta-feira, sua previsão mensal para as exportações de trigo \"soft\" da União Europeia na safra 2026/27, ao…",
+        "publicadoEm": "2026-12-17T15:06:21",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/trigo-nykUY.jpg"
+      },
+      {
+        "id": "3cc1a24851a5b7cb86d0bbee",
+        "data": "2026-12-17",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Incertezas sobre reforma tributária aceleram embarques e adiam novos negócios no agro",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433244-incertezas-sobre-reforma-tributaria-aceleram-embarques-e-adiam-novos-negocios-no-agro.html",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "resumo": "Às vésperas do início da cobrança efetiva da CBS, agentes do mercado antecipam operações comerciais, pressionando a logística do setor, enquanto aguardam definições para…",
+        "publicadoEm": "2026-12-17T15:01:09",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/a4674c4cb4c6942133f96e69b75725b6.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "MAPA",
+        "titulo": "Brasil aproxima cafeicultura de mercado em expansão em Bangladesh",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-aproxima-cafeicultura-de-mercado-em-expansao-em-bangladesh",
+        "resumo": "Encontro promovido pelo Mapa reuniu representantes do setor cafeeiro brasileiro e 15 empresas de Bangladesh, país onde o mercado de café cresce, em média, 15% ao ano",
+        "id": "ade4a977ff446bfb2ebc62d6",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-17T15:26:31-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-aproxima-cafeicultura-de-mercado-em-expansao-em-bangladesh",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/brasil-aproxima-cafeicultura-de-mercado-em-expansao-em-bangladesh/capa-site-1150-x-700-1.png/@@images/51094e38-234e-482d-81d2-23c107401e5b.png"
       }
     ],
     "2026-12-16": [
@@ -3334,6 +3597,26 @@
           "atual": false
         }
       ]
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:17",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 17/2026",
+      "data": "2026-12-15",
+      "assunto": "Dispõe sobre a dispensa de habilitação de que tratam os arts. 161, § 19, inciso II, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, para fins de fruição da suspensão do pagamento da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS no regime aduaneiro especial de drawback, na modalidade de suspensão.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/17142122-ato-conjunto-rfb-cgibs-17-15-12-dou.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:18",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 18/2026",
+      "data": "2026-12-15",
+      "assunto": "Dispõe sobre a autorização para transferência de propriedade de bens importados ou adquiridos no mercado interno ao amparo do Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária – Reporto, antes de decorrido o prazo de cinco anos da ocorrência dos respectivos fatos geradores, de que tratam os arts. 186, § 3º, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/17142125-ato-conjunto-rfb-cgibs-18-15-12-dou-1.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
       "id": "inlabs:52625883",
@@ -12922,6 +13205,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-17T16:01:58+00:00",
+  "atualizadoEm": "2026-12-17T20:37:47+00:00",
   "projetosPendentes": []
 }
