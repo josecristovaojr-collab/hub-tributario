@@ -1,6 +1,251 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-17": [
+      {
+        "data": "2026-12-17",
+        "fonte": "Agência Brasil",
+        "titulo": "Plano para BRB prevê repasse de dívida de R$ 24 bi ao Distrito Federal",
+        "resumo": "A solução para a crise do Banco de Brasília (BRB) prevê a segregação patrimonial de aproximadamente R$ 24 bilhões em obrigações relacionadas a depósitos judiciais e à exposição ao Banco Master, disse nesta sexta-feira…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-17T12:51:00-03:00",
+        "id": "49bfc3e5a9f3600e432623a6",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Agência Brasil",
+        "titulo": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
+        "resumo": "O Banco Central (BC) reduziu pela metade a projeção de crescimento da economia brasileira em 2027, de 1,4% para 0,7%. A revisão ocorre em um cenário de desaceleração da atividade econômica, que também levou a…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-17T10:44:00-03:00",
+        "id": "2bb49550bf4625ef56ba8f57",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Portal Contábeis",
+        "titulo": "STJ discute hoje (17) competência judicial para ações de IBS e CBS",
+        "resumo": "Observatório do STJ se reúne nesta quinta (17), às 16h, para discutir competência judicial e prevenção de litígios sobre IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81881/stj-discute-…",
+        "url": "https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-17T11:15:02-03:00",
+        "id": "9b62e23e50e1ffcee4ae913d",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74796-85d2619fc67eab3791b269fd8c33bb11.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Portal Contábeis",
+        "titulo": "Imposto Seletivo terá regras transitórias em fevereiro",
+        "resumo": "Lei 15.588 define 2 de fevereiro de 2027 como início do regime gradual do Imposto Seletivo. Leia mais em https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
+        "url": "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-17T09:45:02-03:00",
+        "id": "048f0cbc07de50057354c0c9",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74797-256b7ed1415aa3331045dd1dcf87cd21.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "Portal Contábeis",
+        "titulo": "Simples Nacional terá crédito de CBS sobre estoques em 2027",
+        "resumo": "Receita confirma que empresas do Simples que recolherem CBS pelo regime regular poderão aproveitar crédito presumido sobre estoques, conforme requisitos legais. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81877/simples-nacional-tera-credito-de-cbs-sobre-estoques-em-2027/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-17T09:00:02-03:00",
+        "id": "b33ff40b91456fd41de4b187",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74792-1252820b1a7102bdd9d4af1baab187e5.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "JOTA",
+        "titulo": "Receita regulamenta uso de créditos de PIS/Cofins para abater CBS",
+        "resumo": "IN cria pedido prévio para aproveitamento dos saldos credores; advogados apontam restrições para créditos judiciais e riscos de fluxo de caixa",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/receita-regulamenta-como-sera-o-uso-de-creditos-de-pis-cofins-para-abater-cbs",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-17T12:58:55+00:00",
+        "id": "bb9c8a74f9261d5f3e5a8435",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/11/receita-federal-cbs-150x150.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "JOTA",
+        "titulo": "Receita aumenta valores para transações e passa a controlar negociações parciais",
+        "resumo": "Normativo promoveu mudanças no uso de prejuízo fiscal e base negativa de CSLL e manteve prazos processuais",
+        "url": "https://www.jota.info/tributos/receita-aumenta-valores-para-transacoes-e-passa-a-controlar-negociacoes-parciais",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-17T10:04:22+00:00",
+        "id": "99b099d55a4e3bbc9bb09ac4",
+        "imagem": "https://images.jota.info/wp-content/uploads/2025/09/receita-federal-transacao-150x150.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "JOTA",
+        "titulo": "Contencioso tributário brasileiro e uma leitura a partir do relatório da OCDE",
+        "resumo": "Por que a capacidade de administrar controvérsias deve integrar a avaliação do sucesso da reforma tributária brasileira",
+        "url": "https://www.jota.info/opiniao-e-analise/colunas/radar-reforma-tributaria/contencioso-tributario-brasileiro-e-uma-leitura-a-partir-do-relatorio-da-ocde",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-17T08:25:01+00:00",
+        "id": "0595311e5f77a6a622502892",
+        "imagem": "https://images.jota.info/wp-content/uploads/2025/11/close-up-coins-saved-energy-crisis-expenses-1-150x150.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "JOTA",
+        "titulo": "O custo social do adiamento da reforma tributária",
+        "resumo": "Debate sobre prazos de adaptação do setor produtivo precisa incorporar impacto redistributivo da devolução de impostos aos mais pobres",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-17T08:10:15+00:00",
+        "id": "78eb607678b1f264b860fb77",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/01/52807323506-7b18cc41c7-k-150x150.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "ConJur",
+        "titulo": "STF julga decisão que negou adiamento da reforma tributária",
+        "resumo": "O Supremo Tribunal Federal começa a julgar nesta quinta-feira (17/12) os pedidos de adiamento da implementação da reforma tributária em 2027. Os ministros vão decidir se referendam a decisão do relator, Dias Toffoli,…",
+        "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-17T13:13:57+00:00",
+        "id": "d54cbd81b528a133ad31a1c1",
+        "canonico": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2025/08/mg_9368-scaled-1.jpg"
+      },
+      {
+        "data": "2026-12-17",
+        "fonte": "ConJur",
+        "titulo": "Não há ação contra quem não resiste à pretensão nem tem poderes para cumprir",
+        "resumo": "A reforma tributária começa a ser implementada de forma mais concreta no ano que vem, que se inicia em poucas semanas, com a extinção do PIS e da Cofins, e sua substituição pela CBS, e, como se sabe, ainda não se…",
+        "url": "https://conjur.com.br/2026-dez-17/nao-ha-acao-contra-quem-nao-resiste-a-pretensao-nem-tem-poderes-para-adimpli-la/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-17T12:18:33+00:00",
+        "id": "2e63e365fff2fb96dcd92916",
+        "canonico": "https://conjur.com.br/2026-dez-17/nao-ha-acao-contra-quem-nao-resiste-a-pretensao-nem-tem-poderes-para-adimpli-la/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2023/08/hugo-segundo-tarja1.jpeg"
+      },
+      {
+        "id": "a70542d6350731c19779480e",
+        "data": "2026-12-17",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Aprosoja Tocantins faz balanço do triênio 2024-2026 e apresenta perspectivas para a próxima gestão",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433218-aprosoja-tocantins-faz-balanco-do-trienio-2024-2026-e-apresenta-perspectivas-para-a-proxima-gestao.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "resumo": "Atuação na construção de políticas públicas e na defesa dos produtores rurais marcou os últimos três anos, enquanto crédito, segurança jurídica e logística estão entre…",
+        "publicadoEm": "2026-12-17T10:55:31",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/soja-10-oVADH.jpeg"
+      },
+      {
+        "id": "dd18b5a1b456caa81b266a5b",
+        "data": "2026-12-17",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Menor taxação no Brasil favorece gigantes de e-commerce em meio a restrições nos EUA e UE",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433213-menor-taxacao-no-brasil-favorece-gigantes-de-e-commerce-em-meio-a-restricoes-nos-eua-e-ue.html",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Aduana"
+        ],
+        "resumo": "Por Andre Romani SÃO PAULO, 17 Dez (Reuters) - Os brasileiros intensificaram as compras internacionais em plataformas de comércio eletrônico após o fim do imposto de…",
+        "publicadoEm": "2026-12-17T08:05:36",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/brasil-x-eua-ZvQaN.png"
+      },
+      {
+        "id": "90f075a8503b1c6f47dd34ed",
+        "data": "2026-12-17",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "IPPA/Cepea: Índice sobe 3% em novembro, influenciado especialmente por HF",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433202-ippa-cepea-indice-sobe-3-em-novembro-influenciado-especialmente-por-hf.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "resumo": "Em novembro, o Índice de Preços ao Produtor de Grupos de Produtos Agropecuários (IPPA/CEPEA) subiu 2,93% em termos nominais em relação a outubro. Todos os grupos tiveram…",
+        "publicadoEm": "2026-12-17T07:57:20",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/b08d271d35df3ffb3a5a33a282cc71fa.jpg"
+      },
+      {
+        "id": "df5db006d6f4a0c944734643",
+        "data": "2026-12-17",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Estudo com mais de 1 milhão de talhões na Austrália aponta ganhos de produtividade do trigo com rotação de culturas",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433171-estudo-com-mais-de-1-milhao-de-talhoes-na-australia-aponta-ganhos-de-produtividade-do-trigo-com-rotacao-de-culturas.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "resumo": "Levantamento abrange 42,4 milhões de hectares e identifica ganhos médios de 310 kg/ha após o cultivo de leguminosas e de 150 kg/ha após a canola",
+        "publicadoEm": "2026-12-17T07:11:05",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/campos-dourados-ao-amanhecer-OXdYB.png"
+      }
+    ],
     "2026-12-16": [
       {
         "data": "2026-12-16",
@@ -454,8 +699,8 @@ window.radarLocal = {
         "resumo": "Até o fim do próximo ano, preservativos femininos e simuladores médicos de alta fidelidade não pagarão Imposto de Importação. A decisão foi aprovada nesta quarta-feira (16), na 244ª reunião ordinária do Comitê-Executivo…",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Aduana",
@@ -2950,6 +3195,16 @@ window.radarLocal = {
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=515&pagina=66"
     },
     {
+      "id": "mt:decreto:2026:2378",
+      "tipo": "Decreto",
+      "numero": "Decreto nº 2.378/2026",
+      "data": "2026-12-16",
+      "assunto": "Altera o Decreto n° 1.369, de 14 de março de 2025, que institui o Terceiro Programa Extraordinário de Recuperação de Créditos Tributários do Estado de Mato Grosso - Programa REFIS/Extraordinário III e dá outras providências.",
+      "fonte": "IOMAT",
+      "url": "https://iomat.mt.gov.br/legislacao/diario_oficial/detalhes/1056527",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
       "id": "inlabs:52656850",
       "tipo": "Ato Conjunto",
       "numero": "RFB/CGIBS nº 13/2026",
@@ -3058,6 +3313,28 @@ window.radarLocal = {
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F12%2F2026&jornal=600&pagina=15"
+    },
+    {
+      "id": "nfse:nota-tecnica:008",
+      "tipo": "Nota Técnica",
+      "numero": "NT 008 · DANFSe",
+      "data": "2026-12-15",
+      "assunto": "Documentação técnica do Documento Auxiliar da Nota Fiscal de Serviço Eletrônica no contexto da Reforma Tributária.",
+      "fonte": "Portal Nacional da NFS-e",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-20261215-v-1-03-01.pdf/@@display-file/file",
+      "situacao": "Documento técnico.",
+      "versoes": [
+        {
+          "rotulo": "1.03.01",
+          "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-20261215-v-1-03-01.pdf/@@display-file/file",
+          "atual": true
+        },
+        {
+          "rotulo": "1.3",
+          "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf",
+          "atual": false
+        }
+      ]
     },
     {
       "id": "inlabs:52625883",
@@ -4427,23 +4704,6 @@ window.radarLocal = {
           "rotulo": "1.00 · anúncio de publicação",
           "url": "https://www.gov.br/nfse/pt-br/noticias/publicada-a-nota-tecnica-009-da-nfs-e",
           "atual": false
-        }
-      ]
-    },
-    {
-      "id": "nfse:nota-tecnica:008",
-      "tipo": "Nota Técnica",
-      "numero": "NT 008 · DANFSe",
-      "data": "2026-12-02",
-      "assunto": "Documentação técnica do Documento Auxiliar da Nota Fiscal de Serviço Eletrônica no contexto da Reforma Tributária.",
-      "fonte": "Portal Nacional da NFS-e",
-      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf",
-      "situacao": "Documento técnico.",
-      "versoes": [
-        {
-          "rotulo": "1.3",
-          "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf",
-          "atual": true
         }
       ]
     },
@@ -12663,6 +12923,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-17T02:11:50+00:00",
+  "atualizadoEm": "2026-12-17T16:01:58+00:00",
   "projetosPendentes": []
 };
