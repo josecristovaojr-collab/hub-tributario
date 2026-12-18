@@ -11,9 +11,9 @@
           "tributario"
         ],
         "assuntos": [
+          "Aduana",
           "Consumo",
-          "Renda e patrimonio",
-          "Aduana"
+          "Renda e patrimonio"
         ],
         "publicadoEm": "2026-12-18T11:52:00-03:00",
         "id": "b16223dcc4b6419bb815e4e2",
@@ -45,8 +45,8 @@
           "tributario"
         ],
         "assuntos": [
-          "Renda e patrimonio",
-          "Regimes e agro"
+          "Regimes e agro",
+          "Renda e patrimonio"
         ],
         "publicadoEm": "2026-12-18T07:02:00-03:00",
         "id": "4ef68e1c13e02e9cd37e9105",
@@ -180,6 +180,193 @@
         "resumo": "Safra brasileira estimada entre 6 mil e 7 mil toneladas favoreceu as exportações, ampliou a oferta interna e contribuiu para a queda dos preços ao consumidor",
         "publicadoEm": "2026-12-18T11:42:46",
         "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/3be511ae76cc72389ff9992f45c43b40.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Portal Contábeis",
+        "titulo": "REFIS do ICMS 2026 termina nesta sexta-feira (18)",
+        "resumo": "Programa da Paraíba oferece descontos de até 100% em multas e juros para débitos de ICMS . Leia mais em https://www.contabeis.com.br/noticias/81952/refis-do-icms-2026-termina-nesta-sexta-feira-18/",
+        "url": "https://www.contabeis.com.br/noticias/81952/refis-do-icms-2026-termina-nesta-sexta-feira-18/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-18T16:15:01-03:00",
+        "id": "157aa40ae5be458bd5f7f026",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74867-c377b5c1bd75c6f7c5597c4e70e3af42.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Portal Contábeis",
+        "titulo": "Bahia encerra prazo para negociar dívidas com até 95% de desconto",
+        "resumo": "Contribuintes têm até 18 de dezembro para aderir à transação tributária estadual, que reduz multas e juros de débitos inscritos em dívida ativa. Leia mais em https://www.contabeis.com.br/noticias/81944/bahia-encerra-…",
+        "url": "https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-18T16:00:02-03:00",
+        "id": "dabc79a86e56aec6a62a567c",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74859-1d65e286677d66dd6385d1fb3ae0e736.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Portal Contábeis",
+        "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
+        "resumo": "Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-…",
+        "url": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Aduana"
+        ],
+        "publicadoEm": "2026-12-18T15:30:02-03:00",
+        "id": "7fbf725a18a790b194ae6660",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74860-92f99a59a5d884a144a4e2609b8498c9.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Portal Contábeis",
+        "titulo": "Empresas podem destinar parte do IR a projetos sociais",
+        "resumo": "Empresas do Lucro Real podem direcionar parte do Imposto de Renda devido a fundos e projetos incentivados, respeitando os limites legais. Leia mais em https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-…",
+        "url": "https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-18T14:30:01-03:00",
+        "id": "1d7e7dfd7a98e979ad281677",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74856-6607556d5aaec3a62adb477897f91945.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Portal Contábeis",
+        "titulo": "STF mantém cronograma da CBS e do IBS para 2027",
+        "resumo": "STF rejeita pedido de adiamento e mantém a cobrança integral da CBS e a etapa do IBS previstas para 1º de janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-…",
+        "url": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-18T14:15:02-03:00",
+        "id": "fe0261f5cb2c22b0cf018e2b",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74854-11064233566d8f4e7955cfb89be5906b.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "ConJur",
+        "titulo": "Supremo conclui julgamento e mantém cronograma da reforma tributária",
+        "resumo": "A preservação da anterioridade anual na fixação das alíquotas de referência dos novos tributos sobre o consumo assegura uma proteção mínima aos contribuintes contra a surpresa tributária, de modo que o afastamento da…",
+        "url": "https://conjur.com.br/2026-dez-18/stf-conclui-julgamento-e-mantem-cronograma-da-reforma-tributaria/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-18T20:07:34+00:00",
+        "id": "8439b434f8a86cf0aa0c71c2",
+        "canonico": "https://conjur.com.br/2026-dez-18/stf-conclui-julgamento-e-mantem-cronograma-da-reforma-tributaria/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2025/05/imposto-tributo-reforma-tributaria-300x200-1.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "ConJur",
+        "titulo": "Crédito presumido de CBS e IBS para produtor rural tem percentuais definidos",
+        "resumo": "O Ministério da Fazenda e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) divulgaram os percentuais aplicáveis ao cálculo dos créditos presumidos da Contribuição sobre Bens e Serviços (CBS) e do IBS nas…",
+        "url": "https://conjur.com.br/2026-dez-18/portaria-define-percentuais-de-credito-presumido-para-cbs-e-ibs-para-produtor-rural/",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Regimes e agro",
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-18T19:52:19+00:00",
+        "id": "37fde276141098291713efdc",
+        "canonico": "https://conjur.com.br/2026-dez-18/portaria-define-percentuais-de-credito-presumido-para-cbs-e-ibs-para-produtor-rural/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/12/produtor-rural-pixabaymelquizedequesousa-harvest-9554553_1920.jpg"
+      },
+      {
+        "id": "66c6bee7d51085b07857af9c",
+        "data": "2026-12-18",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Em Goiás, estabelecimentos agropecuários devem solicitar renovação de licença à Agrodefesa até 31 de dezembro",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433323-em-goias-estabelecimentos-agropecuarios-devem-solicitar-renovacao-de-licenca-a-agrodefesa-ate-31-de-dezembro.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ],
+        "resumo": "Procedimento deve ser feito pelo Sistema de Defesa Agropecuária (Sidago) e vale para casas agropecuárias, granjas, indústrias de produtos de origem animal e outros…",
+        "publicadoEm": "2026-12-18T13:50:50",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/agroindustria-njAbn.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal amplia lista de benefícios tributários da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi)",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria-dirbi-1",
+        "resumo": "Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027",
+        "id": "f67e7e5cb73a01dbef9d6ab0",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-18T14:25:00-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria-dirbi-1"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "MAPA",
+        "titulo": "Ministro André de Paula destaca avanços no setor agropecuário e enfatiza crescimento exponencial do agro nos últimos quatro anos",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-destaca-avancos-no-setor-agropecuario-em-seu-mandato-e-enfatiza-crescimento-exponencial-do-agro-nos-ultimos-quatro-anos",
+        "resumo": "Abertura de 736 mercados internacionais, modernização da defesa agropecuária, ampliação do crédito rural, investimentos em infraestrutura e inovação estão entre os resultados do Mapa no período",
+        "id": "b5ee79f9e4c88fff705ad80c",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-18T17:16:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-destaca-avancos-no-setor-agropecuario-em-seu-mandato-e-enfatiza-crescimento-exponencial-do-agro-nos-ultimos-quatro-anos",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-destaca-avancos-no-setor-agropecuario-em-seu-mandato-e-enfatiza-crescimento-exponencial-do-agro-nos-ultimos-quatro-anos/retrospectiva-ministro-banner-top.png/@@images/7f0f864a-cc8b-4b3d-8584-d5e7f299b1ef.png"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "MAPA",
+        "titulo": "Valor Bruto da Produção agropecuária está estimado em R$ 1,49 trilhão em novembro",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/valor-bruto-da-producao-agropecuaria-esta-estimado-em-r-1-49-trilhao-em-novembro",
+        "resumo": "Soja, milho e bovinos têm maior participação no indicador, que registra recuo de 2,4% em relação a 2025",
+        "id": "6b13f64b8145d4fea1ef9b99",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-18T15:43:09-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/valor-bruto-da-producao-agropecuaria-esta-estimado-em-r-1-49-trilhao-em-novembro",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/valor-bruto-da-producao-agropecuaria-esta-estimado-em-r-1-49-trilhao-em-novembro/capa-site-1150-x-700-2.png/@@images/695bedd5-7d05-479e-9b94-f558afc3f58b.png"
       }
     ],
     "2026-12-17": [
@@ -3546,6 +3733,138 @@
   },
   "normas": [
     {
+      "id": "inlabs:52729219",
+      "tipo": "Portaria",
+      "numero": "SOF/MPO nº 579/2026",
+      "data": "2026-12-18",
+      "assunto": "Dispõe sobre as classificações orçamentárias por natureza de receita e por fonte/destinação de recursos para aplicação no âmbito da União.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Planejamento e Orçamento/Secretaria de Orçamento Federal",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52729219",
+          "data": "2026-12-18",
+          "secao": "DO1",
+          "edicao": "238",
+          "pagina": "374",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=515&pagina=374"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=515&pagina=374"
+    },
+    {
+      "id": "inlabs:52729378",
+      "tipo": "Resolução",
+      "numero": "DICOL/SUDAM nº 2073/2026",
+      "data": "2026-12-18",
+      "assunto": "Aprova pleitos de Reinvestimento de 30% do Imposto de Renda da Pessoa Jurídica (IRPJ).",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento da Amazônia/Diretoria Colegiada",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52729378",
+          "data": "2026-12-18",
+          "secao": "DO1",
+          "edicao": "238",
+          "pagina": "314",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=515&pagina=314"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=515&pagina=314"
+    },
+    {
+      "id": "inlabs:52730741",
+      "tipo": "Ato Declaratório",
+      "numero": "INTERPRETATIVO RFB nº 9/2026",
+      "data": "2026-12-18",
+      "assunto": "Dispõe sobre a manutenção da eficácia de atos declaratórios executivos de habilitação e coabilitação e das autorizações para aquisição de veículos nas hipóteses que especifica, para fins de fruição dos benefícios fiscais e regimes especiais de tributação disciplinados pela legislação da Contribuição sobre Bens e Serviços e do Imposto Seletivo.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52730741",
+          "data": "2026-12-18",
+          "secao": "DO1",
+          "edicao": "238",
+          "pagina": "207",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=515&pagina=207"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=515&pagina=207"
+    },
+    {
+      "id": "inlabs:52733372",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 137/2026",
+      "data": "2026-12-18",
+      "assunto": "Altera o Ato COTEPE/ICMS nº 5, de 10 de janeiro de 2020, que divulga relação de contribuintes credenciados pelas Unidades Federadas para usufruir dos benefícios fiscais previstos no Convênio ICMS 03/18.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52733372",
+          "data": "2026-12-18",
+          "secao": "DO1",
+          "edicao": "238",
+          "pagina": "206",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=515&pagina=206"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=515&pagina=206"
+    },
+    {
+      "id": "inlabs:52733378",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 138/2026",
+      "data": "2026-12-18",
+      "assunto": "Altera o Ato COTEPE/ICMS n° 36, de 30 de junho de 2021, que divulga relação de contribuintes credenciados e anuídos pelas Unidades Federadas para usufruir do Regime Especial previsto no Convênio ICMS nº 49/24.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52733378",
+          "data": "2026-12-18",
+          "secao": "DO1",
+          "edicao": "238",
+          "pagina": "206",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=515&pagina=206"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=515&pagina=206"
+    },
+    {
+      "id": "inlabs:52762786",
+      "tipo": "Lei Complementar",
+      "numero": "Lei Complementar nº 242/2026",
+      "data": "2026-12-18",
+      "assunto": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025; e dá outras providências.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Atos do Poder Legislativo",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52762786",
+          "data": "2026-12-18",
+          "secao": "DO1E",
+          "edicao": "238-B",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=601&pagina=1"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=601&pagina=1"
+    },
+    {
       "id": "inlabs:52708561",
       "tipo": "Portaria",
       "numero": "MCID nº 1754/2026",
@@ -3610,6 +3929,94 @@
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=601&pagina=2"
+    },
+    {
+      "id": "inlabs:52701139",
+      "tipo": "Portaria",
+      "numero": "MF nº 3709/2026",
+      "data": "2026-12-17",
+      "assunto": "Aprova o Regimento Interno da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52701139",
+          "data": "2026-12-17",
+          "secao": "DO1E",
+          "edicao": "237-D",
+          "pagina": "16",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=603&pagina=16"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=603&pagina=16"
+    },
+    {
+      "id": "inlabs:52701145",
+      "tipo": "Portaria",
+      "numero": "REGIMENTO RFB_ nº 003/2026",
+      "data": "2026-12-17",
+      "assunto": "Art. 97. À Divisão de Curadoria e Análise dos Dados do Crédito Tributário compete realizar o acompanhamento, a curadoria e a análise dos dados da gestão do crédito tributário, inclusive a apuração dos créditos tributários a receber e o seu encaminhamento tempestivo para fins de registro contábil pela Coordenação-Geral de Programação e Logística. Art. 98. À Divisão de Planejamento do Crédito Tributário compete gerir e executar as atividades relativas ao planejamento operacional, ao controle e à avaliação dos processos de trabalho da gestão do crédito tributário, conforme diretrizes definidas pela Coordenação-Geral de Planejamento, Organização e Avaliação Institucional, inclusive a gestão do conhecimento, e à divulgação da agenda tributária e dos indicadores econômicos de interesse tributári",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52701145",
+          "data": "2026-12-17",
+          "secao": "DO1E",
+          "edicao": "237-D",
+          "pagina": "23",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=603&pagina=23"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=603&pagina=23"
+    },
+    {
+      "id": "inlabs:52718519",
+      "tipo": "Portaria",
+      "numero": "MF/CGIBS nº 17/2026",
+      "data": "2026-12-17",
+      "assunto": "Define e divulga os percentuais aplicáveis, no ano de 2027, para cálculo do crédito presumido da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS, nas aquisições de bens e serviços de produtor rural ou de produtor rural integrado, não contribuintes.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52718519",
+          "data": "2026-12-17",
+          "secao": "DO1E",
+          "edicao": "237-D",
+          "pagina": "16",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=603&pagina=16"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=603&pagina=16"
+    },
+    {
+      "id": "inlabs:52718540",
+      "tipo": "Portaria",
+      "numero": "MF/CGIBS nº 16/2026",
+      "data": "2026-12-17",
+      "assunto": "Define e divulga os percentuais aplicáveis no ano de 2027 para cálculo do crédito presumido da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS nas aquisições de serviço de transporte de carga de transportador autônomo pessoa física não contribuinte ou inscrito como microempreendedor individual - MEI.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52718540",
+          "data": "2026-12-17",
+          "secao": "DO1E",
+          "edicao": "237-D",
+          "pagina": "16",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=603&pagina=16"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=603&pagina=16"
     },
     {
       "id": "inlabs:52671553",
@@ -3986,6 +4393,17 @@
           "numero": "Ato Tecnico Conjunto ATC 16 assinado CGIBS e RFB (2) (.zip 807,74 KBytes)",
           "url": "https://www.cgibs.gov.br/upload/arquivos/202612/18123402-ato-tecnico-conjunto-atc-16-assinado-cgibs-e-rfb-2.zip",
           "descricao": "Pacote técnico disponibilizado no catálogo oficial."
+        }
+      ],
+      "dou": [
+        {
+          "id": "52699966",
+          "data": "2026-12-17",
+          "secao": "DO1E",
+          "edicao": "237-D",
+          "pagina": "67",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=603&pagina=67"
         }
       ]
     },
@@ -13528,7 +13946,7 @@
       "movimentacao": "2026-12-08",
       "assunto": "Propõe ajustes no IBS e na CBS para produtores rurais, cooperativas, insumos agropecuários e obrigações acessórias.",
       "casa": "Câmara dos Deputados",
-      "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+      "situacao": "Aguardando Autorização do Despacho",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662753",
       "codigo": 2662753,
       "numeroApi": 337,
@@ -13576,6 +13994,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-18T15:56:17+00:00",
+  "atualizadoEm": "2026-12-18T20:34:49+00:00",
   "projetosPendentes": []
 }
