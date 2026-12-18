@@ -1,6 +1,188 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-18": [
+      {
+        "data": "2026-12-18",
+        "fonte": "Agência Brasil",
+        "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+        "resumo": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Renda e patrimonio",
+          "Aduana"
+        ],
+        "publicadoEm": "2026-12-18T11:52:00-03:00",
+        "id": "b16223dcc4b6419bb815e4e2",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Agência Brasil",
+        "titulo": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
+        "resumo": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado. Os dados foram divulgados nesta sexta-feira (18) pelo Banco…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-18T10:27:00-03:00",
+        "id": "b9ca0a130e906b21013f99be",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Agência Brasil",
+        "titulo": "Empresas têm até esta sexta para pagar segunda parcela do 13º",
+        "resumo": "Empresas e órgãos públicos têm até esta sexta-feira (18) para pagar a segunda parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação natalina pode ser…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio",
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-18T07:02:00-03:00",
+        "id": "4ef68e1c13e02e9cd37e9105",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Portal Contábeis",
+        "titulo": "Reporto: Receita e CGIBS regulamentam transferência de bens",
+        "resumo": "Ato conjunto estabelece regras para transferir bens adquiridos com suspensão de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
+        "url": "https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-18T11:30:02-03:00",
+        "id": "46fceebd40266e8145f1f2ea",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Portal Contábeis",
+        "titulo": "Segunda parcela do 13º salário deve ser paga nesta sexta",
+        "resumo": "Empresas têm até 18 de dezembro para depositar a segunda parcela do décimo terceiro; pagamento inclui descontos de INSS e Imposto de Renda , quando aplicáveis. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81928/segunda-parcela-do-13o-salario-deve-ser-paga-nesta-sexta/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-18T10:45:01-03:00",
+        "id": "e7b6fc7355c58e444369b3cb",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74843-e82424940ab95cdec02a4e11910e318a.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Portal Contábeis",
+        "titulo": "Dirbi passa a incluir 38 novos benefícios fiscais",
+        "resumo": "Receita Federal atualiza lista da Dirbi e estabelece novas informações obrigatórias a partir de 2027. Leia mais em https://www.contabeis.com.br/noticias/81929/dirbi-passa-a-incluir-38-novos-beneficios-fiscais/",
+        "url": "https://www.contabeis.com.br/noticias/81929/dirbi-passa-a-incluir-38-novos-beneficios-fiscais/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-18T09:30:02-03:00",
+        "id": "ad6b78fd5973ae799abc2080",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74844-d696a58f643cf6b79fb90945c1672db5.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Portal Contábeis",
+        "titulo": "DANFSe: versão 1.03.01 corrige ajustes do ISSQN",
+        "resumo": "Foto: SumUp / Unsplash · Licença Unsplash Revisão da NT 008 corrige a fórmula de deduções e reduções do ISSQN no DANFSe. Confira o ajuste e o que verificar nos sistemas emissores Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81922/danfse-versao-1-03-01-corrige-ajustes-do-issqn/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-18T09:15:02-03:00",
+        "id": "d00d15db20b9064db40c539f",
+        "imagem": "https://images.unsplash.com/photo-1735825764460-c5dec05d6253?cs=srgb&ixid=M3wxMTAzOTcwfDB8MXxzZWFyY2h8Nnx8aW52b2ljZXxlbnwxfDB8fHwxNzk3NTkyMzQwfDA&ixlib=rb-4.1.0&w=1740&fm=jpg&q=88&fit=crop&h=900&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "JOTA",
+        "titulo": "Setor de saneamento teme bitributação e aumento de preços com a reforma tributária em 2027",
+        "resumo": "Associação envia ofícios ao governo e pede medidas emergenciais sobre cashback e cobrança da CBS em janeiro",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/setor-de-saneamento-teme-bitributacao-e-aumento-de-precos-com-a-reforma-tributaria-em-2027",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-18T13:07:29+00:00",
+        "id": "9f638ffecd85a9389d2e3994",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/saneamento-basico-reforma-tributaria-150x150.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "JOTA",
+        "titulo": "Carf mantém cobranças de IRPJ e CSLL por transferência de ágio",
+        "resumo": "Exclusões das bases de cálculo dos tributos foram realizadas por uma empresa que não participou do evento societário",
+        "url": "https://www.jota.info/tributos/carf-mantem-cobrancas-de-irpj-e-csll-por-transferencia-de-agio",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-18T10:02:45+00:00",
+        "id": "6247cdc57e54182d7f2c6288",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/09/fabricacao-embalagens-aluminio-magnific-150x150.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "JOTA",
+        "titulo": "Reforma tributária e contratos públicos: o desafio do reequilíbrio",
+        "resumo": "LC 214/2025 fixa critérios e prazo de 90 dias para a revisão de contratos diante da reforma",
+        "url": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/reforma-tributaria-e-contratos-publicos-o-desafio-do-reequilibrio",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-18T08:00:48+00:00",
+        "id": "6ae1dcc86e9ae2c9f43ebb61",
+        "canonico": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/reforma-tributaria-e-contratos-publicos-o-desafio-do-reequilibrio",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/19612.jpg"
+      },
+      {
+        "id": "761ee24e61fdb98a20c50734",
+        "data": "2026-12-18",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Produção recorde de noz-pecã abre perspectivas de expansão para 2027",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433302-producao-recorde-de-noz-peca-abre-perspectivas-de-expansao-para-2027.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "resumo": "Safra brasileira estimada entre 6 mil e 7 mil toneladas favoreceu as exportações, ampliou a oferta interna e contribuiu para a queda dos preços ao consumidor",
+        "publicadoEm": "2026-12-18T11:42:46",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/3be511ae76cc72389ff9992f45c43b40.jpg"
+      }
+    ],
     "2026-12-17": [
       {
         "data": "2026-12-17",
@@ -3787,6 +3969,24 @@ window.radarLocal = {
           "pagina": "2",
           "natureza": "publicação original",
           "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=601&pagina=2"
+        }
+      ]
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-sufis-cgibs-diretoria-executiva:2026:16",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA nº 16/2026",
+      "data": "2026-12-15",
+      "assunto": "Dispõe sobre a aprovação, pela Secretaria Especial da Receita Federal do Brasil – RFB e pelo Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, da documentação técnica da Nota Fiscal Eletrônica - NF-e, modelo 55, e da Nota Fiscal de Consumidor Eletrônica - NFC-e, modelo 65.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/18063654-acesse-a-nt-2025-002-v1-61-rtc-nf-e-ibs-cbs-is-atc-16-cgibs-e-rfb-1.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "aprova",
+          "numero": "Ato Tecnico Conjunto ATC 16 assinado CGIBS e RFB (2) (.zip 807,74 KBytes)",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/18123402-ato-tecnico-conjunto-atc-16-assinado-cgibs-e-rfb-2.zip",
+          "descricao": "Pacote técnico disponibilizado no catálogo oficial."
         }
       ]
     },
@@ -13377,6 +13577,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-18T01:15:47+00:00",
+  "atualizadoEm": "2026-12-18T15:56:17+00:00",
   "projetosPendentes": []
 };
