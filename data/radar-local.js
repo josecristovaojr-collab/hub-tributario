@@ -1,6 +1,72 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-19": [
+      {
+        "data": "2026-12-19",
+        "fonte": "Portal Contábeis",
+        "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
+        "resumo": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-…",
+        "url": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-19T09:00:01-03:00",
+        "id": "4b35454b2b0b2e60ba07e08a",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74730-bc06c03e789d9f9e6ea5e78bcb168325.jpg"
+      },
+      {
+        "data": "2026-12-19",
+        "fonte": "JOTA",
+        "titulo": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
+        "resumo": "Entre as capitais, apenas São Paulo se manifestou pela inclusão dos novos tributos na base do ISS",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-19T13:12:56+00:00",
+        "id": "e76c2a4c1c01ffce128d3a41",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/calculadora-transicao-reforma-tributaria-150x150.jpg"
+      },
+      {
+        "data": "2026-12-19",
+        "fonte": "JOTA",
+        "titulo": "Carf mantém contribuição previdenciária por atuação de médicos em sociedade em conta de participação",
+        "resumo": "Colegiado entendeu que participação dos médicos configurava prestação de serviço a hospital",
+        "url": "https://www.jota.info/tributos/carf-mantem-contribuicao-previdenciaria-por-atuacao-de-medicos-em-sociedade-em-conta-de-participacao",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-19T09:19:22+00:00",
+        "id": "382d03e62d31927541d00363",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/04/wallpaper-vignette-standing-medical-occupation-150x150.jpg"
+      },
+      {
+        "data": "2026-12-19",
+        "fonte": "JOTA",
+        "titulo": "Transação tributária exige transparência no cálculo da capacidade de pagamento",
+        "resumo": "Em um ambiente de crescente cooperação entre Fisco e contribuinte, efetividade da negociação depende de critérios compreensíveis",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/transacao-tributaria-exige-transparencia-no-calculo-da-capacidade-de-pagamento",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-19T08:20:45+00:00",
+        "id": "666ca96b8d7134c78d99f8e2",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/24833-150x150.jpg"
+      }
+    ],
     "2026-12-18": [
       {
         "data": "2026-12-18",
@@ -14066,6 +14132,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-19T01:03:58+00:00",
+  "atualizadoEm": "2026-12-19T15:11:31+00:00",
   "projetosPendentes": []
 };
