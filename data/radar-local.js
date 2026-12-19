@@ -65,6 +65,22 @@ window.radarLocal = {
         "publicadoEm": "2026-12-19T08:20:45+00:00",
         "id": "666ca96b8d7134c78d99f8e2",
         "imagem": "https://images.jota.info/wp-content/uploads/2026/12/24833-150x150.jpg"
+      },
+      {
+        "data": "2026-12-19",
+        "fonte": "JOTA",
+        "titulo": "Receita e Comitê ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+        "resumo": "Tributaristas avaliam que medida dá fôlego ao caixa das empresas, mas apontam dúvidas sobre o uso de créditos",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/receita-e-comite-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-19T18:14:16+00:00",
+        "id": "3e81cb6c90f50d3871ef7423",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/05/barreirinhas-pulso-da-reforma-150x150.jpg"
       }
     ],
     "2026-12-18": [
@@ -14132,6 +14148,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-19T15:11:31+00:00",
+  "atualizadoEm": "2026-12-19T19:54:57+00:00",
   "projetosPendentes": []
 };
