@@ -223,8 +223,8 @@
           "tributario"
         ],
         "assuntos": [
-          "Consumo",
-          "Aduana"
+          "Aduana",
+          "Consumo"
         ],
         "publicadoEm": "2026-12-18T15:30:02-03:00",
         "id": "7fbf725a18a790b194ae6660",
@@ -309,8 +309,8 @@
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Política agrícola e crédito"
+          "Política agrícola e crédito",
+          "Produção e safra"
         ],
         "resumo": "Procedimento deve ser feito pelo Sistema de Defesa Agropecuária (Sidago) e vale para casas agropecuárias, granjas, indústrias de produtos de origem animal e outros…",
         "publicadoEm": "2026-12-18T13:50:50",
@@ -367,6 +367,55 @@
         "publicadoEm": "2026-12-18T15:43:09-03:00",
         "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/valor-bruto-da-producao-agropecuaria-esta-estimado-em-r-1-49-trilhao-em-novembro",
         "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/valor-bruto-da-producao-agropecuaria-esta-estimado-em-r-1-49-trilhao-em-novembro/capa-site-1150-x-700-2.png/@@images/695bedd5-7d05-479e-9b94-f558afc3f58b.png"
+      },
+      {
+        "id": "2bcd2e15cf1dee26ec5cb777",
+        "data": "2026-12-18",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Governo de SP vai renovar incentivos fiscais de ICMS para o agro paulista em 2027",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433347-governo-de-sp-vai-renovar-incentivos-fiscais-de-icms-para-o-agro-paulista-em-2027.html",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "resumo": "Medida garante previsibilidade ao setor produtivo, estimula investimentos e fortalece a competitividade das cadeias produtivas paulistas",
+        "publicadoEm": "2026-12-18T17:52:43",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/trator-WFVYb.jpg"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+        "resumo": "Em oito páginas de perguntas e respostas, o material explica o novo tributo federal, vigente a partir de 1º de janeiro de 2027, e leva o leitor direto ao artigo da lei que sustenta cada resposta",
+        "id": "049bb084edf135a66850926d",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-18T18:54:49-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria"
+      },
+      {
+        "data": "2026-12-18",
+        "fonte": "Conab",
+        "titulo": "Distribuição das chuvas evidencia contraste entre Nordeste e Centro-Sul",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/distribuicao-das-chuvas-evidencia-contraste-entre-nordeste-e-centro-sul",
+        "resumo": "Boletim da Conab apresenta os efeitos da restrição hídrica no Nordeste e do excesso de chuva no Centro-Sul; condições interferiram no ritmo do plantio e desenvolvimento dos cultivos de primeira safra",
+        "id": "a07f2abde791d17da701de49",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-18T18:31:00-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/distribuicao-das-chuvas-evidencia-contraste-entre-nordeste-e-centro-sul",
+        "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/distribuicao-das-chuvas-evidencia-contraste-entre-nordeste-e-centro-sul/17-12-26-bma-de-dezembro-4-bma_destaque-novo-site.png/@@images/170dc5e3-a2b5-4b2a-9dc2-688d8b6f7a4d.png"
       }
     ],
     "2026-12-17": [
@@ -3863,6 +3912,28 @@
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=601&pagina=1"
+    },
+    {
+      "id": "inlabs:52758451",
+      "tipo": "Portaria",
+      "numero": "MPO NA nº 582/2026",
+      "data": "2026-12-18",
+      "assunto": "ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia e Inovação UNIDADE: 24209 - Centro Nacional de Tecnologia Eletrônica Avançada - S.A. - CEITEC ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 2324 Inovação nas Empresas para uma Nova Industrialização 1.523 Atividades 2324 6432 Pesquisa, Desenvolvimento, Fabricação e Comercialização de Componentes Semicondutores 19 572 1.523 2324 6432 0001 Pesquisa, Desenvolvimento, Fabricação e Comercialização de Componentes Semicondutores - Nacional 19 572 1.523 F 3-ODC 2 90 0 1000 1.502 F 4-INV 2 90 0 3050 21 TOTAL - FISCAL 1.523 TOTAL - SEGURIDADE 0 TOTAL - GERAL 1.523 ÓRGÃO: 25000 - Ministério da Fazenda UNI",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Planejamento e Orçamento/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52758451",
+          "data": "2026-12-18",
+          "secao": "DO1E",
+          "edicao": "238-D",
+          "pagina": "47",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=603&pagina=47"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18%2F12%2F2026&jornal=603&pagina=47"
     },
     {
       "id": "inlabs:52708561",
@@ -13994,6 +14065,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-18T20:34:49+00:00",
+  "atualizadoEm": "2026-12-19T01:03:58+00:00",
   "projetosPendentes": []
 }
