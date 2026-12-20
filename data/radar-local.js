@@ -1,6 +1,24 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-20": [
+      {
+        "data": "2026-12-20",
+        "fonte": "Portal Contábeis",
+        "titulo": "IRPF 2026: Receita abre consulta a 141.594 restituições em 22 de dezembro",
+        "resumo": "Receita abre a consulta ao lote residual do IRPF em 22 de dezembro. Confira quem pode receber, quando ocorre o pagamento e como corrigir falhas no crédito. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81960/irpf-2026-receita-abre-consulta-a-141-594-restituicoes-em-22-de-dezembro/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-20T10:30:01-03:00",
+        "id": "cf2a84eda41cadee1f36f2d5",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74875-f7d9bb02d4c97b77452c64caf14dff94.jpg"
+      }
+    ],
     "2026-12-19": [
       {
         "data": "2026-12-19",
@@ -89,14 +107,14 @@ window.radarLocal = {
         "resumo": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que…",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Consumo",
-          "Renda e patrimonio",
           "Fiscal operacional",
-          "Produção e safra"
+          "Produção e safra",
+          "Renda e patrimonio"
         ],
         "publicadoEm": "2026-12-19T18:20:00-03:00",
         "id": "9d4be93df6e9f2bb90a5ef44",
@@ -109,13 +127,13 @@ window.radarLocal = {
         "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos…",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Consumo",
-          "Renda e patrimonio",
-          "Produção e safra"
+          "Produção e safra",
+          "Renda e patrimonio"
         ],
         "publicadoEm": "2026-12-19T17:26:00-03:00",
         "id": "79b778f8b0fed830b4701fe1",
@@ -14204,6 +14222,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-20T00:30:52+00:00",
+  "atualizadoEm": "2026-12-20T15:27:43+00:00",
   "projetosPendentes": []
 };
