@@ -80,6 +80,62 @@
         "publicadoEm": "2026-12-19T18:14:16+00:00",
         "id": "3e81cb6c90f50d3871ef7423",
         "imagem": "https://images.jota.info/wp-content/uploads/2026/05/barreirinhas-pulso-da-reforma-150x150.jpg"
+      },
+      {
+        "data": "2026-12-19",
+        "fonte": "Agência Brasil",
+        "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+        "resumo": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Renda e patrimonio",
+          "Fiscal operacional",
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-19T18:20:00-03:00",
+        "id": "9d4be93df6e9f2bb90a5ef44",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo"
+      },
+      {
+        "data": "2026-12-19",
+        "fonte": "Agência Brasil",
+        "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+        "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Renda e patrimonio",
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-19T17:26:00-03:00",
+        "id": "79b778f8b0fed830b4701fe1",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria"
+      },
+      {
+        "data": "2026-12-19",
+        "fonte": "ConJur",
+        "titulo": "Governo vai propor ao STF adiar início da reforma tributária para março",
+        "resumo": "O Ministério da Fazenda informou neste sábado (19/11) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal um acordo nos…",
+        "url": "https://conjur.com.br/2026-dez-19/governo-vai-propor-ao-stf-adiar-inicio-da-reforma-triutaria-para-marco/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-19T22:58:24+00:00",
+        "id": "f17098a3026fb04b47d1ca0a",
+        "canonico": "https://conjur.com.br/2026-dez-19/governo-vai-propor-ao-stf-adiar-inicio-da-reforma-triutaria-para-marco/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/12/Ministerio-da-Fazenda-Pedro-Franca-Agencia-Senado.jpg"
       }
     ],
     "2026-12-18": [
@@ -14147,6 +14203,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-19T19:54:57+00:00",
+  "atualizadoEm": "2026-12-20T00:30:52+00:00",
   "projetosPendentes": []
 }
