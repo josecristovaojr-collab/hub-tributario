@@ -1,6 +1,246 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-21": [
+      {
+        "data": "2026-12-21",
+        "fonte": "Agência Brasil",
+        "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+        "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Renda e patrimonio",
+          "Regimes e agro",
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-21T14:46:00-03:00",
+        "id": "af7c153d58386711870d8b61",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "Portal Contábeis",
+        "titulo": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
+        "resumo": "Decisão de Dias Toffoli fixa 1º de março de 2027 para a nova cobrança e mantém as regras atuais em janeiro e fevereiro. O acordo segue para exame do Plenário. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-21T15:45:01-03:00",
+        "id": "3b90152b923297211064cad3",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74892-91e596be192c116bee6dd8dd641910bb.jpg"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "Portal Contábeis",
+        "titulo": "Balanço de 2026: mudanças que afetam empresas e trabalhadores",
+        "resumo": "Veja as principais mudanças tributárias e trabalhistas de 2026, do IR zero até R$ 5 mil à adaptação à reforma tributária e às regras para 2027. Leia mais em https://www.contabeis.com.br/noticias/80369/balanco-…",
+        "url": "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-21T15:00:02-03:00",
+        "id": "1dc8381b994c40fefafe0d19",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-73268-b5689f1e6fde6bcb6d2b9f9d6c0a6472.jpg"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "Portal Contábeis",
+        "titulo": "Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária",
+        "resumo": "Foto: Microsoft 365 / Unsplash · Licença Unsplash Entenda como IBS e CBS entram no Simples Nacional em 2027, quando podem ser recolhidos fora do DAS e quais são as novas regras para o MEI . Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-21T12:00:02-03:00",
+        "id": "f259be37c881833d0d829fa9",
+        "imagem": "https://images.unsplash.com/photo-1664575602276-acd073f104c1?cs=srgb&ixid=M3wxMTAzOTcwfDB8MXxzZWFyY2h8MXx8YnVzaW5lc3MlMjBhY2NvdW50aW5nfGVufDF8MHx8fDE3OTY4MTkxNzF8MA&ixlib=rb-4.1.0&w=1740&fm=jpg&q=88&fit=crop&h=900&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "Portal Contábeis",
+        "titulo": "Dezembro: prazos de PGDAS-D, DCTFWeb, DeCripto, DME e DOI",
+        "resumo": "Dezembro termina com prazos para entrega de declarações do Simples Nacional , informações fiscais e operações com criptoativos, dinheiro em espécie e imóveis. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81447/dezembro-prazos-de-pgdas-d-dctfweb-decripto-dme-e-doi/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-21T10:00:02-03:00",
+        "id": "fbf084ec176a5027c2836695",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74360-eae9d01b90e7aa264a9145ff5bc0767b.jpg"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "JOTA",
+        "titulo": "Dias Toffoli homologa acordo para que CBS seja cobrada a partir de 1º de março",
+        "resumo": "Decisão será analisada pelos demais ministros entre essa segunda-feira (21/12) e terça-feira (22/12)",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-21T18:13:32+00:00",
+        "id": "09d1aea7ab3c7912eecb2f3b",
+        "canonico": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/dias-toffoli-adia-reforma-tributaria.jpg"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "JOTA",
+        "titulo": "A importância do diferimento para o agronegócio",
+        "resumo": "Tratar diferimento como se arrecadação fosse é grave erro conceitual cometido por quem deveria zelar pela boa interpretação de questões tributárias",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/a-importancia-do-diferimento-para-o-agronegocio",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-21T11:54:27+00:00",
+        "id": "aaff5fa53b1fac282555fd29",
+        "imagem": "https://portal.jota.info/wp-content/uploads/2026/12/lavoura-propriedade-rural-150x150.jpg"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "JOTA",
+        "titulo": "Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP",
+        "resumo": "Decisão concedendo tutela antecipada é a primeira sobre o assunto em segunda instância que se tem conhecimento em SP",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/desembargador-suspende-inclusao-de-ibs-e-cbs-na-base-de-calculo-do-iss-de-sp",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-21T10:21:08+00:00",
+        "id": "29a0e169cfbb2344aab00c5e",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/homem-limpando-escada-150x150.jpg"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "ConJur",
+        "titulo": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
+        "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal, homologou nesta segunda-feira (21/12) um acordo firmado entre a União, o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e entidades representativas do setor…",
+        "url": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-21T18:47:53+00:00",
+        "id": "657c8f4e9c7dd0a5c5c7b924",
+        "canonico": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2025/09/54322484262_393a6ae833_c-300x200-1.jpg"
+      },
+      {
+        "id": "7a77e2b5014f53e1648df692",
+        "data": "2026-12-21",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Toffoli adia cobrança da CBS para março de 2027 e dá mais dois meses de adaptação ao agronegócio",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433415-toffoli-adia-cobranca-da-cbs-para-marco-de-2027-e-da-mais-dois-meses-de-adaptacao-ao-agronegocio.html",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "resumo": "Decisão tem efeito imediato, mas ainda depende de aval do plenário do STF; mudança interfere no planejamento da comercialização de grãos, gado e insumos agrícolas",
+        "publicadoEm": "2026-12-21T16:10:19",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/agro-impostos-producao-1m8ef.jpg"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "Conab",
+        "titulo": "AVISO DE PAUTA – Safra de Cana-de-Açúcar",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/aviso-de-pauta-2013-safra-de-cana-de-acucar-3",
+        "resumo": "A Companhia Nacional de Abastecimento (Conab) divulga, nesta terça-feira (22), a partir das 9h, o 3º Levantamento da Safra de Cana-de-Açúcar 2026/27.",
+        "id": "9b856b2fedc2a52db685f1b3",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-21T10:56:43-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/aviso-de-pauta-2013-safra-de-cana-de-acucar-3",
+        "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/aviso-de-pauta-2013-safra-de-cana-de-acucar-3/aviso-de-pauta-1-4.png/@@images/e353e621-c2c1-4dc8-8775-2479c0ad20af.png"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "MAPA",
+        "titulo": "Abertura de mercado agropecuário para o Brasil na Turquia",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-turquia",
+        "resumo": "Com este anúncio, o agronegócio brasileiro alcança 737 aberturas de mercado em 102 destinos desde o início de 2023",
+        "id": "261d72eac0faf1b8ae401bdb",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-21T15:33:05-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-turquia",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-turquia/capa-site-1150-x-700-1.png/@@images/0da500c3-b591-4307-8464-2746ae37bf75.png"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "MAPA",
+        "titulo": "Mapa entrega 13 máquinas agrícolas a dez municípios do Rio de Janeiro",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-entrega-13-maquinas-agricolas-a-dez-municipios-do-rio-de-janeiro",
+        "resumo": "Equipamentos destinados por meio do Promaq vão reforçar a infraestrutura rural e apoiar a produção agropecuária fluminense",
+        "id": "61a3ee4b5ca5e86d95c5ee10",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Tecnologia, logística e clima"
+        ],
+        "publicadoEm": "2026-12-21T15:21:53-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-entrega-13-maquinas-agricolas-a-dez-municipios-do-rio-de-janeiro",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-entrega-13-maquinas-agricolas-a-dez-municipios-do-rio-de-janeiro/whatsapp-image-2026-12-21-at-14-30-02.jpeg/@@images/7809a9e6-238e-4268-925f-911720a74084.jpeg"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "MAPA",
+        "titulo": "Mapa destina mais de R$ 7,5 milhões para pavimentação de estrada rural em Gaspar (SC)",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-mais-de-r-7-5-milhoes-para-pavimentacao-de-estrada-rural-em-gaspar-sc",
+        "resumo": "Investimento vai melhorar as condições de mobilidade e segurança e facilitar o escoamento da produção agropecuária no município",
+        "id": "283df7aa259974101ab59df3",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-21T15:06:53-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-mais-de-r-7-5-milhoes-para-pavimentacao-de-estrada-rural-em-gaspar-sc",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-mais-de-r-7-5-milhoes-para-pavimentacao-de-estrada-rural-em-gaspar-sc/whatsapp-image-2026-12-21-at-14-26-02.jpeg/@@images/307d3a4e-5788-4a4f-a694-f7dcf97da357.jpeg"
+      }
+    ],
     "2026-12-20": [
       {
         "data": "2026-12-20",
@@ -3939,6 +4179,182 @@ window.radarLocal = {
   },
   "normas": [
     {
+      "id": "inlabs:52761452",
+      "tipo": "Resolução",
+      "numero": "COFIEX/MPO nº 194/2026",
+      "data": "2026-12-21",
+      "assunto": "RESOLUÇÃO COFIEX/MPO Nº 194, DE 3 DE DEZEMBRO DE 2026 O Presidente da Cofiex, no uso de suas atribuições conferidas pelo Parágrafo Único do art.7º do Decreto nº 9.075, de 6 de junho de 2017, e tendo em vista o deliberado na 191ª Reunião da Cofiex, ocorrida em 03 de dezembro de 2026, resolve: Autorizar, com as ressalvas estipuladas, a preparação do projeto/programa, nos seguintes termos: 1. Nome: Implantação do Complexo Portuário de Uso Privado de Luís Correia - Porto Piauí 2. Mutuário: Estado do Piauí - PI 3. Garantidor: República Federativa do Brasil 4. Entidade Financiadora: New Development Bank - NDB 5. Valor do Empréstimo: USD 196.097.099,36 6. Valor da Contrapartida: no mínimo 20% do total do projeto/programa Ressalvas: a) A concessão de garantia da União está condicionada à adequação",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Planejamento e Orçamento/Comissão de Financiamentos Externos",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52761452",
+          "data": "2026-12-21",
+          "secao": "DO1",
+          "edicao": "239",
+          "pagina": "91",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=91"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=91"
+    },
+    {
+      "id": "inlabs:52761836",
+      "tipo": "Resolução",
+      "numero": "COFIEX/MPO nº 196/2026",
+      "data": "2026-12-21",
+      "assunto": "RESOLUÇÃO COFIEX/MPO Nº 196, DE 3 DE DEZEMBRO DE 2026 O Presidente da Cofiex, no uso de suas atribuições conferidas pelo Parágrafo Único do art.7º do Decreto nº 9.075, de 6 de junho de 2017, e tendo em vista o deliberado na 191ª Reunião da Cofiex, ocorrida em 03 de dezembro de 2026, resolve: Autorizar, com as ressalvas estipuladas, a preparação do Programa, nos seguintes termos: 1. Nome: Programa de Fortalecimento Fiscal e Atração de Investimento do Estado de Santa Catarina 2. Mutuário: Estado de Santa Catarina 3. Garantidor: República Federativa do Brasil 4. Entidade Financiadora: Banco Interamericano e Desenvolvimento - BID 5. Valor do Empréstimo: até BRL 869.957.145,56 Ressalvas: a) A concessão de garantia da União está condicionada à adequação da minuta contratual negociada ao prazo de",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Planejamento e Orçamento/Comissão de Financiamentos Externos",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52761836",
+          "data": "2026-12-21",
+          "secao": "DO1",
+          "edicao": "239",
+          "pagina": "92",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=92"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=92"
+    },
+    {
+      "id": "inlabs:52763467",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "DECEX/RJO nº 243/2026",
+      "data": "2026-12-21",
+      "assunto": "Declara habilitada ao regime aduaneiro especial de utilização econômica destinado a bens a serem utilizados nas atividades de exploração, desenvolvimento e produção de petróleo e de gás natural (Repetro), na modalidade Repetro-Sped, a pessoa jurídica que menciona.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 7ª Região Fiscal/Delegacia de Fiscalização de Comércio ",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52763467",
+          "data": "2026-12-21",
+          "secao": "DO1",
+          "edicao": "239",
+          "pagina": "60",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=60"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=60"
+    },
+    {
+      "id": "inlabs:52772089",
+      "tipo": "Portaria",
+      "numero": "MDS nº 1237/2026",
+      "data": "2026-12-21",
+      "assunto": "Aprova o orçamento do Serviço Social da Indústria - SESI para o exercício de 2027.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52772089",
+          "data": "2026-12-21",
+          "secao": "DO1",
+          "edicao": "239",
+          "pagina": "26",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=26"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=26"
+    },
+    {
+      "id": "inlabs:52751469",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 734/2026",
+      "data": "2026-12-21",
+      "assunto": "PORTARIA Nº 734 SVP/11, DE 16 DE DEZEMBRO DE 2026 O COMANDANTE DA 11ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pela Portaria nº 458-DGP/ C Ex, de 10 de agosto de 2023, e tendo em vista o cumprimento proferido nos autos do Processo Judicial nº 1011754-09.2018.4.01.3400, em trâmite na 7ª Vara Federal Cível da Seção Judiciária do Distrito Federal, resolve: REFORMAR DEFINITIVAMENTE o Cb ISAAC FARIAS DOS SANTOS (Idt 1102385455), na graduação de Cabo, com proventos integrais do grau hierárquico imediato ao que possuía na ativa (3º Sargento), nos termos do art. 108, V, c/c art. 110 §1º, ambos da Lei nº 6.880/1980 (Estatuto dos Militares), a contar de 28 de fevereiro de 2015, concedendo ainda o benefício da Isenção do Imposto de Renda, previsto no inciso XIV do art. 6 da Lei n",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52751469",
+          "data": "2026-12-21",
+          "secao": "DO2",
+          "edicao": "239",
+          "pagina": "13",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=529&pagina=13"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=529&pagina=13"
+    },
+    {
+      "id": "inlabs:52763557",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 222/2026",
+      "data": "2026-12-21",
+      "assunto": "PORTARIA Nº 222 SAP.1.2-SVP 9, DE 17 DE DEZEMBRO DE 2026 O COMANDANTE DA 9ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pela Portaria - DGP/C Ex nº 458, de 10 de agosto de 2023, e tendo em vista a decisão judicial transitada em julgado, proferida nos autos do Processo nº 1011184-34.2020.4.01.3600, junto ao juizado da 3ª Vara Cível da SJMT-MT, resolve: 1. REFORMAR definitivamente, a contar de 30 de agosto de 2019, o Cabo (Idt nº 0900155474) LUIZ HENRIQUE GALVÃO, na mesma graduação, com proventos integrais de Cabo Engajado, de acordo com os incisos II do art. 104, II do art. 106, V do art. 108 e art. 109, da Lei nº 6.880, de 09 DEZ 80, redação vigente à época dos fatos, antes da vigência da Lei nº 13.954, de 16 DEZ 19. Ressalvando-se que a parte da decisão relativa ao pagam",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/9ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52763557",
+          "data": "2026-12-21",
+          "secao": "DO2",
+          "edicao": "239",
+          "pagina": "13",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=529&pagina=13"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=529&pagina=13"
+    },
+    {
+      "id": "inlabs:52763659",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 221/2026",
+      "data": "2026-12-21",
+      "assunto": "PORTARIA Nº 221 SAP.1.3-SVP 9, DE 16 DE DEZEMBRO DE 2026 O COMANDANTE DA 9ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pela Portaria-DGP/C Ex Nº 458, de 10 de agosto de 2023, e de acordo com o art. 104, inciso II do art. 106, inciso V do art. 108, art. 109 e § 1º do art. 110, da Lei nº 6.880, de 9 de dezembro de 1980, alterada pela Lei nº 13.954, de 16 de dezembro de 2019, resolve: 1. RETIFICAR na Portaria nº 103-SAP.1.3-SAP 9, de 22 de junho de 2026, publicada no DOU nº 116, de 24 de junho de 2026, que concedeu a Reforma ao Coronel da reserva remunerada (Idt nº1050816139 ) LAEL DA SILVA, vinculado à SVP 9, por ter saído com incorreção na data de início de vigência da reforma, concessão do benefício da remuneração com base no soldo do grau hierárquico imediato, proventos",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Oeste/9ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52763659",
+          "data": "2026-12-21",
+          "secao": "DO2",
+          "edicao": "239",
+          "pagina": "13",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=529&pagina=13"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=529&pagina=13"
+    },
+    {
+      "id": "inlabs:52769591",
+      "tipo": "Retificação",
+      "numero": "Retificação de Protocolo ICMS nº 38/2026",
+      "data": "2026-12-21",
+      "assunto": "RETIFICAÇÃO Na cláusula primeira do Protocolo ICMS nº 38, de 18 de maio de 2026, publicado no Diário Oficial da União de 19 de maio de 2026, página 55, onde se lê: \"... e prorrogadas até 30 de dezembro de 2027.\"; leia-se: \"... e prorrogadas até 31 de dezembro de 2027.\" CARLOS HENRIQUE DE AZEVEDO OLIVEIRA",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52769591",
+          "data": "2026-12-21",
+          "secao": "DO1",
+          "edicao": "239",
+          "pagina": "59",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=59"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=59"
+    },
+    {
       "id": "inlabs:52729219",
       "tipo": "Portaria",
       "numero": "SOF/MPO nº 579/2026",
@@ -4245,6 +4661,27 @@ window.radarLocal = {
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17%2F12%2F2026&jornal=603&pagina=16"
+    },
+    {
+      "id": "cgibs:ato-tecnico-conjunto:rfb-suara-cgibs-diretoria-executiva:2026:17",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/SUARA/CGIBS/DIRETORIA-EXECUTIVA nº 17/2026",
+      "data": "2026-12-17",
+      "assunto": "Dispõe sobre a aprovação, pela Secretaria Especial da Receita Federal do Brasil – RFB e pelo Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, da documentação técnica que especifica, referente a procedimentos e padrões operacionais aplicáveis à Plataforma Pública do Split Payment.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52733664",
+          "data": "2026-12-21",
+          "secao": "DO1",
+          "edicao": "239",
+          "pagina": "59",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=59"
+        }
+      ]
     },
     {
       "id": "inlabs:52671553",
@@ -5609,6 +6046,15 @@ window.radarLocal = {
           "pagina": "225",
           "natureza": "publicação original",
           "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11%2F11%2F2026&jornal=515&pagina=225"
+        },
+        {
+          "id": "52763437",
+          "data": "2026-12-21",
+          "secao": "DO1",
+          "edicao": "239",
+          "pagina": "62",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=62"
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04%2F12%2F2026&jornal=515&pagina=66"
@@ -14222,6 +14668,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-21T00:58:10+00:00",
+  "atualizadoEm": "2026-12-21T19:23:02+00:00",
   "projetosPendentes": []
 };
