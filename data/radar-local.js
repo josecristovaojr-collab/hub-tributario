@@ -13,9 +13,9 @@ window.radarLocal = {
         ],
         "assuntos": [
           "Consumo",
-          "Renda e patrimonio",
+          "Fiscal operacional",
           "Regimes e agro",
-          "Fiscal operacional"
+          "Renda e patrimonio"
         ],
         "publicadoEm": "2026-12-21T14:46:00-03:00",
         "id": "af7c153d58386711870d8b61",
@@ -159,13 +159,13 @@ window.radarLocal = {
         "titulo": "Toffoli adia cobrança da CBS para março de 2027 e dá mais dois meses de adaptação ao agronegócio",
         "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433415-toffoli-adia-cobranca-da-cbs-para-marco-de-2027-e-da-mais-dois-meses-de-adaptacao-ao-agronegocio.html",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Consumo",
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "resumo": "Decisão tem efeito imediato, mas ainda depende de aval do plenário do STF; mudança interfere no planejamento da comercialização de grãos, gado e insumos agrícolas",
         "publicadoEm": "2026-12-21T16:10:19",
@@ -239,6 +239,58 @@ window.radarLocal = {
         "publicadoEm": "2026-12-21T15:06:53-03:00",
         "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-mais-de-r-7-5-milhoes-para-pavimentacao-de-estrada-rural-em-gaspar-sc",
         "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-destina-mais-de-r-7-5-milhoes-para-pavimentacao-de-estrada-rural-em-gaspar-sc/whatsapp-image-2026-12-21-at-14-26-02.jpeg/@@images/307d3a4e-5788-4a4f-a694-f7dcf97da357.jpeg"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "Agência Brasil",
+        "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+        "resumo": "Por unanimidade, o Supremo Tribunal Federal (STF) aprovou uma súmula vinculante para conter as “pautas-bomba”, propostas que aumentam gastos ou benefícios fiscais sem apresentar o impacto nas contas públicas ou…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional",
+          "Politica fiscal"
+        ],
+        "publicadoEm": "2026-12-21T19:34:00-03:00",
+        "id": "aff65d3c2e4424ffd5b59ae1",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "ConJur",
+        "titulo": "2026 no Tributário: o direito reconhecido e o desafio de fazê-lo valer",
+        "resumo": "Há uma certa ironia no fato de que, às vésperas da extinção do PIS e da Cofins, o STF (Supremo Tribunal Federal) ainda tenha sido chamado a definir o que constitui receita para fins de incidência dessas contribuições. O…",
+        "url": "https://conjur.com.br/2026-dez-21/2026-no-judiciario-tributario-o-direito-reconhecido-e-o-desafio-de-faze-lo-valer/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-21T21:24:48+00:00",
+        "id": "cd89c12763dbfed065e4cb04",
+        "canonico": "https://conjur.com.br/2026-dez-21/2026-no-judiciario-tributario-o-direito-reconhecido-e-o-desafio-de-faze-lo-valer/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/11/retrospectiva-2026-scaled.jpg"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "ConJur",
+        "titulo": "Tributação antecipada de créditos pode gerar ‘indébito sobre indébito’",
+        "resumo": "A incidência do Imposto de Renda da Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) sobre créditos tributários ainda não validados pela Receita Federal pode gerar o que tributaristas chamam…",
+        "url": "https://conjur.com.br/2026-dez-21/tributacao-antecipada-de-creditos-pode-gerar-indebito-sobre-indebito/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-21T20:51:05+00:00",
+        "id": "3c0c7fb072d02cf23b759209",
+        "canonico": "https://conjur.com.br/2026-dez-21/tributacao-antecipada-de-creditos-pode-gerar-indebito-sobre-indebito/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/12/15228144007_8e41701f69_k.jpg"
       }
     ],
     "2026-12-20": [
@@ -14668,6 +14720,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-21T19:23:02+00:00",
+  "atualizadoEm": "2026-12-21T23:04:53+00:00",
   "projetosPendentes": []
 };
