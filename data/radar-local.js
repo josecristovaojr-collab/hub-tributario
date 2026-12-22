@@ -1,6 +1,25 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-22": [
+      {
+        "data": "2026-12-22",
+        "fonte": "JOTA",
+        "titulo": "Dino paralisa julgamento sobre adiamento da reforma tributária, mas data de 1º de março permanece",
+        "resumo": "Segundo o acordo, de 1º de janeiro a 28 de fevereiro de 2027 ainda serão cobrados PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS, como vigentes em 2026",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dino-paralisa-julgamento-sobre-adiamento-da-reforma-tributaria-mas-data-de-1o-de-marco-permanece",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-22T01:06:41+00:00",
+        "id": "b75205b4a6937a02da28273a",
+        "imagem": "https://portal.jota.info/wp-content/uploads/2026/12/flavio-dino-stf-reforma-tributaria-150x150.jpg"
+      }
+    ],
     "2026-12-21": [
       {
         "data": "2026-12-21",
@@ -291,6 +310,23 @@ window.radarLocal = {
         "id": "3c0c7fb072d02cf23b759209",
         "canonico": "https://conjur.com.br/2026-dez-21/tributacao-antecipada-de-creditos-pode-gerar-indebito-sobre-indebito/",
         "imagem": "https://conjur.com.br/wp-content/uploads/2026/12/15228144007_8e41701f69_k.jpg"
+      },
+      {
+        "data": "2026-12-21",
+        "fonte": "ConJur",
+        "titulo": "STF aprova súmula vinculante contra ‘pautas-bomba’ do Congresso Nacional",
+        "resumo": "O Plenário do Supremo Tribunal Federal aprovou a proposta de súmula vinculante que considera inconstitucionais as leis ou os atos normativos que criem ou aumentem despesas obrigatórias ou impliquem renúncia de receita…",
+        "url": "https://conjur.com.br/2026-dez-21/stf-aprova-sumula-vinculante-contra-pautas-bomba-do-congresso-nacional/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Politica fiscal"
+        ],
+        "publicadoEm": "2026-12-21T23:33:28+00:00",
+        "id": "5fdeba0b1d1943d203209f1f",
+        "canonico": "https://conjur.com.br/2026-dez-21/stf-aprova-sumula-vinculante-contra-pautas-bomba-do-congresso-nacional/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/09/55530238636_821ba47f67_o-scaled.jpg"
       }
     ],
     "2026-12-20": [
@@ -4405,6 +4441,138 @@ window.radarLocal = {
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=59"
+    },
+    {
+      "id": "inlabs:52770402",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 19/2026",
+      "data": "2026-12-21",
+      "assunto": "Especifica componentes da base de cálculo da Contribuição Social sobre Bens e Serviços e do Imposto sobre Bens e Serviços incidentes na importação de bens materiais, para fins dos arts. 80, caput, inciso XIII, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52770402",
+          "data": "2026-12-21",
+          "secao": "DO1E",
+          "edicao": "239-A",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=600&pagina=1"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=600&pagina=1"
+    },
+    {
+      "id": "inlabs:52770399",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 20/2026",
+      "data": "2026-12-21",
+      "assunto": "Dispõe sobre a alocação de créditos da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS no âmbito da incorporação imobiliária e do parcelamento do solo, bem como sobre a vedação de apropriação de créditos relativos às contrapartidas que integram o redutor de ajuste.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52770399",
+          "data": "2026-12-21",
+          "secao": "DO1E",
+          "edicao": "239-A",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=600&pagina=1"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=600&pagina=1"
+    },
+    {
+      "id": "inlabs:52770393",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 22/2026",
+      "data": "2026-12-21",
+      "assunto": "Dispõe sobre o laudo de avaliação para comprovação da deficiência e da condição de pessoa com transtorno do espectro autista e sobre o reconhecimento do direito às reduções a zero das alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS na aquisição de automóveis.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52770393",
+          "data": "2026-12-21",
+          "secao": "DO1E",
+          "edicao": "239-A",
+          "pagina": "2",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=600&pagina=2"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=600&pagina=2"
+    },
+    {
+      "id": "inlabs:52770396",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 23/2026",
+      "data": "2026-12-21",
+      "assunto": "Dispõe sobre os critérios para determinação da base de cálculo da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS, nas operações de seguros de ramos elementares e de pessoas sem cobertura por sobrevivência, na hipótese prevista nos arts. 319, § 5º, inciso I, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52770396",
+          "data": "2026-12-21",
+          "secao": "DO1E",
+          "edicao": "239-A",
+          "pagina": "3",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=600&pagina=3"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=600&pagina=3"
+    },
+    {
+      "id": "inlabs:52770405",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 21/2026",
+      "data": "2026-12-21",
+      "assunto": "Dispõe sobre o procedimento de recálculo da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS incidentes sobre as alienações de unidades imobiliárias resultantes de incorporação imobiliária ou de parcelamento do solo, nas hipóteses em que tenha sido utilizado valor estimado para compor o redutor de ajuste no início das vendas.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52770405",
+          "data": "2026-12-21",
+          "secao": "DO1E",
+          "edicao": "239-A",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=600&pagina=1"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=600&pagina=1"
+    },
+    {
+      "id": "inlabs:52767632",
+      "tipo": "Portaria",
+      "numero": "RFB nº 772/2026",
+      "data": "2026-12-21",
+      "assunto": "Altera a Portaria RFB nº 309, de 31 de março de 2023, que dispõe sobre o funcionamento do contencioso administrativo no âmbito da Receita Federal do Brasil.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52767632",
+          "data": "2026-12-21",
+          "secao": "DO1E",
+          "edicao": "239-B",
+          "pagina": "16",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=601&pagina=16"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=601&pagina=16"
     },
     {
       "id": "inlabs:52729219",
@@ -14720,6 +14888,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-21T23:04:53+00:00",
+  "atualizadoEm": "2026-12-22T03:04:02+00:00",
   "projetosPendentes": []
 };
