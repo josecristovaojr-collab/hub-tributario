@@ -18,6 +18,156 @@ window.radarLocal = {
         "publicadoEm": "2026-12-22T01:06:41+00:00",
         "id": "b75205b4a6937a02da28273a",
         "imagem": "https://portal.jota.info/wp-content/uploads/2026/12/flavio-dino-stf-reforma-tributaria-150x150.jpg"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "Agência Brasil",
+        "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
+        "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco podem saber se receberão restituição. A Receita Federal libera, às 10h desta terça-feira (22), a consulta ao lote da…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-22T06:54:00-03:00",
+        "id": "6dbab4b0eccbf64866f90e3f",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "JOTA",
+        "titulo": "Acordo para adiar a Reforma Tributária: uma virtude e muitas inconstitucionalidades",
+        "resumo": "A Constituição não confere à vontade das partes competência para negociar a sua própria observância",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/acordo-para-adiar-a-reforma-tributaria-uma-virtude-e-muitas-inconstitucionalidades",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-22T15:29:24+00:00",
+        "id": "a6a3c711c32746f2a60c8f32",
+        "canonico": "https://www.jota.info/opiniao-e-analise/artigos/acordo-para-adiar-a-reforma-tributaria-uma-virtude-e-muitas-inconstitucionalidades",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/reforma-tributaria-magnific.jpg"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "JOTA",
+        "titulo": "Fazenda vê noventena na CBS contrariar STF e deve recorrer de decisão",
+        "resumo": "Pasta afirma que julgamento em 1ª instância não deve prevalecer",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/fazenda-ve-noventena-na-cbs-contrariar-stf-e-deve-recorrer-de-decisao",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-22T09:48:40+00:00",
+        "id": "1a12fd333dbe23a4d00ea508",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/ibs-cbs-base-do-ipi-150x150.jpg"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "ConJur",
+        "titulo": "Reforma tributária: como preparar contratos e gestão das locações",
+        "resumo": "Em determinados contratos comerciais preexistentes, a primeira nota fiscal pode formalizar uma opção tributária irretratável até o término do prazo original. Por isso, locadores e administradoras devem avaliar o regime…",
+        "url": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-22T16:17:11+00:00",
+        "id": "9228f12b20142126e1d817e6",
+        "canonico": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/07/reforma-tributaria-final-scaled-1.jpg"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "ConJur",
+        "titulo": "Com pedido de destaque, Dino interrompe julgamento sobre adiamento da reforma",
+        "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal, pediu destaque nesta segunda-feira (21/12) no julgamento do referendo da decisão monocrática do ministro Dias Toffoli que homologou um acordo para adiar por dois…",
+        "url": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-22T12:53:09+00:00",
+        "id": "77853973114ee8c35f9348e5",
+        "canonico": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/09/55504523943_9f9402002c_o-scaled.jpg"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "ConJur",
+        "titulo": "Cobrança da CBS deve respeitar anterioridade nonagesimal, decide juíza",
+        "resumo": "A Emenda Constitucional 132/2023, que instituiu a reforma tributária sobre o consumo, não afastou a aplicação da anterioridade nonagesimal prevista especificamente para as contribuições sociais. Assim, a Contribuição…",
+        "url": "https://conjur.com.br/2026-dez-22/cobranca-da-cbs-deve-respeitar-anterioridade-nonagesimal-decide-juiza/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-22T11:22:20+00:00",
+        "id": "84074acf070eb272bfd13311",
+        "canonico": "https://conjur.com.br/2026-dez-22/cobranca-da-cbs-deve-respeitar-anterioridade-nonagesimal-decide-juiza/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2025/11/close-up-finance-concept-2-scaled-1.jpg"
+      },
+      {
+        "id": "9b1784efc0915ff0e8a8ada7",
+        "data": "2026-12-22",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Safra de milho do Brasil pode atingir 147 mi t em 2026/27, estima Itaú BBA",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433472-safra-de-milho-do-brasil-pode-atingir-147-mi-t-em-202627-estima-itau-bba.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "resumo": "SÃO PAULO, 22 Dez (Reuters) - A produção total de milho do Brasil na safra 2026/27 tem potencial para alcançar 147 milhões de toneladas, 6 milhões de toneladas acima do…",
+        "publicadoEm": "2026-12-22T11:06:51",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/d30ef60f27e470f2c51c2e2f615f7861.jpg"
+      },
+      {
+        "id": "e5249f47774b61b406b58913",
+        "data": "2026-12-22",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Conab reduz projeção para produção de cana 26/27 e eleva para etanol de milho",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433459-conab-reduz-projecao-para-producao-de-cana-2627-e-eleva-para-etanol-de-milho.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "resumo": "Aumento será impulsionado principalmente pelo etanol produzido a partir do milho, para o qual a Conab estimou 12,88 bilhões de litros no ciclo 2026/27",
+        "publicadoEm": "2026-12-22T09:14:38",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/b9ecaea80d7870aa620b8165d1ef6b7c.jpg"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "Conab",
+        "titulo": "Produção de cana deve chegar a 694,2 milhões de toneladas na safra 2026/27, aponta Conab",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-de-cana-deve-chegar-a-694-2-milhoes-de-toneladas-na-safra-2026-27-aponta-conab",
+        "resumo": "Mesmo com a diminuição da área colhida, o resultado representa um crescimento de 3,1% em relação à safra, diante de uma melhor produtividade média das lavouras. Clima também impacta expectativa de açúcar total…",
+        "id": "d3a82feed841b6ced2e1061e",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-22T09:00:00-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-de-cana-deve-chegar-a-694-2-milhoes-de-toneladas-na-safra-2026-27-aponta-conab",
+        "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-de-cana-deve-chegar-a-694-2-milhoes-de-toneladas-na-safra-2026-27-aponta-conab/22-12-26-cana-destaque-novo-site.jpeg/@@images/c0acfa7b-2e78-4f6e-b2ef-e56f64308fb7.jpeg"
       }
     ],
     "2026-12-21": [
@@ -4266,6 +4416,72 @@ window.radarLocal = {
     ]
   },
   "normas": [
+    {
+      "id": "inlabs:52786572",
+      "tipo": "Portaria",
+      "numero": "SNTEP/MME nº 3274/2026",
+      "data": "2026-12-22",
+      "assunto": "PORTARIA SNTEP/MME Nº 3.274, DE 18 DE DEZEMBRO DE 2026 A SECRETÁRIA NACIONAL DE TRANSIÇÃO ENERGÉTICA E PLANEJAMENTO DO MINISTÉRIO DE MINAS E ENERGIA, no uso da competência que lhe foi delegada pelo art. 1º, inciso III, da Portaria GM/MME nº 692, de 5 de outubro de 2022, tendo em vista o disposto nos arts. 3º-A, inciso II, e 26, inciso III, da Lei nº 9.427, de 26 de dezembro de 1996, no art. 21, § 2º, do Decreto nº 7.246, de 28 de julho de 2010, na Portaria GM/MME nº 596, de 19 de outubro de 2011, na Portaria Normativa nº 87 GM/MME, de 30 de outubro de 2024 e no Processo nº 48340.007035/2026-92, resolve: Art. 1º Fica autorizada a Ultragaz Comercializadora de Energia S.A., CNPJ 26.914.969/0001-61, a importar energia elétrica objeto de Contrato de Comercialização de Energia no Ambiente de Con",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Secretaria Nacional de Transição Energética e Planejamento",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52786572",
+          "data": "2026-12-22",
+          "secao": "DO1",
+          "edicao": "240",
+          "pagina": "216",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=515&pagina=216"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=515&pagina=216"
+    },
+    {
+      "id": "inlabs:52794462",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 139/2026",
+      "data": "2026-12-22",
+      "assunto": "Altera o Anexo I do Ato COTEPE/ICMS nº 26, de 27 de outubro de 2016, que divulga a relação dos contribuintes credenciados para fins do disposto no § 1º da cláusula segunda-A do Protocolo ICMS 55/13.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52794462",
+          "data": "2026-12-22",
+          "secao": "DO1",
+          "edicao": "240",
+          "pagina": "173",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=515&pagina=173"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=515&pagina=173"
+    },
+    {
+      "id": "inlabs:52794015",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 2790/2026",
+      "data": "2026-12-22",
+      "assunto": "PORTARIA Nº 2.790, DE 17 DE DEZEMBRO DE 2026 O REITOR DA UNIVERSIDADE FEDERAL DO AMAPÁ, no uso de suas atribuições legais, regimentais e estatutárias, e tendo em vista o que consta nos autos do Processo nº. 23125.011654/2026-03, de 29/05/2026. resolve: Art. 1º Declarar, a partir de 01/06/2026, a vacância do cargo efetivo de ASSISTENTE EM ADMINISTRAÇÃO, ocupado pela servidora FABRICIA DA COSTA VAZ, matrícula SIAPE 2233665, em razão da posse em outro cargo público inacumulável, nos termos do Art. 33, inciso VIII, da Lei nº. 8.112/90. Art. 2º Esta Portaria entra em vigor na data de sua publicação. ANTONIO SABINO DA SILVA NETO PORTARIA Nº 2.791, DE 17 DE DEZEMBRO DE 2026 O REITOR DA UNIVERSIDADE FEDERAL DO AMAPÁ, o uso das atribuições que lhe foram conferidas pelo Decreto Presidencial de 21/10",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Educação/Fundação Universidade Federal do Amapá/Pró-Reitoria de Gestão de Pessoas/Departamento de Recursos Humanos",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52794015",
+          "data": "2026-12-22",
+          "secao": "DO2",
+          "edicao": "240",
+          "pagina": "36",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=529&pagina=36"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=529&pagina=36"
+    },
     {
       "id": "inlabs:52761452",
       "tipo": "Resolução",
@@ -14888,6 +15104,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-22T03:04:02+00:00",
+  "atualizadoEm": "2026-12-22T17:09:45+00:00",
   "projetosPendentes": []
 };
