@@ -129,8 +129,8 @@ window.radarLocal = {
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "resumo": "SÃO PAULO, 22 Dez (Reuters) - A produção total de milho do Brasil na safra 2026/27 tem potencial para alcançar 147 milhões de toneladas, 6 milhões de toneladas acima do…",
         "publicadoEm": "2026-12-22T11:06:51",
@@ -168,6 +168,55 @@ window.radarLocal = {
         "publicadoEm": "2026-12-22T09:00:00-03:00",
         "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-de-cana-deve-chegar-a-694-2-milhoes-de-toneladas-na-safra-2026-27-aponta-conab",
         "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-de-cana-deve-chegar-a-694-2-milhoes-de-toneladas-na-safra-2026-27-aponta-conab/22-12-26-cana-destaque-novo-site.jpeg/@@images/c0acfa7b-2e78-4f6e-b2ef-e56f64308fb7.jpeg"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "Agência Brasil",
+        "titulo": "Celina envia à Câmara projeto para executar reestruturação do BRB",
+        "resumo": "A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-22T18:01:00-03:00",
+        "id": "e432c53ec5a482281fcb6335",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "ConJur",
+        "titulo": "CNPJ técnico pode alterar custos e competitividade das pequenas e médias empresas em 2027",
+        "resumo": "A menos de duas semanas do início de uma nova etapa da reforma tributária, pequenas e médias empresas brasileiras precisam avaliar uma mudança que poderá influenciar diretamente seus custos operacionais, suas relações…",
+        "url": "https://conjur.com.br/2026-dez-22/cnpj-tecnico-pode-alterar-custos-e-competitividade-das-pequenas-e-medias-empresas-em-2027/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-22T20:30:55+00:00",
+        "id": "5b250ed489d158e8f5acd0c4",
+        "canonico": "https://conjur.com.br/2026-dez-22/cnpj-tecnico-pode-alterar-custos-e-competitividade-das-pequenas-e-medias-empresas-em-2027/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/12/Bruno-Durao.png"
+      },
+      {
+        "id": "2b7f6f55217b4303b0012091",
+        "data": "2026-12-22",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "EUA e China voltam a elevar tensões comerciais, e mercado da soja teme retaliações de Pequim",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433483-eua-e-china-voltam-a-elevar-tensoes-comerciais-e-mercado-da-soja-teme-retaliacoes-de-pequim.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "resumo": "Novas restrições americanas à exportação de chips provocam reação do governo chinês e ampliam incertezas sobre a continuidade das compras de soja dos EUA",
+        "publicadoEm": "2026-12-22T14:50:50",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/estados-unidos-e-china-1-nacIM.jpg"
       }
     ],
     "2026-12-21": [
@@ -15056,7 +15105,7 @@ window.radarLocal = {
       "movimentacao": "2026-12-08",
       "assunto": "Propõe ajustes no IBS e na CBS para produtores rurais, cooperativas, insumos agropecuários e obrigações acessórias.",
       "casa": "Câmara dos Deputados",
-      "situacao": "Aguardando Autorização do Despacho",
+      "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662753",
       "codigo": 2662753,
       "numeroApi": 337,
@@ -15086,7 +15135,7 @@ window.radarLocal = {
       "movimentacao": "2026-12-03",
       "numero": "PLP nº 330/2026",
       "assunto": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025 para manutenção do adequado tratamento tributário às cooperativas de crédito.",
-      "situacao": "Aguardando Autorização do Despacho",
+      "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662080"
     },
     {
@@ -15104,6 +15153,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-22T17:09:45+00:00",
+  "atualizadoEm": "2026-12-22T21:32:04+00:00",
   "projetosPendentes": []
 };
