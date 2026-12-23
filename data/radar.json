@@ -157,8 +157,8 @@
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "resumo": "O custo estimado da soja na safra 26/27 no Paraná é de R$ 5.118 por hectare, alta de 1,3% em relação ao custo da safra 25/26, segundo levantamento do Aegro Compare, com…",
         "publicadoEm": "2026-12-23T13:39:16",
@@ -195,6 +195,72 @@
         "resumo": "Energia e fertilizantes encareceram 17% e 12%, respectivamente, em 2026, enquanto produtores de leite e suínos enfrentaram desvalorizações de dois dígitos",
         "publicadoEm": "2026-12-23T07:15:00",
         "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/pecuaria-leiteira-belgica-sTHQQ.jpg"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "Agência Brasil",
+        "titulo": "Receita apreende produtos com indícios de irregularidades no Rio",
+        "resumo": "A Receita Federal apreendeu nesta semana cinco contêineres com 111 toneladas de mercadorias durante ações de fiscalização no Porto do Rio de Janeiro. As cargas, avaliadas em R$ 50 milhões e provenientes da China,…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-23T18:06:00-03:00",
+        "id": "af35e362d57ccd2b0da2365b",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "Agência Brasil",
+        "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+        "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A composição reúne…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-23T15:22:00-03:00",
+        "id": "bdac8a7010b6aa1d7fb4f6c8",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "ConJur",
+        "titulo": "Pensão a filho com deficiência que trabalha pode ser deduzida do IR, decide juíza",
+        "resumo": "A pensão alimentícia paga a filho com deficiência maior de 21 anos e capacitado para o trabalho é dedutível do Imposto de Renda da Pessoa Física (IRPF) quando a remuneração do dependente não excede as deduções…",
+        "url": "https://conjur.com.br/2026-dez-23/e-dedutivel-do-ir-pensao-a-filho-pcd-maior-de-21-anos-capacitado-ao-trabalho/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-23T19:35:02+00:00",
+        "id": "41466ed78fa0891fde3bdf71",
+        "canonico": "https://conjur.com.br/2026-dez-23/e-dedutivel-do-ir-pensao-a-filho-pcd-maior-de-21-anos-capacitado-ao-trabalho/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2025/07/ja_8380-1-scaled-1.jpg"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "Conab",
+        "titulo": "Alta demanda por caminhões pressiona fretes rodoviários em importantes estados produtores em novembro",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/alta-demanda-por-caminhoes-pressiona-fretes-rodoviarios-em-importantes-estados-produtores-em-novembro",
+        "resumo": "Escoamento da safra recorde de milho e preparo de armazéns para a soja encarecem transporte em Mato Grosso, Distrito Federal e São Paulo, enquanto entressafra reduz valores em Minas Gerais e na Bahia",
+        "id": "2eb28b0cc013768548af25de",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-23T15:48:35-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/alta-demanda-por-caminhoes-pressiona-fretes-rodoviarios-em-importantes-estados-produtores-em-novembro"
       }
     ],
     "2026-12-22": [
@@ -15531,6 +15597,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-23T16:51:47+00:00",
+  "atualizadoEm": "2026-12-23T21:24:10+00:00",
   "projetosPendentes": []
 }
