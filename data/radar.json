@@ -1,5 +1,202 @@
 {
   "noticias": {
+    "2026-12-23": [
+      {
+        "data": "2026-12-23",
+        "fonte": "Agência Brasil",
+        "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
+        "resumo": "Cerca de 240 mil pessoas deixaram de sacar o abono salarial de 2026, informou o Ministério do Trabalho e Emprego (MTE). Segundo a pasta, 239.683 pagamentos ainda estão pendentes de saque, totalizando aproximadamente R$…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-23T11:40:00-03:00",
+        "id": "3ccdd85316d0f45eb50451e1",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "Agência Brasil",
+        "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+        "resumo": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-23T10:36:00-03:00",
+        "id": "6a75e4c782eeaf92597d73c3",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "Agência Brasil",
+        "titulo": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
+        "resumo": "Considerado o segundo terminal da América Latina em movimentação de passageiros, a Rodoviária do Rio prevê receber mais de 865 mil viajantes até o dia 4 de janeiro de 2027. Estão previstos 433.580 desembarques e 431.882…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-23T07:27:00-03:00",
+        "id": "032d962a25962a7105a76c63",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "Portal Contábeis",
+        "titulo": "Simples Nacional: Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS",
+        "resumo": "Resolução CGSN nº 199 define quando empresas do Simples devem ajustar IBS e CBS e como apurar os tributos enquanto faltarem dados de receita e folha em 2027. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-23T11:30:01-03:00",
+        "id": "5da371607dac3e50147cc5aa",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74900-8ec52ce4d0df4f8c4ba34b3d2aa87379.jpg"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "JOTA",
+        "titulo": "O acordo da CBS evitou o caos, mas a insegurança jurídica tem dono: a União",
+        "resumo": "A homologação de Toffoli vale por decisão monocrática precária; só uma emenda constitucional dá segurança à transição",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-acordo-da-cbs-evitou-o-caos-mas-a-inseguranca-juridica-tem-dono-a-uniao",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-23T14:23:48+00:00",
+        "id": "938a52e852225564c66511b0",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/08/pulso-reforma-thumb-d-150x150.png"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "JOTA",
+        "titulo": "Juiz mantém IBS e CBS na base de cálculo do ICMS em Goiás",
+        "resumo": "Decisão liminar nega pedido da Acieg para excluir novos tributos da base do ICMS durante transição",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/juiz-mantem-ibs-e-cbs-na-base-de-calculo-do-icms-em-goias",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-23T10:18:57+00:00",
+        "id": "751c4b05fbcac83b7003f8b1",
+        "imagem": "https://portal.jota.info/wp-content/uploads/2026/12/tjgo-reforma-tributaria-150x150.jpg"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "JOTA",
+        "titulo": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25",
+        "resumo": "Regra de transição da CBS nega crédito de depreciação ao lucro presumido e repete distorção julgada pelo STF",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/lucro-presumido-credito-de-cbs-na-transicao-tributaria-e-a-omissao-da-lc-214-25",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-23T08:40:24+00:00",
+        "id": "2424051287d9da830e496c36",
+        "imagem": "https://images.jota.info/wp-content/uploads/2025/11/daniel-dan-zbmuzk8ijai-unsplash-150x150.jpg"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "JOTA",
+        "titulo": "Quanto vale um crédito tributário?",
+        "resumo": "Securitização da dívida ativa e a dimensão jurídica da precificação dos créditos públicos",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/quanto-vale-um-credito-tributario",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-23T08:05:26+00:00",
+        "id": "ef1d8397c8f6cca21a7879ff",
+        "imagem": "https://images.jota.info/wp-content/uploads/2025/07/tributario-pejotizaccca7acc83o-150x150.jpg"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "ConJur",
+        "titulo": "Caminhos e descaminhos da reforma: quem paga a conta de tantas surpresas?",
+        "resumo": "A sonhada reforma tributária do consumo que teve suas primeiras discussões no início dos anos 2000, concretizou-se com a Proposta de Emenda Constitucional nº 45/2019 (PEC 45/19), aprovada em 2023 e introduzida na…",
+        "url": "https://conjur.com.br/2026-dez-23/caminhos-e-descaminhos-da-reforma-quem-paga-a-conta-de-tantas-surpresas/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-23T12:25:34+00:00",
+        "id": "a3a5b641bf657f75f711e1fb",
+        "canonico": "https://conjur.com.br/2026-dez-23/caminhos-e-descaminhos-da-reforma-quem-paga-a-conta-de-tantas-surpresas/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2021/06/elidie-palma-bifano-tarja1.jpeg"
+      },
+      {
+        "id": "bb24653d82dd86067ff6f54d",
+        "data": "2026-12-23",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Queda nos preços dos defensivos limita alta do custo estimado da soja em MT, PR e RS na safra 26/27",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433541-queda-nos-precos-dos-defensivos-limita-alta-do-custo-estimado-da-soja-em-mt-pr-e-rs-na-safra-26-27.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "resumo": "O custo estimado da soja na safra 26/27 no Paraná é de R$ 5.118 por hectare, alta de 1,3% em relação ao custo da safra 25/26, segundo levantamento do Aegro Compare, com…",
+        "publicadoEm": "2026-12-23T13:39:16",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/whatsapp-image-2026-03-18-at-152219-XqGX5.jpeg"
+      },
+      {
+        "id": "70c964456e1ed4c6e1db8443",
+        "data": "2026-12-23",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Gado no inverno, soja no verão: estudo mostra como uma mesma área pode gerar renda em dois ciclos",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433540-gado-no-inverno-soja-no-verao-estudo-mostra-como-uma-mesma-area-pode-gerar-renda-em-dois-ciclos.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "resumo": "Uma mesma área pode produzir carne no inverno e soja no verão. Essa estratégia, que permite aproveitar o campo em diferentes períodos do ano, foi avaliada em um estudo…",
+        "publicadoEm": "2026-12-23T13:34:09",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/imagem1-wHhrQ.png"
+      },
+      {
+        "id": "88ec6688e2641f3249872ef5",
+        "data": "2026-12-23",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Renda real da atividade agrícola recua 15,8% na União Europeia em meio à alta dos insumos e queda dos preços",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433496-renda-real-da-atividade-agricola-recua-15-8-na-uniao-europeia-em-meio-a-alta-dos-insumos-e-queda-dos-precos.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "resumo": "Energia e fertilizantes encareceram 17% e 12%, respectivamente, em 2026, enquanto produtores de leite e suínos enfrentaram desvalorizações de dois dígitos",
+        "publicadoEm": "2026-12-23T07:15:00",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/pecuaria-leiteira-belgica-sTHQQ.jpg"
+      }
+    ],
     "2026-12-22": [
       {
         "data": "2026-12-22",
@@ -4514,6 +4711,94 @@
     ]
   },
   "normas": [
+    {
+      "id": "inlabs:52819532",
+      "tipo": "Portaria",
+      "numero": "MEMP nº 512/2026",
+      "data": "2026-12-23",
+      "assunto": "Aprova a proposta orçamentária do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas - Sebrae para o exercício de 2026",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52819532",
+          "data": "2026-12-23",
+          "secao": "DO1",
+          "edicao": "241",
+          "pagina": "361",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=515&pagina=361"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=515&pagina=361"
+    },
+    {
+      "id": "inlabs:52819538",
+      "tipo": "Portaria",
+      "numero": "MEMP NA nº 512/2026",
+      "data": "2026-12-23",
+      "assunto": "6. Quadro Resumo de Receita e Despesa Órgão: Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte Unidade: Serviço de Apoio às Micro e Pequenas Empresas R$ 1,00 Receita Despesa 2026 2026 Receitas de Contribuições 6.544.000.000,00 Vencimentos e Vantagens Fixas - Pessoal Civil 1.986.704.583,00 Obrigações Patronais 181.327.966,00 Remuneração de Depósitos Bancários - Sebrae 526.891.536,00 Material de Consumo 53.493.735,00 Passagens e Despesas com Locomoção 331.746.690,00 Receitas de Serviços 513.105.144,00 Serviços de Consultoria 3.463.635.230,00 Outros Serviços de Terceiros - Pessoa Jurídica 2.012.771.351,00 Transferências Correntes 126.044.755,00 Subvenções Econômicas 126.322.259,00 Obrigações Tributárias e Contributivas 255.684.134,00 Receitas Diversas 43.918.604,00",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52819538",
+          "data": "2026-12-23",
+          "secao": "DO1",
+          "edicao": "241",
+          "pagina": "363",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=515&pagina=363"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=515&pagina=363"
+    },
+    {
+      "id": "inlabs:52819778",
+      "tipo": "Portaria",
+      "numero": "MEMP nº 505/2026",
+      "data": "2026-12-23",
+      "assunto": "Aprova a proposta de reformulação orçamentária do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas - Sebrae para o exercício de 2025.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52819778",
+          "data": "2026-12-23",
+          "secao": "DO1",
+          "edicao": "241",
+          "pagina": "358",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=515&pagina=358"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=515&pagina=358"
+    },
+    {
+      "id": "inlabs:52822567",
+      "tipo": "Portaria",
+      "numero": "SEGEP/TO/MS nº 70/2026",
+      "data": "2026-12-23",
+      "assunto": "Portaria SEGEP/TO/MS nº 70, de 21 de Dezembro de 2026 A Chefe Substituta do Serviço de Gestão de Pessoas da Superintendência do Ministério da Saúde no Tocantins, nomeada pela Portaria SAA Nº 1.527, de 16/11/2026, publicada no DOU-2 n.º 216 de 17/11/2026 pág: 45, no uso de suas atribuições que lhe confere o artigo 69 do Anexo I do Decreto n.º 11.798, de 28 de novembro de 2023, e o artigo 183, incisos III e IV, do Anexo III, da Portaria n.º 1.419, de 08 de junho de 2017, e artigo 1º da Portaria SAA n.º 1.804, de 1º de outubro de 2013, resolve: Art. 1º Alterar a Portaria n.º 24, de 25 de fevereiro de 2014, publicada no DOU n.º 42, Seção 2, de 28 de fevereiro de 2014, pág. 63, referente ao servidor DEMILTO FRANCISCO FERNANDES, SIAPE n.º 0495010, para conceder isenção do Imposto de Renda, com e",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Saúde/Secretaria Executiva/Subsecretaria de Assuntos Administrativos/Superintendência do Ministério da Saúde em Tocantins/Serviço de Gestão de Pessoas",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52822567",
+          "data": "2026-12-23",
+          "secao": "DO2",
+          "edicao": "241",
+          "pagina": "70",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=529&pagina=70"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=529&pagina=70"
+    },
     {
       "id": "inlabs:52786572",
       "tipo": "Portaria",
@@ -15246,6 +15531,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-23T02:00:21+00:00",
+  "atualizadoEm": "2026-12-23T16:51:47+00:00",
   "projetosPendentes": []
 }
