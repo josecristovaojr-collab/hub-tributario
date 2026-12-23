@@ -217,6 +217,56 @@ window.radarLocal = {
         "resumo": "Novas restrições americanas à exportação de chips provocam reação do governo chinês e ampliam incertezas sobre a continuidade das compras de soja dos EUA",
         "publicadoEm": "2026-12-22T14:50:50",
         "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/estados-unidos-e-china-1-nacIM.jpg"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "Agência Brasil",
+        "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+        "resumo": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-22T19:49:00-03:00",
+        "id": "91bdb84a5b96c9ce02eab6a0",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "JOTA",
+        "titulo": "Reforma tributária: as razões de Flávio Dino para interromper o referendo do acordo de adiamento",
+        "resumo": "Ministro pondera que, há apenas três dias, o colegiado do STF referendou uma liminar no sentido de não adiar o início da reforma",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-as-razoes-de-flavio-dino-para-interromper-o-referendo-do-acordo-de-adiamento",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-22T21:39:54+00:00",
+        "id": "14aea00995e35e0ab7c6451e",
+        "canonico": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-as-razoes-de-flavio-dino-para-interromper-o-referendo-do-acordo-de-adiamento",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/flavio-dino-acordo-reforma-tribtuaria.jpg"
+      },
+      {
+        "data": "2026-12-22",
+        "fonte": "ConJur",
+        "titulo": "Orientações do TCU diante da substituição do PIS/Cofins pela CBS",
+        "resumo": "A partir de 1° de janeiro de 2027, a reforma tributária, com importantes impactos no consumo e nos serviços, entra em vigor em todo o território nacional. Nessa primeira etapa, o PIS e a Cofins deixam de existir e dão…",
+        "url": "https://conjur.com.br/2026-dez-22/orientacoes-do-tcu-diante-da-substituicao-do-pis-cofins-pela-cbs/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-22T21:18:27+00:00",
+        "id": "65642b7ca3043a21ea95eaef",
+        "canonico": "https://conjur.com.br/2026-dez-22/orientacoes-do-tcu-diante-da-substituicao-do-pis-cofins-pela-cbs/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/07/reforma-tributaria-final-scaled-1.jpg"
       }
     ],
     "2026-12-21": [
@@ -4530,6 +4580,50 @@ window.radarLocal = {
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=529&pagina=36"
+    },
+    {
+      "id": "inlabs:52788839",
+      "tipo": "Resolução",
+      "numero": "CGSN nº 199/2026",
+      "data": "2026-12-22",
+      "assunto": "Altera as Resoluções CGSN nº 140, de 22 de maio de 2018, e nº 196, de 16 de novembro de 2026, que dispõem sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Comitê Gestor do Simples Nacional",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52788839",
+          "data": "2026-12-22",
+          "secao": "DO1E",
+          "edicao": "240-C",
+          "pagina": "6",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=602&pagina=6"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=602&pagina=6"
+    },
+    {
+      "id": "inlabs:52804284",
+      "tipo": "Portaria",
+      "numero": "STN/RFB/MF nº 18/2026",
+      "data": "2026-12-22",
+      "assunto": "Dispõe sobre a pré-autorização de pagamentos no Sistema Integrado de Administração Financeira do Governo Federal, no âmbito da reforma tributária do consumo.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria do Tesouro Nacional",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52804284",
+          "data": "2026-12-22",
+          "secao": "DO1E",
+          "edicao": "240-C",
+          "pagina": "8",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=602&pagina=8"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=602&pagina=8"
     },
     {
       "id": "inlabs:52761452",
@@ -15153,6 +15247,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-22T21:32:04+00:00",
+  "atualizadoEm": "2026-12-23T02:00:21+00:00",
   "projetosPendentes": []
 };
