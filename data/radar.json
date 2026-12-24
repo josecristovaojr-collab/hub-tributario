@@ -1,5 +1,71 @@
 {
   "noticias": {
+    "2026-12-24": [
+      {
+        "data": "2026-12-24",
+        "fonte": "Portal Contábeis",
+        "titulo": "Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027 para testes com documentos reais",
+        "resumo": "Receita reabre o ambiente Beta da CBS em 4 de janeiro. Confira onde simular pagamentos, testar a apuração e preparar os sistemas antes da cobrança em março. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-24T13:00:02-03:00",
+        "id": "b29f5764f1a520f1e87948b1",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74913-f23c73214ff7b6dc0ccc46231b014450.jpg"
+      },
+      {
+        "data": "2026-12-24",
+        "fonte": "Portal Contábeis",
+        "titulo": "Presente de Natal para funcionários gera encargos?",
+        "resumo": "Cestas, cartões-presente e pagamentos em dinheiro têm tratamentos diferentes. Entenda quando o benefício pode gerar INSS , FGTS e Imposto de Renda . Leia mais em https://www.contabeis.com.br/noticias/80752/presente-de-…",
+        "url": "https://www.contabeis.com.br/noticias/80752/presente-de-natal-para-funcionarios-gera-encargos/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-24T11:00:02-03:00",
+        "id": "5ccde210f1b1ee9822094df3",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-73655-86bb98f6a0f5444eee0ac9c8f4b03aba.jpg"
+      },
+      {
+        "data": "2026-12-24",
+        "fonte": "JOTA",
+        "titulo": "OAB pede ao STF que a reforma tributária tenha início em 2028",
+        "resumo": "De acordo com a OAB, o prazo se justifica pelas providências ainda necessárias para o início da reforma, como edição de atos regulamentares e realização de testes",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/oab-pede-ao-stf-que-a-reforma-tributaria-tenha-inicio-em-2028",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-24T11:15:38+00:00",
+        "id": "71e529bc24b32cc25018c9e0",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/10/nota-fiscal-reforma-tributaria-150x150.png"
+      },
+      {
+        "data": "2026-12-24",
+        "fonte": "JOTA",
+        "titulo": "Carf aplica lei editada neste ano e reduz multa da Starbucks de 150% para 100%",
+        "resumo": "Conselho diminuiu o percentual da multa qualificada de ofício por falta de pagamento de PIS e Cofins",
+        "url": "https://www.jota.info/tributos/carf-aplica-lei-editada-neste-ano-e-reduz-multa-da-starbucks-de-150-para-100",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-24T09:46:42+00:00",
+        "id": "c050e978d597ac7a0d0d19ee",
+        "imagem": "https://images.jota.info/wp-content/uploads/2021/11/tr-jy4t6sy9ax0-unsplash-150x150.jpg"
+      }
+    ],
     "2026-12-23": [
       {
         "data": "2026-12-23",
@@ -4794,6 +4860,204 @@
   },
   "normas": [
     {
+      "id": "inlabs:52840966",
+      "tipo": "Ato COTEPE",
+      "numero": "ICMS nº 140/2026",
+      "data": "2026-12-24",
+      "assunto": "Altera o Ato COTEPE/ICMS nº 67, de 3 de dezembro de 2019, que divulga relação das empresas nacionais que produzem, comercializam e importam materiais aeronáuticos, beneficiárias de redução de base de cálculo do ICMS.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52840966",
+          "data": "2026-12-24",
+          "secao": "DO1",
+          "edicao": "242",
+          "pagina": "48",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=48"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=48"
+    },
+    {
+      "id": "inlabs:52844230",
+      "tipo": "Resolução",
+      "numero": "GECEX nº 1010/2026",
+      "data": "2026-12-24",
+      "assunto": "Altera os Anexos II, V, IX e XI da Resolução Gecex nº 272, de 19 de novembro de 2021, para fins de exclusão de produtos com alíquotas diferentes da estabelecida na Tarifa Externa Comum (Anexo II), inclusão de produtos na Lista de Exceções à Tarifa Externa Comum (Letec) e na Lista Temporária de Exceções à Tarifa Externa Comum para Adaptação ao Novo Contexto Internacional (Letec+), e de transferência de produtos da Letec+ para a Lista de Elevações Tarifárias por Razões de Desequilíbrios Comerciais Derivados da Conjuntura Econômica Internacional (DCC).",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52844230",
+          "data": "2026-12-24",
+          "secao": "DO1",
+          "edicao": "242",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=1"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=1"
+    },
+    {
+      "id": "inlabs:52844233",
+      "tipo": "Resolução",
+      "numero": "GECEX nº 1014/2026",
+      "data": "2026-12-24",
+      "assunto": "Altera os anexos V, VI e XI da Resolução Gecex nº 272, de 19 de novembro de 2021, para fins de inclusão e exclusão de produtos na Lista de Exceções à Tarifa Externa Comum, na Lista de Exceções de Bens de Informática e Telecomunicações e Bens de Capital, e na Lista Temporária de Exceções à Tarifa Externa Comum para a Adaptação ao Novo Contexto Internacional.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52844233",
+          "data": "2026-12-24",
+          "secao": "DO1",
+          "edicao": "242",
+          "pagina": "3",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=3"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=3"
+    },
+    {
+      "id": "inlabs:52844272",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "DRF/SOR nº 1883/2026",
+      "data": "2026-12-24",
+      "assunto": "Revoga o Ato Declaratório Executivo DRF/Manaus nº 017, de 6 de abril de 2018.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52844272",
+          "data": "2026-12-24",
+          "secao": "DO1",
+          "edicao": "242",
+          "pagina": "51",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=51"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=51"
+    },
+    {
+      "id": "inlabs:52844257",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "DRF/SOR nº 1884/2026",
+      "data": "2026-12-24",
+      "assunto": "Revoga o Ato Declaratório Executivo DRF/Manaus nº 018, de 9 de abril de 2018.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52844257",
+          "data": "2026-12-24",
+          "secao": "DO1",
+          "edicao": "242",
+          "pagina": "51",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=51"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=51"
+    },
+    {
+      "id": "inlabs:52844275",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "DRF/SOR nº 1886/2026",
+      "data": "2026-12-24",
+      "assunto": "Revoga o Ato Declaratório Executivo DRF/Manaus nº 019, de 9 de abril de 2018.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Delegacia da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52844275",
+          "data": "2026-12-24",
+          "secao": "DO1",
+          "edicao": "242",
+          "pagina": "51",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=51"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=51"
+    },
+    {
+      "id": "inlabs:52846581",
+      "tipo": "Resolução",
+      "numero": "BCB nº 640/2026",
+      "data": "2026-12-24",
+      "assunto": "Altera a Resolução BCB nº 15, de 17 de setembro de 2020, que consolida os critérios gerais para mensuração e reconhecimento de ativos e passivos fiscais, correntes e diferidos, aplicáveis às instituições obrigadas a utilizar o Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil - Cosif por força da Resolução BCB nº 92, de 6 de maio de 2021, e os procedimentos a serem observados pelas instituições autorizadas a funcionar pelo Banco Central do Brasil na apresentação de pedido para dispensa de critério para constituição do ativo fiscal diferido ou para sua baixa e na divulgação de informações em notas explicativas.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Banco Central do Brasil/Diretoria Colegiada",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52846581",
+          "data": "2026-12-24",
+          "secao": "DO1",
+          "edicao": "242",
+          "pagina": "471",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=471"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=471"
+    },
+    {
+      "id": "inlabs:52837410",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 731/2026",
+      "data": "2026-12-24",
+      "assunto": "PORTARIA Nº 731 SVP/11, DE 15 DE DEZEMBRO DE 2026 O COMANDANTE DA 11ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pelo Chefe do Departamento-Geral do Pessoal, por meio da Portaria nº 458-DGP/C Ex, de 10 de agosto de 2023, e de acordo com o art. 7º do Decreto nº 10.750, de 19 de julho de 2021, e tendo em vista o cumprimento de decisão judicial proferida nos autos do Processo nº. 0030079-302010.4.01.3400, tramitado perante a 20ª Vara Federal Cível da SJDF, resolve: REFORMAR DEFINITIVAMENTE O Cabo VALTEMIR FREIRE DIAS (Idt 110207815-9), com proventos integrais correspondentes à graduação que possuía na ativa (Cabo), com fundamento no art. 104, inciso II do art. 106, inciso III do art. 108 e art. 109, todos da Lei nº 6.880, de 9 de dezembro de 1980 (Estatuto dos Militares), c",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52837410",
+          "data": "2026-12-24",
+          "secao": "DO2",
+          "edicao": "242",
+          "pagina": "8",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=529&pagina=8"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=529&pagina=8"
+    },
+    {
+      "id": "inlabs:52837527",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 732/2026",
+      "data": "2026-12-24",
+      "assunto": "PORTARIA Nº 732 SVP/11, DE 15 DE DEZEMBRO DE 2026 O COMANDANTE DA 11ª REGIÃO MILITAR, no uso da competência que lhe foi subdelegada pelo Chefe do Departamento-Geral do Pessoal, por meio da Portaria nº 458-DGP/C Ex, de 10 de agosto de 2023, e de acordo com o art. 7º do Decreto nº 10.750, de 19 de julho de 2021, e tendo em vista o cumprimento de decisão judicial proferida nos autos do Processo nº. 0028495-88.2011.4.01.3400, tramitado perante a 16ª Vara Federal Cível da SJDF, resolve: REFORMAR DEFINITIVAMENTE O Sd EP TIAGO DE JESUS LOPES SOUSA (Idt 110228225-6), com proventos integrais correspondentes à graduação que possuía na ativa (Soldado EP), com fundamento no art. 104, inciso II do art. 106, inciso III do art. 108 e art. 109, todos da Lei nº 6.880, de 9 de dezembro de 1980 (Estatuto dos",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Defesa/Comando do Exército/Comando Militar do Planalto/11ª Região Militar",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52837527",
+          "data": "2026-12-24",
+          "secao": "DO2",
+          "edicao": "242",
+          "pagina": "9",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=529&pagina=9"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=529&pagina=9"
+    },
+    {
       "id": "inlabs:52819532",
       "tipo": "Portaria",
       "numero": "MEMP nº 512/2026",
@@ -4902,6 +5166,26 @@
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=602&pagina=3"
+    },
+    {
+      "id": "federal:resolucao:2026:1014",
+      "tipo": "Resolução",
+      "numero": "GECEX nº 1.014/2026",
+      "data": "2026-12-23",
+      "assunto": "RESOLUÇÃO GECEX Nº 1.014, DE 23 DE DEZEMBRO DE 2026 Altera os anexos V, VI e XI da Resolução Gecex nº 272, de 19 de novembro de 2021, para fins de inclusão e exclusão de produtos na Lista de Exceções à Tarifa Externa Comum, na Lista de Exceções de Bens de Informática e Telecomunicações e Bens de Capital, e na Lista Temporária de Exceções à Tarifa Externa Comum para a Adaptação ao Novo Contexto Int...",
+      "fonte": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-gecex-n-1.014-de-23-de-dezembro-de-2026-752635501",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "federal:resolucao:2026:1010",
+      "tipo": "Resolução",
+      "numero": "GECEX nº 1.010/2026",
+      "data": "2026-12-23",
+      "assunto": "RESOLUÇÃO GECEX Nº 1.010, DE 23 DE DEZEMBRO DE 2026 Altera os Anexos II, V, IX e XI da Resolução Gecex nº 272, de 19 de novembro de 2021, para fins de exclusão de produtos com alíquotas diferentes da estabelecida na Tarifa Externa Comum (Anexo II), inclusão de produtos na Lista de Exceções à Tarifa Externa Comum (Letec) e na Lista Temporária de Exceções à Tarifa Externa Comum para Adaptação ao Nov...",
+      "fonte": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-gecex-n-1.010-de-23-de-dezembro-de-2026-752627258",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
     },
     {
       "id": "inlabs:52786572",
@@ -6438,6 +6722,15 @@
           "pagina": "86",
           "natureza": "publicação original",
           "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10%2F12%2F2026&jornal=515&pagina=86"
+        },
+        {
+          "id": "52840963",
+          "data": "2026-12-24",
+          "secao": "DO1",
+          "edicao": "242",
+          "pagina": "48",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=515&pagina=48"
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10%2F12%2F2026&jornal=515&pagina=86"
@@ -15714,6 +16007,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-24T02:17:31+00:00",
+  "atualizadoEm": "2026-12-24T16:47:04+00:00",
   "projetosPendentes": []
 }
