@@ -261,6 +261,22 @@
         ],
         "publicadoEm": "2026-12-23T15:48:35-03:00",
         "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/alta-demanda-por-caminhoes-pressiona-fretes-rodoviarios-em-importantes-estados-produtores-em-novembro"
+      },
+      {
+        "data": "2026-12-23",
+        "fonte": "JOTA",
+        "titulo": "Diálogos da reforma tributária: mais prazo, mais pontas soltas",
+        "resumo": "Adiamento da reforma tributária do consumo acrescentou novas dúvidas a uma lista que já era longa",
+        "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/dialogos-da-reforma-tributaria-mais-prazo-mais-pontas-soltas",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-23T21:39:00+00:00",
+        "id": "68c779b674aa8fc6450050a8",
+        "imagem": "https://images.jota.info/wp-content/uploads/2025/11/16906-150x150.jpg"
       }
     ],
     "2026-12-22": [
@@ -4866,6 +4882,28 @@
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=529&pagina=70"
     },
     {
+      "id": "inlabs:52836760",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 26/2026",
+      "data": "2026-12-23",
+      "assunto": "Dispõe sobre as hipóteses, os critérios e as condições de suspensão da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS nas operações com hidrocarbonetos líquidos derivados de petróleo não combustíveis ou de gás natural, inclusive nafta, adquiridos por centrais petroquímicas para utilização como insumo pela indústria petroquímica.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52836760",
+          "data": "2026-12-23",
+          "secao": "DO1E",
+          "edicao": "241-C",
+          "pagina": "3",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=602&pagina=3"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=602&pagina=3"
+    },
+    {
       "id": "inlabs:52786572",
       "tipo": "Portaria",
       "numero": "SNTEP/MME nº 3274/2026",
@@ -4974,6 +5012,76 @@
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22%2F12%2F2026&jornal=602&pagina=8"
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:24",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 24/2026",
+      "data": "2026-12-22",
+      "assunto": "Estabelece os procedimentos de habilitação para fins de suspensão do pagamento da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS no fornecimento de bens materiais com o fim específico de exportação a empresa comercial exportadora e no fornecimento de produtos agropecuários in natura para contribuinte do regime regular que promova industrialização destinada à exportação para o exterior, bem como os procedimentos de cancelamento dessas habilitações.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52836766",
+          "data": "2026-12-23",
+          "secao": "DO1E",
+          "edicao": "241-C",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=602&pagina=1"
+        }
+      ]
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:25",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 25/2026",
+      "data": "2026-12-22",
+      "assunto": "Dispõe sobre os limites percentuais mínimos e máximos e os parâmetros percentuais aplicáveis sobre o valor de referência dos bens imóveis para fins de determinação do valor de mercado como base de cálculo da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS, nas operações não onerosas ou a valor inferior ao de mercado de locação, cessão e arrendamento de bens imóveis, bem como de constituição, transmissão ou cessão de direitos reais sobre bens imóveis.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52836763",
+          "data": "2026-12-23",
+          "secao": "DO1E",
+          "edicao": "241-C",
+          "pagina": "2",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=602&pagina=2"
+        }
+      ]
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:27",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 27/2026",
+      "data": "2026-12-22",
+      "assunto": "Altera o Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026, que estabelece as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos de que tratam os arts. 112 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "relacoes": [
+        {
+          "tipo": "altera",
+          "destino": "cgibs:ato-conjunto:rfb-cgibs:2026:4",
+          "descricao": "Altera o Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026, que estabelece as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos de que tratam os arts. 112 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026."
+        }
+      ],
+      "dou": [
+        {
+          "id": "52836757",
+          "data": "2026-12-23",
+          "secao": "DO1E",
+          "edicao": "241-C",
+          "pagina": "4",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=602&pagina=4"
+        }
+      ]
     },
     {
       "id": "inlabs:52761452",
@@ -13018,6 +13126,15 @@
           "pagina": "1",
           "natureza": "publicação original",
           "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F09%2F2026&jornal=602&pagina=1"
+        },
+        {
+          "id": "52854381",
+          "data": "2026-12-23",
+          "secao": "DO1E",
+          "edicao": "241-D",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23%2F12%2F2026&jornal=603&pagina=1"
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15%2F09%2F2026&jornal=602&pagina=1"
@@ -15597,6 +15714,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-23T21:24:10+00:00",
+  "atualizadoEm": "2026-12-24T02:17:31+00:00",
   "projetosPendentes": []
 }
