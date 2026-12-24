@@ -64,6 +64,23 @@
         "publicadoEm": "2026-12-24T09:46:42+00:00",
         "id": "c050e978d597ac7a0d0d19ee",
         "imagem": "https://images.jota.info/wp-content/uploads/2021/11/tr-jy4t6sy9ax0-unsplash-150x150.jpg"
+      },
+      {
+        "data": "2026-12-24",
+        "fonte": "ConJur",
+        "titulo": "Fonte pagadora pode impugnar IRRF incidente sobre remessas ao exterior",
+        "resumo": "A fonte pagadora dos valores enviados ao exterior tem legitimidade para impugnar a incidência de Imposto de Renda Retido na Fonte (IRRF), pois atua como substituto tributário daquele que é alvo da tributação — aquele…",
+        "url": "https://conjur.com.br/2026-dez-24/fonte-pagadora-pode-impugnar-irrf-incidente-sobre-remessas-ao-exterior/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-24T17:26:11+00:00",
+        "id": "5093af0ad5b4533ac864413d",
+        "canonico": "https://conjur.com.br/2026-dez-24/fonte-pagadora-pode-impugnar-irrf-incidente-sobre-remessas-ao-exterior/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2023/11/flamengo-torcida-futebol-estadio.jpeg"
       }
     ],
     "2026-12-23": [
@@ -16007,6 +16024,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-24T16:47:04+00:00",
+  "atualizadoEm": "2026-12-24T21:21:53+00:00",
   "projetosPendentes": []
 }
