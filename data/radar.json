@@ -40,8 +40,8 @@
         "resumo": "A lei que reduz a zero a alíquota de PIS e Cofins sobre o óleo de soja não impõe qualquer condicionante à destinação final do produto ou à sua vinculação à cesta básica. Com esse entendimento, a 2ª Turma do Superior…",
         "url": "https://conjur.com.br/2026-dez-25/aliquota-zero-de-pis-e-cofins-nao-e-condicionada-a-destinacao-do-oleo-de-soja/",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Consumo",
@@ -86,6 +86,74 @@
         "id": "98147645d2b82762379ff3d1",
         "canonico": "https://conjur.com.br/2026-dez-25/empresa-do-simples-pode-restituir-iss-sem-provar-que-assumiu-encargo/",
         "imagem": "https://conjur.com.br/wp-content/uploads/2026/08/cameras-live-media-conference-1024x683.jpg"
+      },
+      {
+        "data": "2026-12-25",
+        "fonte": "Agência Brasil",
+        "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+        "resumo": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro de 2027 e beneficiará…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-25T17:05:00-03:00",
+        "id": "197d93b20b58b9ce991fad61",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+      },
+      {
+        "data": "2026-12-25",
+        "fonte": "JOTA",
+        "titulo": "Um ano de entregas para o agro — e o trabalho continua",
+        "resumo": "Brasil colheu em 2026 uma safra recorde de 361,5 milhões de toneladas de grãos, exportando US$ 164,6 bilhões",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/um-ano-de-entregas-para-o-agro-e-o-trabalho-continua",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-25T21:07:33+00:00",
+        "id": "febe2d0daf8a0cbaae04ab30",
+        "canonico": "https://www.jota.info/opiniao-e-analise/artigos/um-ano-de-entregas-para-o-agro-e-o-trabalho-continua",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/lavoura-agropecuaria-unplash.jpg"
+      },
+      {
+        "data": "2026-12-25",
+        "fonte": "ConJur",
+        "titulo": "Curado da tuberculose, tributado de novo? O que a lei quer dizer com ‘ativa’",
+        "resumo": "O contribuinte que teve tuberculose ativa e obteve a cura deve voltar a pagar Imposto de Renda sobre sua aposentadoria ou pensão? A controvérsia subsiste mesmo após a Súmula 627 do Superior Tribunal de Justiça (STJ): o…",
+        "url": "https://conjur.com.br/2026-dez-25/curado-da-tuberculose-tributado-de-novo-o-que-a-lei-quer-dizer-com-ativa/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-25T20:35:23+00:00",
+        "id": "f034f39196ba5a7eb79550ad",
+        "canonico": "https://conjur.com.br/2026-dez-25/curado-da-tuberculose-tributado-de-novo-o-que-a-lei-quer-dizer-com-ativa/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/12/tuberculose.jpeg"
+      },
+      {
+        "data": "2026-12-25",
+        "fonte": "ConJur",
+        "titulo": "Súmula 468 do STJ: o que a Fazenda pode revisar e o que deve preservar",
+        "resumo": "Os dois pareceres anteriores desta série, “PIS semestral: a Súmula 468 do STJ e o fato gerador sem base de cálculo” (Hirose, 2026a) e “Súmula 468 do STJ: erro de premissa que três décadas não corrigiram” (Hirose,…",
+        "url": "https://conjur.com.br/2026-dez-25/sumula-468-do-stj-o-que-a-fazenda-nacional-pode-revisar-e-o-que-deve-preservar/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-25T16:33:35+00:00",
+        "id": "705ed1b62d317a1a0060287c",
+        "canonico": "https://conjur.com.br/2026-dez-25/sumula-468-do-stj-o-que-a-fazenda-nacional-pode-revisar-e-o-que-deve-preservar/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/05/opiniao-2.jpg"
       }
     ],
     "2026-12-24": [
@@ -16128,6 +16196,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-25T16:48:06+00:00",
+  "atualizadoEm": "2026-12-25T21:29:35+00:00",
   "projetosPendentes": []
 }
