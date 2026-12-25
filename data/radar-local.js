@@ -82,6 +82,22 @@ window.radarLocal = {
         "id": "5093af0ad5b4533ac864413d",
         "canonico": "https://conjur.com.br/2026-dez-24/fonte-pagadora-pode-impugnar-irrf-incidente-sobre-remessas-ao-exterior/",
         "imagem": "https://conjur.com.br/wp-content/uploads/2023/11/flamengo-torcida-futebol-estadio.jpeg"
+      },
+      {
+        "data": "2026-12-24",
+        "fonte": "JOTA",
+        "titulo": "O IVA dual não pode virar conta de somar no restaurante",
+        "resumo": "Cálculo do IBS e da CBS é regra de apuração, não de exibição: cardápio deve continuar mostrando o preço final",
+        "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-iva-dual-nao-pode-virar-conta-de-somar-no-restaurante",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-24T22:17:00+00:00",
+        "id": "cd179580e5af3405986d1864",
+        "imagem": "https://portal.jota.info/wp-content/uploads/2026/12/restaurante-reforma-tributaria-150x150.jpg"
       }
     ],
     "2026-12-23": [
@@ -16025,6 +16041,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-24T21:21:53+00:00",
+  "atualizadoEm": "2026-12-25T02:12:18+00:00",
   "projetosPendentes": []
 };
