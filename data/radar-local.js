@@ -1,6 +1,94 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-25": [
+      {
+        "data": "2026-12-25",
+        "fonte": "Portal Contábeis",
+        "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
+        "resumo": "Novo leiaute do DANFE passa a apresentar IBS , CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir. Leia mais em https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-…",
+        "url": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-25T09:00:02-03:00",
+        "id": "796f22f24c20bfe5318a2a51",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74219-91e653a91b325726e32817cb477b4929.jpg"
+      },
+      {
+        "data": "2026-12-25",
+        "fonte": "JOTA",
+        "titulo": "Chef Henrique Fogaça não praticou fraude ao declarar IRPJ, decide Carf",
+        "resumo": "Venceu a posição de que a fiscalização não conseguiu juntar provas que comprovem a alegada fraude da operação",
+        "url": "https://www.jota.info/tributos/chef-henrique-fogaca-nao-praticou-fraude-ao-declarar-irpj-decide-carf",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-25T10:11:23+00:00",
+        "id": "d98bcb696bf1bb524841d431",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/henrique-fogaca-e-o-jurado-da-12a-temporada-do-masterchef-brasil-2025-123255-150x150.jpg"
+      },
+      {
+        "data": "2026-12-25",
+        "fonte": "ConJur",
+        "titulo": "Alíquota zero de PIS e Cofins para óleo de soja também se aplica a biodiesel",
+        "resumo": "A lei que reduz a zero a alíquota de PIS e Cofins sobre o óleo de soja não impõe qualquer condicionante à destinação final do produto ou à sua vinculação à cesta básica. Com esse entendimento, a 2ª Turma do Superior…",
+        "url": "https://conjur.com.br/2026-dez-25/aliquota-zero-de-pis-e-cofins-nao-e-condicionada-a-destinacao-do-oleo-de-soja/",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-25T15:32:18+00:00",
+        "id": "b42c81472fb83784e3441968",
+        "canonico": "https://conjur.com.br/2026-dez-25/aliquota-zero-de-pis-e-cofins-nao-e-condicionada-a-destinacao-do-oleo-de-soja/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/06/combine-harvester-wheat-field-process-loading-grain-harvest-scaled-1-1.jpg"
+      },
+      {
+        "data": "2026-12-25",
+        "fonte": "ConJur",
+        "titulo": "STF modula decisão que afastou ICMS sobre subvenção da tarifa social de energia",
+        "resumo": "A decisão que afastou a incidência do ICMS sobre a subvenção econômica destinada à redução da tarifa de energia elétrica para consumidores de baixa renda deve produzir efeitos a partir da publicação da ata do julgamento…",
+        "url": "https://conjur.com.br/2026-dez-25/stf-modula-efeitos-de-decisao-que-afastou-icms-sobre-tarifa-social-de-energia/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-25T13:34:32+00:00",
+        "id": "5ef9edb6c16265c51598ce81",
+        "canonico": "https://conjur.com.br/2026-dez-25/stf-modula-efeitos-de-decisao-que-afastou-icms-sobre-tarifa-social-de-energia/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/11/large-light-bulb-restaurant-scaled.jpg"
+      },
+      {
+        "data": "2026-12-25",
+        "fonte": "ConJur",
+        "titulo": "Empresa do Simples pode restituir ISS sem provar que assumiu encargo",
+        "resumo": "Para as empresas que operam no regime do Simples Nacional, o Imposto Sobre Serviços (ISS) tem feição de tributo direto. Isso significa que elas podem restituir o que foi pago indevidamente sem comprovar que assumiram o…",
+        "url": "https://conjur.com.br/2026-dez-25/empresa-do-simples-pode-restituir-iss-sem-provar-que-assumiu-encargo/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-25T11:23:13+00:00",
+        "id": "98147645d2b82762379ff3d1",
+        "canonico": "https://conjur.com.br/2026-dez-25/empresa-do-simples-pode-restituir-iss-sem-provar-que-assumiu-encargo/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/08/cameras-live-media-conference-1024x683.jpg"
+      }
+    ],
     "2026-12-24": [
       {
         "data": "2026-12-24",
@@ -16041,6 +16129,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-25T02:12:18+00:00",
+  "atualizadoEm": "2026-12-25T16:48:06+00:00",
   "projetosPendentes": []
 };
