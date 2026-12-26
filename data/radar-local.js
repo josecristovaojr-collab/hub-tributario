@@ -114,8 +114,8 @@ window.radarLocal = {
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "publicadoEm": "2026-12-25T21:07:33+00:00",
         "id": "febe2d0daf8a0cbaae04ab30",
@@ -16197,6 +16197,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-25T21:29:35+00:00",
+  "atualizadoEm": "2026-12-26T02:06:25+00:00",
   "projetosPendentes": []
 };
