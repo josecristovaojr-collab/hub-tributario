@@ -1,6 +1,74 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-26": [
+      {
+        "data": "2026-12-26",
+        "fonte": "JOTA",
+        "titulo": "Pessoas jurídicas podem ser autoras de softwares, diz Carf",
+        "resumo": "Conselho derrubou cobranças de IRPJ contra a Microsoft do Brasil por deduções de valores remetidos ao exterior",
+        "url": "https://www.jota.info/tributos/pessoas-juridicas-podem-ser-autoras-de-softwares-diz-carf",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-26T09:12:49+00:00",
+        "id": "d32a256424e3ee7aedcdd799",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/10/software-magnific-150x150.jpg"
+      },
+      {
+        "data": "2026-12-26",
+        "fonte": "JOTA",
+        "titulo": "A reforma tributária também é um problema regulatório",
+        "resumo": "O Acórdão 3.290/2026 do TCU mostra como as regras da transição podem mudar o resultado de uma licitação",
+        "url": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-26T05:36:58+00:00",
+        "id": "b0d0939ad03b03e4ce535250",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/08/3170-150x150.jpg"
+      },
+      {
+        "data": "2026-12-26",
+        "fonte": "ConJur",
+        "titulo": "Sobreviventes da nova reforma tributária",
+        "resumo": "É fato reconhecido pela maioria dos tributaristas que a reforma tributária de 1965-1966 foi a melhor que já tivemos. Ela começou com a Emenda Constitucional nº 18/1965 e se completou com o Código Tributário Nacional.…",
+        "url": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-26T12:20:56+00:00",
+        "id": "2e98ecd0bbab0ba7d45793ad",
+        "canonico": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/07/reforma-tributaria-final-scaled-1.jpg"
+      },
+      {
+        "data": "2026-12-26",
+        "fonte": "ConJur",
+        "titulo": "STF invalida regras de Sergipe sobre adicional de ICMS para combate à pobreza",
+        "resumo": "O Plenário do Supremo Tribunal Federal declarou inconstitucional a cobrança, ocorrida entre abril e dezembro de 2023, de um adicional na alíquota do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) destinado ao…",
+        "url": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-26T10:42:10+00:00",
+        "id": "bc087224645870a363bff0f3",
+        "canonico": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/09/55504523943_9f9402002c_o-scaled.jpg"
+      }
+    ],
     "2026-12-25": [
       {
         "data": "2026-12-25",
@@ -16197,6 +16265,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-26T02:06:25+00:00",
+  "atualizadoEm": "2026-12-26T15:52:03+00:00",
   "projetosPendentes": []
 };
