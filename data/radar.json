@@ -1,5 +1,75 @@
 {
   "noticias": {
+    "2026-12-27": [
+      {
+        "data": "2026-12-27",
+        "fonte": "Agência Brasil",
+        "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+        "resumo": "O Banco do Brasil (BB) anunciou medidas emergenciais para apoiar famílias, empresas e produtores rurais atingidos pelas fortes chuvas registradas em Mato Grosso do Sul durante o Natal. O pacote inclui assistência…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-27T11:00:00-03:00",
+        "id": "cabf8c2f21386c5ec606eb77",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms"
+      },
+      {
+        "data": "2026-12-27",
+        "fonte": "JOTA",
+        "titulo": "A relação direta entre tributação, gênero e raça",
+        "resumo": "A análise da tributação brasileira como instrumento de redução de desigualdades deve levar em consideração gênero e raça",
+        "url": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/a-relacao-direta-entre-tributacao-genero-e-raca",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Política fiscal"
+        ],
+        "publicadoEm": "2026-12-27T07:05:34+00:00",
+        "id": "bed0b2c307714d4245706861",
+        "canonico": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/a-relacao-direta-entre-tributacao-genero-e-raca",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/mulher-trabalhando-escritorio.jpg"
+      },
+      {
+        "data": "2026-12-27",
+        "fonte": "ConJur",
+        "titulo": "Reforma tributária é uma oportunidade histórica aos juízes brasileiros",
+        "resumo": "Poucas gerações de magistrados tiveram o privilégio e a responsabilidade de exercer a jurisdição em momentos de transição histórica. Os juízes brasileiros que interpretarão a reforma tributária estão diante de um desses…",
+        "url": "https://conjur.com.br/2026-dez-27/reforma-tributaria-e-uma-oportunidade-historica-aos-juizes-brasileiros/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-27T14:31:56+00:00",
+        "id": "ffaa8d258d40eb2a079d4706",
+        "canonico": "https://conjur.com.br/2026-dez-27/reforma-tributaria-e-uma-oportunidade-historica-aos-juizes-brasileiros/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/07/reforma-tributaria-final-scaled-1.jpg"
+      },
+      {
+        "data": "2026-12-27",
+        "fonte": "ConJur",
+        "titulo": "OAB aciona STF para adiar implementação da reforma tributária para 2028",
+        "resumo": "O Conselho Federal da Ordem dos Advogados do Brasil ajuizou uma ação no Supremo Tribunal Federal para adiar para 1º de janeiro de 2028 a etapa da reforma tributária prevista para 2027. A entidade sustenta que a…",
+        "url": "https://conjur.com.br/2026-dez-27/oab-aciona-stf-para-adiar-implementacao-da-reforma-tributaria-para-2028/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-27T13:33:47+00:00",
+        "id": "30dbec712b69735f4178f11d",
+        "canonico": "https://conjur.com.br/2026-dez-27/oab-aciona-stf-para-adiar-implementacao-da-reforma-tributaria-para-2028/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2025/05/imposto-tributo-reforma-tributaria-300x200-1.jpg"
+      }
+    ],
     "2026-12-26": [
       {
         "data": "2026-12-26",
@@ -16264,6 +16334,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-27T01:15:27+00:00",
+  "atualizadoEm": "2026-12-27T16:32:46+00:00",
   "projetosPendentes": []
 }
