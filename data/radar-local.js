@@ -12,8 +12,8 @@ window.radarLocal = {
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Política agrícola e crédito"
+          "Política agrícola e crédito",
+          "Produção e safra"
         ],
         "publicadoEm": "2026-12-27T11:00:00-03:00",
         "id": "cabf8c2f21386c5ec606eb77",
@@ -69,6 +69,41 @@ window.radarLocal = {
         "id": "30dbec712b69735f4178f11d",
         "canonico": "https://conjur.com.br/2026-dez-27/oab-aciona-stf-para-adiar-implementacao-da-reforma-tributaria-para-2028/",
         "imagem": "https://conjur.com.br/wp-content/uploads/2025/05/imposto-tributo-reforma-tributaria-300x200-1.jpg"
+      },
+      {
+        "data": "2026-12-27",
+        "fonte": "Agência Brasil",
+        "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+        "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-27T15:24:00-03:00",
+        "id": "1b1c2bdc7682f722a53bb1a1",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco"
+      },
+      {
+        "data": "2026-12-27",
+        "fonte": "ConJur",
+        "titulo": "Tardio, mas bem-vindo: o acordo da reforma tributária como fato superveniente no STF",
+        "resumo": "Em menos de uma semana, a reforma tributária do consumo teve o seu adiamento negado, novamente negado, acordado e, por fim, homologado. Em 16 de dezembro, o ministro Dias Toffoli indeferiu as liminares requeridas nas…",
+        "url": "https://conjur.com.br/2026-dez-27/tardio-mas-bem-vindo-o-acordo-da-reforma-tributaria-como-fato-superveniente-no-supremo/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-27T16:34:32+00:00",
+        "id": "e63125f8f40110b4aeac68ee",
+        "canonico": "https://conjur.com.br/2026-dez-27/tardio-mas-bem-vindo-o-acordo-da-reforma-tributaria-como-fato-superveniente-no-supremo/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/07/reforma-tributaria-final-scaled-1.jpg"
       }
     ],
     "2026-12-26": [
@@ -16335,6 +16370,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-27T16:32:46+00:00",
+  "atualizadoEm": "2026-12-27T20:44:30+00:00",
   "projetosPendentes": []
 };
