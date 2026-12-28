@@ -1,5 +1,88 @@
 {
   "noticias": {
+    "2026-12-28": [
+      {
+        "data": "2026-12-28",
+        "fonte": "Agência Brasil",
+        "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+        "resumo": "Apesar do adiamento em dois meses do início da reforma tributária, o percentual de notas fiscais com o destaque da Contribuição sobre Bens e Serviços (CBS) não caiu. Conforme os dados mais recentes do Painel da Reforma…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-28T12:27:00-03:00",
+        "id": "27d44fe26aff1e517dceb785",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria"
+      },
+      {
+        "data": "2026-12-28",
+        "fonte": "JOTA",
+        "titulo": "Compra de tempo publicitário não é serviço técnico e fica sem IRRF, decide Carf",
+        "resumo": "Conselheiros analisaram o contrato em que a Discovery no Brasil comprou os tempos do canal da emissora na Espanha",
+        "url": "https://www.jota.info/tributos/compra-de-tempo-publicitario-nao-e-servico-tecnico-e-fica-sem-irrf-decide-carf",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-28T10:06:38+00:00",
+        "id": "86a04400a7491758c115a1c8",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/01/17324633702-32160417e2-k-150x150.jpg"
+      },
+      {
+        "data": "2026-12-28",
+        "fonte": "JOTA",
+        "titulo": "Exportações: chefe de divisão da PGFN alerta para decisões divergentes sobre IBS/CBS",
+        "resumo": "Procurador-chefe da Fazenda cita decisões diferentes em ações do CECIEx sobre suspensão de alíquotas e defende maior protagonismo da União nas discussões sobre o IBS",
+        "url": "https://www.jota.info/tributos/exportacoes-chefe-de-divisao-da-pgfn-alerta-para-decisoes-divergentes-sobre-ibs-cbs",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-28T10:00:08+00:00",
+        "id": "9b8971ba61081539e787b58d",
+        "imagem": "https://portal.jota.info/wp-content/uploads/2026/12/pgfn-1-150x150.jpg"
+      },
+      {
+        "data": "2026-12-28",
+        "fonte": "JOTA",
+        "titulo": "STJ nega dedução de JCP da base do PIS/Cofins",
+        "resumo": "Empresas do Banco Mercantil do Brasil que buscavam abater despesas com pagamento de JCP aos acionistas",
+        "url": "https://www.jota.info/tributos/stj-nega-deducao-de-jcp-da-base-do-pis-cofins",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-28T09:19:17+00:00",
+        "id": "f7286447c495fbee67f6f8b7",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/10/calculadora-magnific-6-150x150.jpg"
+      },
+      {
+        "data": "2026-12-28",
+        "fonte": "MAPA",
+        "titulo": "Mapa publica preços mínimos da uva industrial e do suco de uva integral tinto a granel para a safra 2027",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-publica-precos-minimos-da-uva-industrial-e-do-suco-de-uva-integral-tinto-a-granel-para-a-safra-2027",
+        "resumo": "Medida foi publicada no Diário Oficial da União desta segunda-feira (28/12)",
+        "id": "0aed09a6fd347a21d244e1a1",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-28T12:39:47-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-publica-precos-minimos-da-uva-industrial-e-do-suco-de-uva-integral-tinto-a-granel-para-a-safra-2027",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-publica-precos-minimos-da-uva-industrial-e-do-suco-de-uva-integral-tinto-a-granel-para-a-safra-2027/capa-site-2026-12-28t123735-869.png/@@images/63e35764-21aa-4261-8c5b-3101d2656963.png"
+      }
+    ],
     "2026-12-27": [
       {
         "data": "2026-12-27",
@@ -5222,6 +5305,50 @@
   },
   "normas": [
     {
+      "id": "inlabs:52862271",
+      "tipo": "Portaria",
+      "numero": "MCID nº 1837/2026",
+      "data": "2026-12-28",
+      "assunto": "Aprova o enquadramento, como prioritário, de projeto de investimento em infraestrutura no setor de saneamento básico, apresentado pela concessionária Logística Ambiental de São Paulo S/A - LOGA.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério das Cidades/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52862271",
+          "data": "2026-12-28",
+          "secao": "DO1",
+          "edicao": "243",
+          "pagina": "6",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28%2F12%2F2026&jornal=515&pagina=6"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28%2F12%2F2026&jornal=515&pagina=6"
+    },
+    {
+      "id": "inlabs:52862664",
+      "tipo": "Portaria",
+      "numero": "DRF/CXL nº 112/2026",
+      "data": "2026-12-28",
+      "assunto": "Altera o local de expediente da Delegacia da Receita Federal em Caxias do Sul (RS)",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 10ª Região Fiscal/Delegacia da Receita Federal do Brasi",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52862664",
+          "data": "2026-12-28",
+          "secao": "DO1",
+          "edicao": "243",
+          "pagina": "29",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28%2F12%2F2026&jornal=515&pagina=29"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28%2F12%2F2026&jornal=515&pagina=29"
+    },
+    {
       "id": "inlabs:52840966",
       "tipo": "Ato COTEPE",
       "numero": "ICMS nº 140/2026",
@@ -5418,6 +5545,27 @@
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F12%2F2026&jornal=529&pagina=9"
+    },
+    {
+      "id": "federal:ato-declaratorio-executivo:corat:2026:185",
+      "tipo": "Ato Declaratório Executivo",
+      "numero": "CORAT nº 185/2026",
+      "data": "2026-12-24",
+      "assunto": "ATO DECLARATÓRIO EXECUTIVO COrat Nº 185, de 24 de dezembro de 2026 Divulga a Agenda Tributária do mês de janeiro de 2027. O COORDENADOR-GERAL DE ADMINISTRAÇÃO DO CRÉDITO TRIBUTÁRIO, no exercício da atribuição prevista no inciso II do art. 358 do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria MF nº 284, de 27 de julho de 2020, declara: Art. 1º O pagame...",
+      "fonte": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/web/dou/-/ato-declaratorio-executivo-corat-n-185-de-24-de-dezembro-de-2026-752693811",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52862253",
+          "data": "2026-12-28",
+          "secao": "DO1",
+          "edicao": "243",
+          "pagina": "26",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28%2F12%2F2026&jornal=515&pagina=26"
+        }
+      ]
     },
     {
       "id": "inlabs:52819532",
@@ -9318,6 +9466,15 @@
           "pagina": "52",
           "natureza": "publicação original",
           "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04%2F11%2F2026&jornal=515&pagina=52"
+        },
+        {
+          "id": "52862706",
+          "data": "2026-12-28",
+          "secao": "DO1",
+          "edicao": "243",
+          "pagina": "29",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28%2F12%2F2026&jornal=515&pagina=29"
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24%2F11%2F2026&jornal=515&pagina=51"
@@ -16369,6 +16526,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-28T02:07:04+00:00",
+  "atualizadoEm": "2026-12-28T20:18:39+00:00",
   "projetosPendentes": []
 }
