@@ -77,8 +77,8 @@ window.radarLocal = {
         "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas…",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Consumo",
@@ -16370,6 +16370,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-27T20:44:30+00:00",
+  "atualizadoEm": "2026-12-28T02:07:04+00:00",
   "projetosPendentes": []
 };
