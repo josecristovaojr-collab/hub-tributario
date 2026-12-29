@@ -114,6 +114,55 @@ window.radarLocal = {
         "id": "d4de11ad1df1e0235385f052",
         "canonico": "https://conjur.com.br/2026-dez-29/exames-bastam-para-garantir-isencao-de-ir-por-cancer/",
         "imagem": "https://conjur.com.br/wp-content/uploads/2026/01/close-up-doctor-writing-clipboard-300x200-1.jpg"
+      },
+      {
+        "data": "2026-12-29",
+        "fonte": "Agência Brasil",
+        "titulo": "Déficit do Governo Central cai 55% em novembro",
+        "resumo": "O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026. O resultado representa queda de 55% em relação ao mesmo mês de…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-29T16:00:00-03:00",
+        "id": "a3ee271405ee1315c5fb844e",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro"
+      },
+      {
+        "data": "2026-12-29",
+        "fonte": "Portal Contábeis",
+        "titulo": "Regime tributário: quem pode optar por cada modelo?",
+        "resumo": "Entenda os limites de faturamento, as atividades permitidas e as regras para escolher entre Simples Nacional , Lucro Presumido e Lucro Real . Leia mais em https://www.contabeis.com.br/noticias/81542/regime-tributario-…",
+        "url": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-29T15:00:01-03:00",
+        "id": "c384fcda8136685255332c87",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74455-c4d5439e01208e673956506e5b13f926.jpg"
+      },
+      {
+        "data": "2026-12-29",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Ministério da Fazenda divulga primeira avaliação dos efeitos econômicos da tributação de remessas internacionais",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais",
+        "resumo": "Relatório apresenta dados sobre comércio eletrônico, arrecadação e emprego e será debatido com entidades representativas em fevereiro de 2027",
+        "id": "9bb0b386c8f5a4878ba559d1",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Política fiscal"
+        ],
+        "publicadoEm": "2026-12-29T15:03:00-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais"
       }
     ],
     "2026-12-28": [
@@ -16712,6 +16761,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-29T17:32:08+00:00",
+  "atualizadoEm": "2026-12-29T22:16:45+00:00",
   "projetosPendentes": []
 };
