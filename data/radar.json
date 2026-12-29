@@ -1,5 +1,120 @@
 {
   "noticias": {
+    "2026-12-29": [
+      {
+        "data": "2026-12-29",
+        "fonte": "Agência Brasil",
+        "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
+        "resumo": "A inflação medida pelo Índice Geral de Preços - Mercado (IGP-M) teve alta de 0,43% em dezembro, com acumulado de 6,73% nos últimos 12 meses. Em relação ao índice de 1,24% apurado em novembro, houve desaceleração no mês.…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-29T13:25:00-03:00",
+        "id": "f5ff2afad4e4531a7402a60d",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673"
+      },
+      {
+        "data": "2026-12-29",
+        "fonte": "Portal Contábeis",
+        "titulo": "Substituição tributária do ICMS: entenda como funciona e quando se aplica",
+        "resumo": "A substituição tributária concentra o recolhimento do ICMS em um contribuinte da cadeia. Entenda quem paga, como calcular o imposto e qual é o papel da MVA e do CEST. Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81326/substituicao-tributaria-do-icms-entenda-como-funciona-e-quando-se-aplica/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-29T14:00:01-03:00",
+        "id": "18bfd2606d66cde8dcba0142",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74236-88591e296d91be7108c6a32f57b551cd.jpg"
+      },
+      {
+        "data": "2026-12-29",
+        "fonte": "Portal Contábeis",
+        "titulo": "Tributos, impostos, taxas e contribuições: saiba o que muda de um para outro",
+        "resumo": "Impostos, taxas e contribuições fazem parte do sistema tributário brasileiro, mas têm regras diferentes. Entenda os conceitos, conheça exemplos e veja o que muda com a Reforma Tributária . Leia mais em…",
+        "url": "https://www.contabeis.com.br/noticias/81459/tributos-impostos-taxas-e-contribuicoes-saiba-o-que-muda-de-um-para-outro/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-29T10:00:02-03:00",
+        "id": "f8c45ca05ca7fb0522f56572",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74372-5f1fa275e1d9c919545025483767a22b.jpg"
+      },
+      {
+        "data": "2026-12-29",
+        "fonte": "JOTA",
+        "titulo": "STJ permite dedução de bônus e remuneração variável de administradores do IRPJ",
+        "resumo": "Decisão é para os casos em que os pagamentos estejam previstos em instrumentos contratuais e sejam escriturados",
+        "url": "https://www.jota.info/tributos/stj-permite-deducao-de-bonus-e-remuneracao-variavel-de-administradores-do-irpj",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-29T10:30:11+00:00",
+        "id": "f6df9646ef85a156f6e4ef3b",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/12/marco-aurelio-belizze-ministro-do-superior-trbinual-de-justica-stj-150x150.jpg"
+      },
+      {
+        "data": "2026-12-29",
+        "fonte": "JOTA",
+        "titulo": "Adiamento da reforma tributária e segurança jurídica",
+        "resumo": "Paralisação de julgamento do STF sobre início da Reforma gera insegurança sobre tributos devidos em janeiro e fevereiro de 2027",
+        "url": "https://www.jota.info/coberturas-especiais/jurisprudente/adiamento-da-reforma-tributaria-e-seguranca-juridica",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-29T10:00:40+00:00",
+        "id": "b6fd2638e946c532eb402e9f",
+        "imagem": "https://images.jota.info/wp-content/uploads/2025/05/thumb-stf-jurisprudente-ca-aulucci-150x150.jpg"
+      },
+      {
+        "data": "2026-12-29",
+        "fonte": "JOTA",
+        "titulo": "Dinheiro em caixa no fim do ano: a mudança na LRF que começa a valer em 2027",
+        "resumo": "Falta de caixa no fim do ano trava benefícios fiscais e pode atingir a folha de pessoal a partir do ano que vem",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/dinheiro-em-caixa-no-fim-do-ano-a-mudanca-na-lrf-que-comeca-a-valer-em-2027",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-29T08:30:08+00:00",
+        "id": "e4a62c83c5d79e65d460c575",
+        "imagem": "https://images.jota.info/wp-content/uploads/2025/11/real-moedadinheiro-jfcrz-abr-1701220049-1-150x150.webp"
+      },
+      {
+        "data": "2026-12-29",
+        "fonte": "ConJur",
+        "titulo": "Exames bastam para garantir isenção de IR por câncer",
+        "resumo": "A isenção de Imposto de Renda para aposentado com neoplasia maligna independe de laudo médico oficial e da demonstração de sintomas atuais ou recidiva da doença. Exames assinados por especialistas bastam para comprovar…",
+        "url": "https://conjur.com.br/2026-dez-29/exames-bastam-para-garantir-isencao-de-ir-por-cancer/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-29T15:21:40+00:00",
+        "id": "d4de11ad1df1e0235385f052",
+        "canonico": "https://conjur.com.br/2026-dez-29/exames-bastam-para-garantir-isencao-de-ir-por-cancer/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/01/close-up-doctor-writing-clipboard-300x200-1.jpg"
+      }
+    ],
     "2026-12-28": [
       {
         "data": "2026-12-28",
@@ -5322,6 +5437,28 @@
   },
   "normas": [
     {
+      "id": "inlabs:52871088",
+      "tipo": "Resolução",
+      "numero": "DICOL/SUDAM nº 2084/2026",
+      "data": "2026-12-29",
+      "assunto": "Aprova pleitos de Reinvestimento de 30% do Imposto de Renda da Pessoa Jurídica (IRPJ).",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento da Amazônia/Diretoria Colegiada",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52871088",
+          "data": "2026-12-29",
+          "secao": "DO1",
+          "edicao": "244",
+          "pagina": "257",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=515&pagina=257"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=515&pagina=257"
+    },
+    {
       "id": "inlabs:52862271",
       "tipo": "Portaria",
       "numero": "MCID nº 1837/2026",
@@ -7824,6 +7961,15 @@
           "pagina": "5",
           "natureza": "publicação original",
           "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07%2F12%2F2026&jornal=515&pagina=5"
+        },
+        {
+          "id": "52881313",
+          "data": "2026-12-29",
+          "secao": "DO1",
+          "edicao": "244",
+          "pagina": "6",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=515&pagina=6"
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=07%2F12%2F2026&jornal=515&pagina=5"
@@ -16565,6 +16711,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-29T04:10:31+00:00",
+  "atualizadoEm": "2026-12-29T17:32:08+00:00",
   "projetosPendentes": []
 }
