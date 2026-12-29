@@ -82,6 +82,23 @@ window.radarLocal = {
         "publicadoEm": "2026-12-28T12:39:47-03:00",
         "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-publica-precos-minimos-da-uva-industrial-e-do-suco-de-uva-integral-tinto-a-granel-para-a-safra-2027",
         "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-publica-precos-minimos-da-uva-industrial-e-do-suco-de-uva-integral-tinto-a-granel-para-a-safra-2027/capa-site-2026-12-28t123735-869.png/@@images/63e35764-21aa-4261-8c5b-3101d2656963.png"
+      },
+      {
+        "id": "e29fc69b6172a83aae7e6b44",
+        "data": "2026-12-28",
+        "fonte": "Notícias Agrícolas",
+        "titulo": "Chuvas extremas inundam 72,5 mil hectares em MS e ameaçam safra de soja",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/433566-chuvas-historicas-atingem-regiao-que-concentra-41-da-soja-de-ms-e-ameacam-producao-e-escoamento.html",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "resumo": "Região que concentra 41% da produção enfrenta acumulados históricos, danos às lavouras, comprometimento da infraestrutura e riscos ao escoamento",
+        "publicadoEm": "2026-12-28T07:02:59",
+        "imagem": "https://cdn.noticiasagricolas.com.br/dbimagens/cheias-no-ms-dezembro-2026-2bsFF.jpg"
       }
     ],
     "2026-12-27": [
@@ -5348,6 +5365,28 @@ window.radarLocal = {
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28%2F12%2F2026&jornal=515&pagina=29"
+    },
+    {
+      "id": "inlabs:52840747",
+      "tipo": "Portaria",
+      "numero": "MME nº 953/2026",
+      "data": "2026-12-28",
+      "assunto": "Altera a Portaria MME nº 884, de 19 de novembro de 2025, que dispõe sobre a remuneração da Empresa Brasileira de Administração de Petróleo e Gás Natural S.A. - Pré-Sal Petróleo S.A. - PPSA.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52840747",
+          "data": "2026-12-28",
+          "secao": "DO1E",
+          "edicao": "243-C",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28%2F12%2F2026&jornal=602&pagina=1"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28%2F12%2F2026&jornal=602&pagina=1"
     },
     {
       "id": "inlabs:52840966",
@@ -16527,6 +16566,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-28T20:18:39+00:00",
+  "atualizadoEm": "2026-12-29T00:40:59+00:00",
   "projetosPendentes": []
 };
