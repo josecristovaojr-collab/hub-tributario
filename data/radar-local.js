@@ -41,12 +41,12 @@ window.radarLocal = {
         "resumo": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os…",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
-          "Renda e patrimonio",
-          "Produção e safra"
+          "Produção e safra",
+          "Renda e patrimonio"
         ],
         "publicadoEm": "2026-12-30T08:06:00-03:00",
         "id": "c264f82a72c5755857d64ba4",
@@ -216,6 +216,90 @@ window.radarLocal = {
         "publicadoEm": "2026-12-30T11:47:34-03:00",
         "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-reconhece-instituicoes-certificadoras-de-producao-sustentavel-e-organica",
         "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-reconhece-instituicoes-certificadoras-de-producao-sustentavel-e-organica/capa-site-2026-12-30t113953-439.png/@@images/714b1a9d-67ab-4c20-ac73-daff679c80d3.png"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Agência Brasil",
+        "titulo": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+        "resumo": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês). A legislação exige dos exportadores a comprovação de que os produtos não tenham origem em áreas…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-30T17:25:00-03:00",
+        "id": "dce9c321364fafe2591c587c",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "ConJur",
+        "titulo": "ITCMD e holdings familiares: quanto custa antecipar a sucessão?",
+        "resumo": "A transmissão antecipada do patrimônio familiar exige que se conheça o custo tributário da operação antes da assinatura do instrumento de doação. Quando os bens da família estão reunidos em uma sociedade patrimonial, o…",
+        "url": "https://conjur.com.br/2026-dez-30/itcmd-e-holdings-familiares-quanto-custa-antecipar-a-sucessao/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-30T20:18:20+00:00",
+        "id": "be5045e5488f7e9966e2246a",
+        "canonico": "https://conjur.com.br/2026-dez-30/itcmd-e-holdings-familiares-quanto-custa-antecipar-a-sucessao/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/05/opiniao-2.jpg"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Mudanças na tributação do Simples Nacional são adiadas para março de 2027",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mudancas-na-tributacao-do-simples-nacional-sao-adiadas-para-marco-de-2027",
+        "resumo": "Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano",
+        "id": "87135219f14b488a444a30d3",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-30T18:02:48-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mudancas-na-tributacao-do-simples-nacional-sao-adiadas-para-marco-de-2027"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
+        "resumo": "Cronograma garante uma transição segura, sem alterar os prazos de cobrança dos novos tributos ou o direito ao aproveitamento de créditos",
+        "id": "81b34b72f95f0b217de276e3",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-30T17:56:11-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+        "resumo": "Programa Nacional de Conformidade Tributária segue até 28 de fevereiro de 2027, assegurando oportunidades de correção de inconsistências, preservação de garantias legais e acompanhamento dos contribuintes durante a…",
+        "id": "b76a20cc99e3344f91c35e0d",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-30T16:45:26-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria"
       }
     ],
     "2026-12-29": [
@@ -18062,6 +18146,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-30T17:16:52+00:00",
+  "atualizadoEm": "2026-12-30T22:10:32+00:00",
   "projetosPendentes": []
 };
