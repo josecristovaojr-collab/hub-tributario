@@ -163,6 +163,23 @@ window.radarLocal = {
         ],
         "publicadoEm": "2026-12-29T15:03:00-03:00",
         "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais"
+      },
+      {
+        "data": "2026-12-29",
+        "fonte": "Agência Brasil",
+        "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+        "resumo": "O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de “contramedidas provisórias” em relação à União Europeia (UE) devido a restrições…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-29T19:58:00-03:00",
+        "id": "2ccf8087b3f7e038c7586cfb",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia"
       }
     ],
     "2026-12-28": [
@@ -5509,6 +5526,93 @@ window.radarLocal = {
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=515&pagina=257"
     },
     {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:29",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 29/2026",
+      "data": "2026-12-29",
+      "assunto": "Dispõe sobre as alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS aplicáveis no ano-calendário de 2027 para as operações que especifica.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52900364",
+          "data": "2026-12-29",
+          "secao": "DO1E",
+          "edicao": "244-B",
+          "pagina": "20",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=601&pagina=20"
+        }
+      ]
+    },
+    {
+      "id": "inlabs:52875701",
+      "tipo": "Ato Declaratório",
+      "numero": "Ato Declaratório nº 33/2026",
+      "data": "2026-12-29",
+      "assunto": "Ratifica Convênios ICMS aprovados na 203ª Reunião Ordinária do CONFAZ, realizada no dia 4.12.2026 e publicados no DOU de 9.12.2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Conselho Nacional de Política Fazendária",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52875701",
+          "data": "2026-12-29",
+          "secao": "DO1E",
+          "edicao": "244-B",
+          "pagina": "20",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=601&pagina=20"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=601&pagina=20"
+    },
+    {
+      "id": "inlabs:52879530",
+      "tipo": "Portaria",
+      "numero": "RFB nº 775/2026",
+      "data": "2026-12-29",
+      "assunto": "Dispõe sobre programa de autorregularização para o cumprimento dos requisitos e das condições previstos para os convênios firmados entre a União, por intermédio da Secretaria Especial da Receita Federal do Brasil, e o Distrito Federal e municípios, relativos à fiscalização e à cobrança do Imposto sobre a Propriedade Territorial Rural.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52879530",
+          "data": "2026-12-29",
+          "secao": "DO1E",
+          "edicao": "244-B",
+          "pagina": "21",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=601&pagina=21"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=601&pagina=21"
+    },
+    {
+      "id": "inlabs:52900370",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 28/2026",
+      "data": "2026-12-29",
+      "assunto": "Estende ao período de 1º de janeiro a 28 de fevereiro de 2027 a aplicação do Ato Conjunto RFB/CGIBS nº 5, de 12 de agosto de 2026, que regulamenta o Programa Nacional de Conformidade Tributária.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52900370",
+          "data": "2026-12-29",
+          "secao": "DO1E",
+          "edicao": "244-B",
+          "pagina": "20",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=601&pagina=20"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=601&pagina=20"
+    },
+    {
       "id": "inlabs:52862271",
       "tipo": "Portaria",
       "numero": "MCID nº 1837/2026",
@@ -5573,6 +5677,37 @@ window.radarLocal = {
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28%2F12%2F2026&jornal=602&pagina=1"
+    },
+    {
+      "id": "federal:ato-declaratorio:2026:33",
+      "tipo": "Ato Declaratório",
+      "numero": "Ato Declaratório nº 33/2026",
+      "data": "2026-12-28",
+      "assunto": "ATO DECLARATÓRIO Nº 33, DE 28 DE DEZEMBRO DE 2026 Ratifica Convênios ICMS aprovados na 203ª Reunião Ordinária do CONFAZ, realizada no dia 4.12.2026 e publicados no DOU de 9.12.2026. O Secretário-Executivo da Secretaria-Executiva do Conselho Nacional de Política Fazendária - CONFAZ, com fulcro no art. 5º da Lei Complementar nº 24, de 7 de janeiro de 1975, no uso das atribuições que lhe são conferid...",
+      "fonte": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/web/dou/-/ato-declaratorio-n-33-de-28-de-dezembro-de-2026-753086976",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "federal:resolucao:2026:200",
+      "tipo": "Resolução",
+      "numero": "CGSN nº 200/2026",
+      "data": "2026-12-28",
+      "assunto": "RESOLUÇÃO CGSN Nº 200, DE 28 DE DEZEMBRO DE 2026 Dispõe sobre a suspensão temporária da eficácia de dispositivos das Resoluções do Comitê Gestor do Simples Nacional - CGSN relativos à implementação da Reforma Tributária do Consumo. O Comitê Gestor do Simples Nacional, no uso das atribuições que lhe conferem a Lei Complementar nº 123, de 14 de dezembro de 2006, o Decreto nº 6.038, de 7 de fevereiro...",
+      "fonte": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-200-de-28-de-dezembro-de-2026-753087811",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52878476",
+          "data": "2026-12-29",
+          "secao": "DO1E",
+          "edicao": "244-B",
+          "pagina": "19",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=601&pagina=19"
+        }
+      ]
     },
     {
       "id": "inlabs:52840966",
@@ -16761,6 +16896,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-29T22:16:45+00:00",
+  "atualizadoEm": "2026-12-30T02:28:34+00:00",
   "projetosPendentes": []
 };
