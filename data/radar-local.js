@@ -1,6 +1,223 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-30": [
+      {
+        "data": "2026-12-30",
+        "fonte": "Agência Brasil",
+        "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+        "resumo": "A remuneração de trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais, como o Bolsa Família. A medida está prevista na Lei 15.600 , publicada…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-30T12:54:00-03:00",
+        "id": "04b316bfa67eb52687d2aa8b",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Agência Brasil",
+        "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
+        "resumo": "O Brasil fechou 12.751 postos de trabalho com carteira assinada em novembro, primeiro resultado negativo de 2026 . Apesar da queda, o país acumula a criação de 1,25 milhão de empregos formais entre janeiro e novembro.…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-30T12:08:00-03:00",
+        "id": "9f33233a26009952ef63a8f7",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Agência Brasil",
+        "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+        "resumo": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Renda e patrimonio",
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-30T08:06:00-03:00",
+        "id": "c264f82a72c5755857d64ba4",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Agência Brasil",
+        "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
+        "resumo": "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal , ainda existem aproximadamente R$ 63 milhões…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-30T07:27:00-03:00",
+        "id": "59101f81ad75478babd6954f",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Agência Brasil",
+        "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
+        "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta quarta-feira (30) o lote da malha fina de dezembro. O lote…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-30T07:14:00-03:00",
+        "id": "023b738a4b9e470e197274ac",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Portal Contábeis",
+        "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
+        "resumo": "Saiba para que serve o XML da NF-e, quanto tempo o arquivo deve ser guardado e quais são as obrigações das empresas. Leia mais em https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-…",
+        "url": "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2026-12-30T14:00:01-03:00",
+        "id": "dcfdbe265e1e9e67d0e56d40",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74237-a2e667b58755a72b11a875284983f925.jpg"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Portal Contábeis",
+        "titulo": "Nota fiscal: veja o que muda para empresas em 2027",
+        "resumo": "Reforma Tributária altera prazos e exigências para emissão de notas fiscais. Veja o que empresas devem revisar antes da virada do ano. Leia mais em https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-…",
+        "url": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-30T11:00:02-03:00",
+        "id": "cbd9624d4dd53915cd7ed558",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74475-776170549be4b10a7b98b6e22b7f9fb0.jpg"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Portal Contábeis",
+        "titulo": "Impostos atrasados: veja o que pode acontecer com o CNPJ",
+        "resumo": "Falta de pagamento de tributos pode gerar multas, juros , inscrição em dívida ativa, protesto e exclusão do Simples Nacional . Leia mais em https://www.contabeis.com.br/noticias/81460/impostos-atrasados-veja-o-que-pode-…",
+        "url": "https://www.contabeis.com.br/noticias/81460/impostos-atrasados-veja-o-que-pode-acontecer-com-o-cnpj/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-30T10:00:03-03:00",
+        "id": "528883053736817d7c6311f8",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74373-d5f5528cc1b023af3d70ca530fac565e.jpg"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "JOTA",
+        "titulo": "Appy faz sugestões para reforma tributária corporativa, mas vê dificuldade política",
+        "resumo": "Ao JOTA, economista e ex-secretário da reforma tributária cita quatro eixos que precisam de novas regras",
+        "url": "https://www.jota.info/tributos/appy-faz-sugestoes-para-reforma-tributaria-corporativa-mas-ve-dificuldade-politica",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-30T10:30:09+00:00",
+        "id": "1b48e505ea33ee0668b09c68",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/05/whatsapp-image-2026-05-07-at-18-27-17-150x150.jpeg"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "JOTA",
+        "titulo": "Carf nega alíquota zero de PIS/Cofins sobre venda de cosméticos por farmacêutica",
+        "resumo": "Veto à alíquota zero para industriais e importadores também vale para as vendas de produtos que eles não industrializam ou importam",
+        "url": "https://www.jota.info/tributos/carf-nega-aliquota-zero-de-pis-cofins-sobre-venda-de-cosmeticos-por-farmaceutica",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-30T09:34:47+00:00",
+        "id": "02f1103f9d75e7185e666bbe",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/06/cosmetico-industria-farmaceutica-carf-150x150.jpg"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "ConJur",
+        "titulo": "Venda de participação societária gera presunção de 32% para IRPJ e CSLL",
+        "resumo": "A alienação de participação societária pela empresa que opera no regime do lucro presumido atrai percentual de presunção de 32% tanto do Imposto de Renda Pessoa Jurídica (IRPJ) como da Contribuição Social sobre o Lucro…",
+        "url": "https://conjur.com.br/2026-dez-30/venda-de-participacao-societaria-gera-presuncao-de-32-para-irpj-e-csll/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-30T15:33:55+00:00",
+        "id": "5098974d34be139c918a7c29",
+        "canonico": "https://conjur.com.br/2026-dez-30/venda-de-participacao-societaria-gera-presuncao-de-32-para-irpj-e-csll/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/08/socios-empresa-negocios-acordo-aperto-300x206-1.jpeg"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "Conab",
+        "titulo": "Conab negocia contratos de opção de venda equivalentes a 128,3 mil toneladas de arroz",
+        "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-negocia-contratos-de-opcao-de-venda-equivalentes-a-128-3-mil-toneladas-de-arroz",
+        "resumo": "Medida busca assegurar renda a produtoras e produtores rurais, recompor estoques públicos e mitigar impactos do El Niño no abastecimento",
+        "id": "a2ada32acbaf21edeea8df4b",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-30T13:51:47-03:00",
+        "canonico": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-negocia-contratos-de-opcao-de-venda-equivalentes-a-128-3-mil-toneladas-de-arroz",
+        "imagem": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-negocia-contratos-de-opcao-de-venda-equivalentes-a-128-3-mil-toneladas-de-arroz/whatsapp-image-2026-12-28-at-13-34-19.jpeg/@@images/825ebe56-ff70-424a-85cd-573ea4635afd.jpeg"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "MAPA",
+        "titulo": "Mapa reconhece instituições certificadoras de produção sustentável e orgânica",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-reconhece-instituicoes-certificadoras-de-producao-sustentavel-e-organica",
+        "resumo": "Portaria interministerial contempla programas de Produção Integrada, Boas Práticas Agropecuárias e Produção Orgânica, com reflexos nas bonificações do crédito rural",
+        "id": "2e18ccf2fc9d3e6d544c4d70",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra",
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-30T11:47:34-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-reconhece-instituicoes-certificadoras-de-producao-sustentavel-e-organica",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-reconhece-instituicoes-certificadoras-de-producao-sustentavel-e-organica/capa-site-2026-12-30t113953-439.png/@@images/714b1a9d-67ab-4c20-ac73-daff679c80d3.png"
+      }
+    ],
     "2026-12-29": [
       {
         "data": "2026-12-29",
@@ -174,8 +391,8 @@ window.radarLocal = {
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "publicadoEm": "2026-12-29T19:58:00-03:00",
         "id": "2ccf8087b3f7e038c7586cfb",
@@ -5503,6 +5720,928 @@ window.radarLocal = {
     ]
   },
   "normas": [
+    {
+      "id": "cgibs:resolucao:2026:25",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 25/2026",
+      "data": "2026-12-30",
+      "assunto": "Institui as vantagens remuneratórias dos membros do Conselho Superior e dos servidores de carreira cedidos ao Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/30132808-resolucao-cgibs-25-2026-remuneracao-261230-132458.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "cgibs:resolucao:2026:26",
+      "tipo": "Resolução",
+      "numero": "CGIBS nº 26/2026",
+      "data": "2026-12-30",
+      "assunto": "Regulamenta a concessão de diárias, passagens e transporte aos membros do Conselho Superior, ao Corregedor-Geral, ao Auditor Interno-Geral, aos Diretores, aos servidores públicos e aos empregados públicos do CGIBS.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/30132807-resolucao-26-2026-diarias-1-261230-132511.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "inlabs:52894910",
+      "tipo": "Resolução",
+      "numero": "DICOL/SUDAM nº 2097/2026",
+      "data": "2026-12-30",
+      "assunto": "Aprova o pleito de Reinvestimento de 30% do Imposto de Renda da Pessoa Jurídica (IRPJ), para Complementação de Equipamentos, apresentado pela empresa Caiba Indústria e Comércio Ltda.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Integração e do Desenvolvimento Regional/Superintendência do Desenvolvimento da Amazônia",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52894910",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "54",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=54"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=54"
+    },
+    {
+      "id": "inlabs:52896292",
+      "tipo": "Resolução",
+      "numero": "CGE MEMP NA nº 14/2026",
+      "data": "2026-12-30",
+      "assunto": "2. DESDOBRAMENTO DO MAPA POR OBJETIVOS ESTRATÉGICOS/INICIATIVAS/INDICADORES 2.1. OBJETIVO ESTRATÉGICO Nº 1 - Melhorar o ambiente de negócios para o empreendedorismo 2.1.1. Iniciativas Estratégicas I - Unificação, simplificação e padronização das normas e decisões sobre registro e a legalização de pessoas jurídicas; II - Padronizar procedimentos de tributação sobre formas de atuação econômica III - Criar o Comitê Nacional de Obrigações acessórias, simplificação e tratamento favorecido de MPEs IV - (Excluída) V - Desenvolver o Novo Simples Nacional com base na reforma tributária VI - Revisão e atualização de orientações que constam do Portal da Redesim VII - (Excluída) VIII - (Excluída) IX - Mapeamento de ações da Administração Pública Federal em relação a MPEs X - Criação do Cadastro Nacion",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52896292",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "35",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=35"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=35"
+    },
+    {
+      "id": "inlabs:52898256",
+      "tipo": "Portaria",
+      "numero": "MCID nº 1852/2026",
+      "data": "2026-12-30",
+      "assunto": "Aprova o enquadramento, como prioritário, do Projeto de Investimento em Infraestrutura de Mobilidade Urbana proposto pela SPE SP TERMINAIS NOROESTE S.A.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério das Cidades/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52898256",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "15",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=15"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=15"
+    },
+    {
+      "id": "inlabs:52903268",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.768, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cergapa no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente re",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903268",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "72",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+    },
+    {
+      "id": "inlabs:52903253",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 13/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.779, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 222, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 13, conforme a seguir: Onde se lê: \"Art. 13 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cervam no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente rec",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903253",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "73",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+    },
+    {
+      "id": "inlabs:52903262",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 13/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.780, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164 , de 30 de setembro de 2026, Seção 1, página 222, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 13, conforme a seguir: Onde se lê: \"Art. 13 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Codesam no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente r",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903262",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "73",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+    },
+    {
+      "id": "inlabs:52903289",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.781, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 222, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Coopercocal no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivament",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903289",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "73",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+    },
+    {
+      "id": "inlabs:52903256",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 4.506, de 26 de novembro de 2026, cujo resumo foi publicado no D.O. nº 223, v. 164, de 27 de novembro de 2026, Seção 1, página 216, constante do Processo nº 48500.031159/2025-28, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cermc no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente reco",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903256",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "74",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+    },
+    {
+      "id": "inlabs:52903304",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 4.510, de 26 de novembro de 2026, cujo resumo foi publicado no D.O. nº 223, v. 164, de 27 de novembro de 2026, Seção 1, página 216, constante do Processo nº 48500.031159/2025-28, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cerim no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente reco",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903304",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "74",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+    },
+    {
+      "id": "inlabs:52903271",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.769, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cergral no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente re",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903271",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "72",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+    },
+    {
+      "id": "inlabs:52903265",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.770, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cernhe no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente rec",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903265",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "72",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+    },
+    {
+      "id": "inlabs:52903292",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.771, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cerpalo no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente re",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903292",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "72",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+    },
+    {
+      "id": "inlabs:52903307",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 13/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.772, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 13, conforme a seguir: Onde se lê: \"Art. 13 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cersad no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente rec",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903307",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "72",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+    },
+    {
+      "id": "inlabs:52903277",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.773, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cersul no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente rec",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903277",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "72",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+    },
+    {
+      "id": "inlabs:52903274",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 13/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.774, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 13, conforme a seguir: Onde se lê: \"Art. 13 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Certrel no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente re",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903274",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "72",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=72"
+    },
+    {
+      "id": "inlabs:52903259",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.775, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Coopera no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente re",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903259",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "73",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+    },
+    {
+      "id": "inlabs:52903280",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.778, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 222, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cermoful no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente r",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903280",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "73",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+    },
+    {
+      "id": "inlabs:52903899",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 4.887, de 18 de dezembro de 2026, cujo resumo foi publicado no D.O. nº 239, v. 164, de 21 de dezembro de 2026, Seção 1, página 88, constante do Processo nº 48500.031160/2025-52, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Ceprag no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente reco",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903899",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "75",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+    },
+    {
+      "id": "inlabs:52903917",
+      "tipo": "Retificação",
+      "numero": "Retificação de HOMOLOGATORIA nº 3618/2026",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra da Resolução Homologatória nº 3.618, de 27 de outubro de 2026, publicada no D.O. de 29 de outubro de 2026, seção 1, p. 54, v. 164, nº 205, com instrução no âmbito do processo 48500.029180/2025-63, acessível no endereço eletrônico legislacao.aneel.gov.br, retifica-se o § 4º do Art. 5º, conforme a seguir: Onde se lê: \"Art. 5º [...] \"§ 4º Para os fatos geradores ocorridos a partir de 1º de janeiro de 2027, observado o regime tributário vigente, a TUST-CDE deverá ser considerada sem a incidência de PIS/COFINS.\" Leia-se: \" Art. 5º [...] \"§ 4º Para os fatos geradores ocorridos a partir de 1º de março de 2027, observado o regime tributário vigente, a TUST-CDE deverá ser considerada sem a incidência de PIS/COFINS.\"",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903917",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "76",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+    },
+    {
+      "id": "inlabs:52903869",
+      "tipo": "Retificação",
+      "numero": "Retificação de HOMOLOGATORIA nº 3619/2026",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra da Resolução Homologatória Nº 3.619, de 17 de novembro de 2026, cujo resumo foi publicado no D.O. nº 219, v. 164, de 23 de novembro de 2026, Seção 1, página 132, constante do Processo nº 48500.030191/2025-96, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 14, conforme a seguir: Onde se lê: \"Art. 14 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Equatorial CEEE no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os ",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903869",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "76",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+    },
+    {
+      "id": "inlabs:52903902",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.761, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cegero no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente rec",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903902",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "76",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+    },
+    {
+      "id": "inlabs:52903920",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.760, de 28/09/2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 28 de setembro de 2026, Seção 1, página 220, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cedri no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente recolhidos e os ",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903920",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "71",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=71"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=71"
+    },
+    {
+      "id": "inlabs:52903905",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.762, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cejama no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente rec",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903905",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "71",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=71"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=71"
+    },
+    {
+      "id": "inlabs:52903893",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 13/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.763, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 13, conforme a seguir: Onde se lê: \"Art. 13 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Ceraçá no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente rec",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903893",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "71",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=71"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=71"
+    },
+    {
+      "id": "inlabs:52903923",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 13/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.765, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 221, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 13, conforme a seguir: Onde se lê: \"Art. 13 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cerej no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente reco",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903923",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "71",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=71"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=71"
+    },
+    {
+      "id": "inlabs:52903914",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 4.508, de 26 de novembro de 2026, cujo resumo foi publicado no D.O. nº 223, v. 164, de 27 de novembro de 2026, Seção 1, página 216, constante do Processo nº 48500.031159/2025-28, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cedrap no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente rec",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903914",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "74",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+    },
+    {
+      "id": "inlabs:52903872",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 4.509, de 26 de novembro de 2026, cujo resumo foi publicado no D.O. nº 223, v. 164, de 27 de novembro de 2026, Seção 1, página 216, constante do Processo nº 48500.031159/2025-28, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Ceral Anitápolis no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetiv",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52903872",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "74",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+    },
+    {
+      "id": "inlabs:52904382",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.776, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 222, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Coopermila no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904382",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "73",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+    },
+    {
+      "id": "inlabs:52904394",
+      "tipo": "Retificação",
+      "numero": "Retificação de HOMOLOGATORIA nº 3613/2026",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra da Resolução Homologatória Nº 3.613, de 20 de outubro de 2026, cujo resumo foi publicado no D.O. nº 200, v. 164, de 22 de outubro de 2026, Seção 1, página 61, constante do Processo nº 48500.030951/2025-65, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 11, conforme a seguir: Onde se lê: \"Art. 11 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Equatorial GO no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valor",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904394",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "75",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+    },
+    {
+      "id": "inlabs:52904400",
+      "tipo": "Retificação",
+      "numero": "Retificação de HOMOLOGATORIA nº 3614/2026",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra da Resolução Homologatória Nº 3.614, de 20 de outubro de 2026, cujo resumo foi publicado no D.O. nº 200, v. 164, de 22 de outubro de 2026, Seção 1, página 61, constante do Processo nº 48500.030189/2025-17, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 13, conforme a seguir: Onde se lê: \"Art. 13 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Neoenergia BSB no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valo",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904400",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "75",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+    },
+    {
+      "id": "inlabs:52904397",
+      "tipo": "Retificação",
+      "numero": "Retificação de HOMOLOGATORIA nº 3621/2026",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra da Resolução Homologatória Nº 3.621, de 1º de dezembro de 2026, cujo resumo foi publicado no D.O. nº 226, v. 164, de 2 de dezembro de 2026, Seção 1, página 143, constante do Processo nº 48500.030974/2025-70, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 13, conforme a seguir: Onde se lê: \"Art. 13 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Equatorial PI no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os val",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904397",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "76",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+    },
+    {
+      "id": "inlabs:52904376",
+      "tipo": "Retificação",
+      "numero": "Retificação de HOMOLOGATORIA nº 3622/2026",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra da Resolução Homologatória Nº 3.622, de 8 de dezembro de 2026, cujo resumo foi publicado no D.O. nº 233, v. 164, de 11 de dezembro de 2026, Seção 1, página 144, constante do Processo nº 48500.030978/2025-58, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 10, conforme a seguir: Onde se lê: \"Art. 10 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Energisa AC no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valor",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904376",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "76",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+    },
+    {
+      "id": "inlabs:52904403",
+      "tipo": "Retificação",
+      "numero": "Retificação de HOMOLOGATORIA nº 3623/2026",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra da Resolução Homologatória Nº 3.623, de 8 de dezembro de 2026, cujo resumo foi publicado no D.O. nº 233, v. 164, de 11 de dezembro de 2026, Seção 1, página 144, constante do Processo nº 48500.030979/2025-01, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 10, conforme a seguir: Onde se lê: \"Art. 10 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Energisa RO no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valor",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904403",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "76",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=76"
+    },
+    {
+      "id": "inlabs:52904385",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.777, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 222, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Coorsel no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente re",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904385",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "73",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=73"
+    },
+    {
+      "id": "inlabs:52904379",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 12/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 3.782, de 28 de setembro de 2026, cujo resumo foi publicado no D.O. nº 185, v. 164, de 30 de setembro de 2026, Seção 1, página 222, constante do Processo nº 48500.031148/2025-48, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Cooperzem no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente ",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904379",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "74",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+    },
+    {
+      "id": "inlabs:52904370",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 10/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 4.369, de 17 de novembro de 2026, cujo resumo foi publicado no D.O. nº 218, v. 164, de 19 de novembro de 2026, Seção 1, página 88, retificado no D.O de 26 de novembro de 2026, constante do Processo nº 48500.030970/2025-91, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 10, conforme a seguir: Onde se lê: \"Art. 10 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela DMED no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da d",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904370",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "74",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+    },
+    {
+      "id": "inlabs:52904391",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 14/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 4.373, de 18 de novembro de 2026, cujo resumo foi publicado no D.O. nº 218, v. 164, de 19 de novembro de 2026, Seção 1, página 88, constante do Processo nº 48500.030190/2025-41, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 14, conforme a seguir: Onde se lê: \"Art. 14 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Chesp no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente recol",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904391",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "74",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=74"
+    },
+    {
+      "id": "inlabs:52904406",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 13/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 4.889, de 18 de dezembro de 2026, cujo resumo foi publicado no D.O. nº 239, v. 164, de 21 de dezembro de 2026, Seção 1, página 88, constante do Processo nº 48500.031160/2025-52, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 13, conforme a seguir: Onde se lê: \"Art. 13 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Coopernorte no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904406",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "75",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+    },
+    {
+      "id": "inlabs:52904373",
+      "tipo": "Retificação",
+      "numero": "Retificação de A-SE: \"ART. nº 13/2027",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra do Despacho Nº 4.893, de 18 de dezembro de 2026, cujo resumo foi publicado no D.O. nº 239, v. 164, de 21 de dezembro de 2026, Seção 1, página 89, constante do Processo nº 48500.031160/2025-52, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 13, conforme a seguir: Onde se lê: \"Art. 13 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela Coopersul no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efetivamente r",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904373",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "75",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+    },
+    {
+      "id": "inlabs:52904409",
+      "tipo": "Retificação",
+      "numero": "Retificação de HOMOLOGATORIA nº 3611/2026",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra da Resolução Homologatória Nº 3.611, de 13 de outubro de 2026, cujo resumo foi publicado no D.O. nº 196, v. 164, de 16 de outubro de 2026, Seção 1, página 119, constante do Processo nº 48500.030953/2025-54, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 11, conforme a seguir: Onde se lê: Art. 11. Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela EDP SP no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os valores efe",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904409",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "75",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+    },
+    {
+      "id": "inlabs:52904388",
+      "tipo": "Retificação",
+      "numero": "Retificação de HOMOLOGATORIA nº 3612/2026",
+      "data": "2026-12-30",
+      "assunto": "RETIFICAÇÃO Na íntegra da Resolução Homologatória Nº 3.612, de 13 de outubro de 2026, cujo resumo foi publicado no D.O. nº 196, v. 164, de 16 de outubro de 2026, Seção 1, página 119, constante do Processo nº 48500.030955/2025-43, disponibilizado no endereço eletrônico legislacao.aneel.gov.br, retificar o Art. 12, conforme a seguir: Onde se lê: \"Art. 12 Para os fatos geradores ocorridos até 31 de dezembro de 2026, fica autorizada a inclusão, no valor total a ser pago pelos consumidores, usuários e agentes supridos, das despesas relativas ao PIS/Pasep e à Cofins efetivamente incorridas pela CPFL Piratininga no exercício da atividade de distribuição de energia elétrica. § 1º Em função de eventual variação mensal das alíquotas efetivas do PIS/Pasep e da Cofins, bem como da defasagem entre os v",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Gestão Tarifária e Regulação Econômica",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52904388",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "75",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
+    },
     {
       "id": "inlabs:52871088",
       "tipo": "Resolução",
@@ -16037,6 +17176,33 @@ window.radarLocal = {
           "pagina": "48",
           "natureza": "retificação",
           "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F08%2F2026&jornal=515&pagina=48"
+        },
+        {
+          "id": "52903860",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "71",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=71"
+        },
+        {
+          "id": "52903911",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "71",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=71"
+        },
+        {
+          "id": "52903890",
+          "data": "2026-12-30",
+          "secao": "DO1",
+          "edicao": "245",
+          "pagina": "71",
+          "natureza": "retificação",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=71"
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=19%2F08%2F2026&jornal=515&pagina=48"
@@ -16896,6 +18062,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-30T02:28:34+00:00",
+  "atualizadoEm": "2026-12-30T17:16:52+00:00",
   "projetosPendentes": []
 };
