@@ -90,14 +90,14 @@ window.radarLocal = {
         "resumo": "Uma indústria que receber milho de um produtor rural pessoa física em 10 de janeiro de 2027 encontrará dois atos oficiais com datas que não combinam. O primeiro é a Portaria Conjunta MF/CGIBS 17, de 17 de dezembro de…",
         "url": "https://conjur.com.br/2026-dez-31/credito-presumido-na-compra-de-produtor-rural-qual-regra-vale-em-janeiro-e-fevereiro-de-2027/",
         "radares": [
-          "tributario",
-          "agro"
+          "agro",
+          "tributario"
         ],
         "assuntos": [
           "Consumo",
-          "Regimes e agro",
+          "Mercado e comércio",
           "Produção e safra",
-          "Mercado e comércio"
+          "Regimes e agro"
         ],
         "publicadoEm": "2026-12-31T16:17:12+00:00",
         "id": "28c059a920d808ac5fd36891",
@@ -169,6 +169,23 @@ window.radarLocal = {
         "publicadoEm": "2026-12-31T12:30:00-03:00",
         "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-argelia-na-namibia-no-gabao-e-na-costa-rica",
         "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-argelia-na-namibia-no-gabao-e-na-costa-rica/copia-de-capa-site.png/@@images/e5ae05eb-c6fa-4954-9836-06b3b1df81fa.png"
+      },
+      {
+        "data": "2026-12-31",
+        "fonte": "ConJur",
+        "titulo": "Dúvidas sobre contencioso preocupam idealizadores da reforma tributária",
+        "resumo": "A convivência de dois modelos de tributação sobre o consumo durante o período de transição e os impactos dos regimes específicos, diferenciados e favorecidos devem concentrar parte das discussões jurídicas sobre a…",
+        "url": "https://conjur.com.br/2026-dez-31/duvidas-sobre-contencioso-preocupam-idealizadores-da-reforma-tributaria/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-31T20:51:09+00:00",
+        "id": "4820d4250bed51353d0f72ad",
+        "canonico": "https://conjur.com.br/2026-dez-31/duvidas-sobre-contencioso-preocupam-idealizadores-da-reforma-tributaria/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/12/PGFN.jpg"
       }
     ],
     "2026-12-30": [
@@ -6118,6 +6135,116 @@ window.radarLocal = {
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=515&pagina=17"
+    },
+    {
+      "id": "inlabs:52921650",
+      "tipo": "Portaria",
+      "numero": "Portaria nº 879/2026",
+      "data": "2026-12-31",
+      "assunto": "XIII - registrar, no Siafi, os bloqueios de créditos em razão de alterações orçamentárias solicitadas; e XIV - exercer outras atribuições correlatas que lhe forem cometidas pela Coordenação de Orçamento e Finanças. Art. 37. À Divisão de Execução Financeira compete: I - executar a programação financeira e as movimentações financeiras autorizadas, solicitando recursos financeiros ao órgão setorial de finanças; II - emitir e registrar os documentos relativos à execução orçamentária e financeira da despesa; III - realizar os procedimentos de pagamento das despesas regularmente instruídas; IV - efetuar retenções e recolhimentos tributários incidentes sobre os pagamentos; V - prestar informações sobre as liberações de recursos financeiros, em consonância com os limites estabelecidos pelo órgão s",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Cultura/Fundação Nacional de Artes",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52921650",
+          "data": "2026-12-31",
+          "secao": "DO1E",
+          "edicao": "246-C",
+          "pagina": "16",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=602&pagina=16"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=602&pagina=16"
+    },
+    {
+      "id": "inlabs:52929886",
+      "tipo": "Instrução Normativa",
+      "numero": "IBAMA nº 19/2026",
+      "data": "2026-12-31",
+      "assunto": "Altera a Instrução Normativa Ibama nº 22, de 22 de dezembro de 2021, e estabelece regras de transição para o Relatório Anual de Atividades Potencialmente Poluidoras e Utilizadoras de Recursos Ambientais - RAPP 2027 referente ao ano-base de 2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52929886",
+          "data": "2026-12-31",
+          "secao": "DO1E",
+          "edicao": "246-C",
+          "pagina": "71",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=602&pagina=71"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=602&pagina=71"
+    },
+    {
+      "id": "inlabs:52944378",
+      "tipo": "Instrução Normativa",
+      "numero": "RFB nº 2360/2026",
+      "data": "2026-12-31",
+      "assunto": "Altera a Instrução Normativa RFB nº 2.305, de 31 de dezembro de 2025, que dispõe sobre a redução linear dos incentivos e benefícios de natureza tributária, financeira ou creditícia concedidos no âmbito da União.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52944378",
+          "data": "2026-12-31",
+          "secao": "DO1E",
+          "edicao": "246-C",
+          "pagina": "60",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=602&pagina=60"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=602&pagina=60"
+    },
+    {
+      "id": "inlabs:52947284",
+      "tipo": "Portaria",
+      "numero": "MF/CGIBS nº 19/2026",
+      "data": "2026-12-31",
+      "assunto": "Divulga a revisão da lista de insumos para fabricação de defensivos agropecuários, incluindo novos produtos, de que trata os arts. 213, §2º, inciso II, do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, sujeitos à redução em 60% (sessenta por cento) das alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52947284",
+          "data": "2026-12-31",
+          "secao": "DO1E",
+          "edicao": "246-C",
+          "pagina": "37",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=602&pagina=37"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=602&pagina=37"
+    },
+    {
+      "id": "inlabs:52947612",
+      "tipo": "Portaria",
+      "numero": "MF/CGIBS nº 20/2026",
+      "data": "2026-12-31",
+      "assunto": "Divulga a lista dos medicamentos sujeitos à redução a zero das alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52947612",
+          "data": "2026-12-31",
+          "secao": "DO1E",
+          "edicao": "246-C",
+          "pagina": "39",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=602&pagina=39"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=602&pagina=39"
     },
     {
       "id": "cgibs:resolucao:2026:25",
@@ -18783,6 +18910,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-31T17:31:32+00:00",
+  "atualizadoEm": "2026-12-31T21:56:36+00:00",
   "projetosPendentes": []
 };
