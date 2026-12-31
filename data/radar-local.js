@@ -1,6 +1,176 @@
 // Gerado a partir de radar.json.
 window.radarLocal = {
   "noticias": {
+    "2026-12-31": [
+      {
+        "data": "2026-12-31",
+        "fonte": "Agência Brasil",
+        "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+        "resumo": "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em lei complementar sancionada em…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-31T14:06:00-03:00",
+        "id": "45bdf0512508cd329ac9d77b",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
+      },
+      {
+        "data": "2026-12-31",
+        "fonte": "Agência Brasil",
+        "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+        "resumo": "O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina. De acordo com decreto publicado no Diário Oficial da União , o desconto teve redução de R$ 0,10 por litro. O abatimento, que…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-31T11:52:00-03:00",
+        "id": "8650b487f77c19d9b3507dfe",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor"
+      },
+      {
+        "data": "2026-12-31",
+        "fonte": "Portal Contábeis",
+        "titulo": "ICMS-ST: SP retira produtos do regime a partir de abril de 2027",
+        "resumo": "São Paulo anunciou redução na lista do ICMS - ST para abril de 2027. Entenda os possíveis impactos na apuração, nos estoques e na rotina fiscal. Leia mais em https://www.contabeis.com.br/noticias/81319/icms-st-sp-…",
+        "url": "https://www.contabeis.com.br/noticias/81319/icms-st-sp-retira-produtos-do-regime-a-partir-de-abril-de-2027/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-31T10:30:13-03:00",
+        "id": "98a7f0796249b2da57408aad",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74229-65b458f3cecd456f201bb538110e477f.jpg"
+      },
+      {
+        "data": "2026-12-31",
+        "fonte": "JOTA",
+        "titulo": "Quem é Aguinaldo Ribeiro, escolhido para comandar o MDIC no Lula 4",
+        "resumo": "Deputado do PP-PB foi ministro das Cidades no governo Dilma, líder de Michel Temer na Câmara e relator da reforma tributária e do PL da IA",
+        "url": "https://www.jota.info/executivo/quem-e-aguinaldo-ribeiro-escolhido-para-comandar-o-mdic-no-lula-4",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-31T17:00:00+00:00",
+        "id": "d3c6ba8f1d52be2eca339036",
+        "imagem": "https://images.jota.info/wp-content/uploads/2025/06/aguinaldo-ribeiro-150x150.jpg"
+      },
+      {
+        "data": "2026-12-31",
+        "fonte": "JOTA",
+        "titulo": "Carf afasta contribuição previdenciária sobre abono por adesão a plano de carreira",
+        "resumo": "Em decisão favorável à Petrobras, conselho conclui que pagamento foi não habitual e sem vinculação ao salário",
+        "url": "https://www.jota.info/tributos/carf-afasta-contribuicao-previdenciaria-sobre-abono-por-adesao-a-plano-de-carreira",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-31T09:02:32+00:00",
+        "id": "8e3092f909693529da5387cb",
+        "imagem": "https://images.jota.info/wp-content/uploads/2023/11/petrobras-rmnrn-vitoria-stf-150x150.jpg"
+      },
+      {
+        "data": "2026-12-31",
+        "fonte": "ConJur",
+        "titulo": "Crédito presumido na compra de produtor rural: qual regra vale em janeiro e fevereiro de 2027?",
+        "resumo": "Uma indústria que receber milho de um produtor rural pessoa física em 10 de janeiro de 2027 encontrará dois atos oficiais com datas que não combinam. O primeiro é a Portaria Conjunta MF/CGIBS 17, de 17 de dezembro de…",
+        "url": "https://conjur.com.br/2026-dez-31/credito-presumido-na-compra-de-produtor-rural-qual-regra-vale-em-janeiro-e-fevereiro-de-2027/",
+        "radares": [
+          "tributario",
+          "agro"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Regimes e agro",
+          "Produção e safra",
+          "Mercado e comércio"
+        ],
+        "publicadoEm": "2026-12-31T16:17:12+00:00",
+        "id": "28c059a920d808ac5fd36891",
+        "canonico": "https://conjur.com.br/2026-dez-31/credito-presumido-na-compra-de-produtor-rural-qual-regra-vale-em-janeiro-e-fevereiro-de-2027/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/05/opiniao-2.jpg"
+      },
+      {
+        "data": "2026-12-31",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Reforma Tributária instala comitê para unificar a interpretação dos novos tributos",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-instala-comite-para-unificar-a-interpretacao-dos-novos-tributos",
+        "resumo": "Nova instância reúne Receita Federal a as administrações tributárias dos estados e dos municípios para garantir regras mais claras e uniformes, ampliar a segurança jurídica e prevenir conflitos tributários",
+        "id": "3e124fb31caf40f67ea71dc3",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-31T12:22:00-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-instala-comite-para-unificar-a-interpretacao-dos-novos-tributos"
+      },
+      {
+        "data": "2026-12-31",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a Reforma Tributária",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
+        "resumo": "Material esclarece dúvidas sobre a transição para a CBS, aproveitamento de créditos tributários, Simples Nacional e outros temas relevantes para empresas e profissionais da contabilidade",
+        "id": "27147574d8a544d9971380dd",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2026-12-31T12:13:00-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria"
+      },
+      {
+        "data": "2026-12-31",
+        "fonte": "Ministério da Fazenda",
+        "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+        "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
+        "resumo": "Iniciativa reúne tecnologia, conhecimento técnico e colaboração institucional para esclarecer dúvidas dos profissionais da contabilidade sobre as novas regras tributárias",
+        "id": "cd3acfe008ff876f554e41f3",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2026-12-31T12:08:00-03:00",
+        "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial"
+      },
+      {
+        "data": "2026-12-31",
+        "fonte": "MAPA",
+        "titulo": "Abertura de mercado agropecuário para o Brasil na Argélia, na Namíbia, no Gabão e na Costa Rica",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-argelia-na-namibia-no-gabao-e-na-costa-rica",
+        "resumo": "Com estes anúncios, o agronegócio brasileiro alcança 742 aberturas de mercado desde o início de 2023",
+        "id": "9af8ad65432fd4af7702a50d",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2026-12-31T12:30:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-argelia-na-namibia-no-gabao-e-na-costa-rica",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-argelia-na-namibia-no-gabao-e-na-costa-rica/copia-de-capa-site.png/@@images/e5ae05eb-c6fa-4954-9836-06b3b1df81fa.png"
+      }
+    ],
     "2026-12-30": [
       {
         "data": "2026-12-30",
@@ -318,6 +488,23 @@ window.radarLocal = {
         "id": "7e178ecde3b7608d8d174567",
         "canonico": "https://conjur.com.br/2026-dez-30/itcmd-sobre-quotas-depois-da-lc-227-2026-a-base-a-valor-de-mercado-ja-vale-nos-estados/",
         "imagem": "https://conjur.com.br/wp-content/uploads/2026/05/opiniao-2.jpg"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "MAPA",
+        "titulo": "CMN prorroga para abril de 2027 o início da verificação de desmatamento no crédito rural",
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/cmn-prorroga-para-abril-de-2027-o-inicio-da-verificacao-de-desmatamento-no-credito-rural",
+        "resumo": "Novo prazo vale para imóveis acima de quinze módulos fiscais e foi definido após pedido do Mapa em ofício assinado pelo ministro André de Paula ao Ministério da Fazenda",
+        "id": "ee6a43cad0cbeb7fcea8b23e",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Política agrícola e crédito"
+        ],
+        "publicadoEm": "2026-12-30T19:18:00-03:00",
+        "canonico": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/cmn-prorroga-para-abril-de-2027-o-inicio-da-verificacao-de-desmatamento-no-credito-rural",
+        "imagem": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/cmn-prorroga-para-abril-de-2027-o-inicio-da-verificacao-de-desmatamento-no-credito-rural/capa-site-2026-12-30t181138-492.png/@@images/4e6dc86d-2285-4080-904a-95511a707632.png"
       }
     ],
     "2026-12-29": [
@@ -5823,6 +6010,116 @@ window.radarLocal = {
   },
   "normas": [
     {
+      "id": "inlabs:52902602",
+      "tipo": "Portaria",
+      "numero": "RFB nº 776/2026",
+      "data": "2026-12-31",
+      "assunto": "Dispõe sobre a jurisdição fiscal das unidades descentralizadas da Secretaria Especial da Receita Federal do Brasil.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52902602",
+          "data": "2026-12-31",
+          "secao": "DO1",
+          "edicao": "246",
+          "pagina": "258",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=515&pagina=258"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=515&pagina=258"
+    },
+    {
+      "id": "inlabs:52918497",
+      "tipo": "Resolução",
+      "numero": "COFIEX/MPO nº 195/2026",
+      "data": "2026-12-31",
+      "assunto": "RESOLUÇÃO COFIEX/MPO Nº 195, DE 3 DE DEZEMBRO DE 2026 O Presidente da Cofiex, no uso de suas atribuições conferidas pelo Parágrafo Único do art.7º do Decreto nº 9.075, de 6 de junho de 2017, e tendo em vista o deliberado na 191ª Reunião da Cofiex, ocorrida em 03 de dezembro de 2026, resolve: Autorizar, com as ressalvas estipuladas, a preparação do projeto/programa, nos seguintes termos: 1. Nome: Intervenções em Infraestrutura e Mobilidade Urbana de Belo Horizonte 2. Mutuário: Município de Belo Horizonte - MG 3. Garantidor: República Federativa do Brasil 4. Entidade Financiadora: New Development Bank - NDB 5. Valor do Empréstimo: USD 76.202.900,64 6. Valor da Contrapartida: no mínimo 20% do total do projeto/programa Ressalvas: a) A concessão de garantia da União está condicionada à adequaçã",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Planejamento e Orçamento/Comissão de Financiamentos Externos",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52918497",
+          "data": "2026-12-31",
+          "secao": "DO1",
+          "edicao": "246",
+          "pagina": "326",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=515&pagina=326"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=515&pagina=326"
+    },
+    {
+      "id": "inlabs:52918542",
+      "tipo": "Resolução",
+      "numero": "COFIEX/MPO nº 197/2026",
+      "data": "2026-12-31",
+      "assunto": "RESOLUÇÃO COFIEX/MPO Nº 197, DE 3 DE DEZEMBRO DE 2026 O Presidente da Cofiex, no uso de suas atribuições conferidas pelo Parágrafo Único do art.7º do Decreto nº 9.075, de 6 de junho de 2017, e tendo em vista o deliberado na 191ª Reunião da Cofiex, ocorrida em 03 de dezembro de 2026, resolve: Autorizar, com as ressalvas estipuladas, a preparação do Programa, nos seguintes termos: 1. Nome: Programa de Reestruturação e Equilíbrio Fiscal 2. Mutuário: Estado do Rio de Janeiro 3. Garantidor: República Federativa do Brasil 4. Entidade Financiadora: Banco Internacional para Reconstrução e Desenvolvimento - BIRD 5. Valor do Empréstimo: até USD 1.011.795.176,38 Ressalvas: a) A concessão de garantia da União está condicionada à adequação da minuta contratual negociada ao prazo de carência máximo para",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Planejamento e Orçamento/Comissão de Financiamentos Externos",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52918542",
+          "data": "2026-12-31",
+          "secao": "DO1",
+          "edicao": "246",
+          "pagina": "327",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=515&pagina=327"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=515&pagina=327"
+    },
+    {
+      "id": "inlabs:52921524",
+      "tipo": "Resolução",
+      "numero": "GECEX nº 1011/2026",
+      "data": "2026-12-31",
+      "assunto": "Altera a Resolução Gecex nº 948, de 4 de agosto de 2026, para fins de alteração da Nomenclatura Comum do Mercosul e sua correspondente Tarifa Externa Comum, conforme estabelecido na Resolução nº 50/26 do Grupo Mercado Comum do Mercosul.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52921524",
+          "data": "2026-12-31",
+          "secao": "DO1",
+          "edicao": "246",
+          "pagina": "17",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=515&pagina=17"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=515&pagina=17"
+    },
+    {
+      "id": "inlabs:52921521",
+      "tipo": "Resolução",
+      "numero": "GECEX nº 1016/2026",
+      "data": "2026-12-31",
+      "assunto": "Altera a Resolução Gecex nº 512, de 16 de agosto de 2023, que dispõe sobre reduções temporárias da alíquota do Imposto de Importação para bens de capital - BK e bens de informática e telecomunicações - BIT sem capacidade de produção nacional equivalente, na condição de Ex-tarifário.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52921521",
+          "data": "2026-12-31",
+          "secao": "DO1",
+          "edicao": "246",
+          "pagina": "17",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=515&pagina=17"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31%2F12%2F2026&jornal=515&pagina=17"
+    },
+    {
       "id": "cgibs:resolucao:2026:25",
       "tipo": "Resolução",
       "numero": "CGIBS nº 25/2026",
@@ -6875,6 +7172,154 @@ window.radarLocal = {
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=21"
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:30",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 30/2026",
+      "data": "2026-12-30",
+      "assunto": "Dispõe sobre os efeitos da decisão do Supremo Tribunal Federal, no âmbito das Ações Diretas de Inconstitucionalidade nº 8.053/DF e nº 8.071/DF.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52925987",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-E",
+          "pagina": "6",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=612&pagina=6"
+        }
+      ]
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:31",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 31/2026",
+      "data": "2026-12-30",
+      "assunto": "Dispõe sobre a conversão à temperatura de 20 °C (vinte graus Celsius) do volume dos combustíveis líquidos comercializados por volume, para fins de determinação da base de cálculo do Imposto sobre Bens e Serviços – IBS e da Contribuição Social sobre Bens e Serviços – CBS no regime específico dos combustíveis.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52925990",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-E",
+          "pagina": "6",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=612&pagina=6"
+        }
+      ]
+    },
+    {
+      "id": "cgibs:ato-conjunto:rfb-cgibs:2026:32",
+      "tipo": "Ato conjunto",
+      "numero": "RFB/CGIBS nº 32/2026",
+      "data": "2026-12-30",
+      "assunto": "Estabelece hipóteses em que o pagamento da Contribuição Social sobre Bens e Serviços – CBS e do Imposto sobre Bens e Serviços – IBS incidentes na importação de bens materiais por sujeito passivo certificado no Programa Brasileiro de Operador Econômico Autorizado – Programa OEA poderá ocorrer em momento posterior à entrega dos bens submetidos a despacho para consumo.",
+      "fonte": "CGIBS",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31111009-ato-conjunto-rfb-cgibs-32-30-12-doupdf-261231-110511.pdf",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52925996",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-E",
+          "pagina": "7",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=612&pagina=7"
+        }
+      ]
+    },
+    {
+      "id": "federal:resolucao:2026:1011",
+      "tipo": "Resolução",
+      "numero": "GECEX nº 1.011/2026",
+      "data": "2026-12-30",
+      "assunto": "RESOLUÇÃO GECEX Nº 1.011, DE 30 DE DEZEMBRO DE 2026 Altera a Resolução Gecex nº 948, de 4 de agosto de 2026, para fins de alteração da Nomenclatura Comum do Mercosul e sua correspondente Tarifa Externa Comum, conforme estabelecido na Resolução nº 50/26 do Grupo Mercado Comum do Mercosul. O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atribuições que lhe confere o art. 6º,c...",
+      "fonte": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-gecex-n-1.011-de-30-de-dezembro-de-2026-753663503",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "federal:resolucao:2026:1016",
+      "tipo": "Resolução",
+      "numero": "GECEX nº 1.016/2026",
+      "data": "2026-12-30",
+      "assunto": "RESOLUÇÃO GECEX Nº 1.016, DE 30 DE DEZEMBRO DE 2026 Altera a Resolução Gecex nº 512, de 16 de agosto de 2023, que dispõe sobre reduções temporárias da alíquota do Imposto de Importação para bens de capital - BK e bens de informática e telecomunicações - BIT sem capacidade de produção nacional equivalente, na condição de Ex-tarifário. O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no ...",
+      "fonte": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-gecex-n-1.016-de-30-de-dezembro-de-2026-753669743",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações."
+    },
+    {
+      "id": "federal:instrucao-normativa:2026:2359",
+      "tipo": "Instrução normativa",
+      "numero": "RFB nº 2.359/2026",
+      "data": "2026-12-30",
+      "assunto": "INSTRUÇÃO NORMATIVA RFB Nº 2.359, DE 30 DE DEZEMBRO DE 2026 Altera a Instrução Normativa RFB nº 2.356, de 15 de dezembro de 2026, que dispõe sobre a retenção na fonte do imposto sobre a renda e da Contribuição Social sobre o Lucro Líquido incidentes sobre os pagamentos efetuados pela prestação de serviços e pelo fornecimento de bens e serviços nas hipóteses que menciona. O SECRETÁRIO ESPECIAL DA R...",
+      "fonte": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.359-de-30-de-dezembro-de-2026-753415409",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52924345",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-E",
+          "pagina": "6",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=612&pagina=6"
+        }
+      ]
+    },
+    {
+      "id": "inlabs:52924721",
+      "tipo": "Instrução Normativa",
+      "numero": "RFB nº 2358/2026",
+      "data": "2026-12-30",
+      "assunto": "Altera a Instrução Normativa RFB nº 2.228, de 3 de outubro de 2024, que dispõe sobre a Contribuição Social sobre o Lucro Líquido no processo de adaptação da legislação brasileira às regras Globais Contra a Erosão da Base Tributária, e a Instrução Normativa RFB nº 1.520, de 4 de dezembro de 2014, que dispõe sobre a tributação de lucros auferidos no exterior pelas pessoas jurídicas domiciliadas no País.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52924721",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-E",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=612&pagina=1"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=612&pagina=1"
+    },
+    {
+      "id": "inlabs:52925993",
+      "tipo": "Ato Conjunto",
+      "numero": "RFB/CGIBS nº 33/2026",
+      "data": "2026-12-30",
+      "assunto": "Disciplina o pagamento da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS devidos na importação de bens materiais por remessas internacionais, realizado pela empresa pública prestadora de serviço postal ou por empresa de courier responsável pelo despacho aduaneiro.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52925993",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-E",
+          "pagina": "7",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=612&pagina=7"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=612&pagina=7"
     },
     {
       "id": "inlabs:52871088",
@@ -18338,6 +18783,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-31T02:18:40+00:00",
+  "atualizadoEm": "2026-12-31T17:31:32+00:00",
   "projetosPendentes": []
 };
