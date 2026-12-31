@@ -227,8 +227,8 @@ window.radarLocal = {
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "publicadoEm": "2026-12-30T17:25:00-03:00",
         "id": "dce9c321364fafe2591c587c",
@@ -300,6 +300,24 @@ window.radarLocal = {
         ],
         "publicadoEm": "2026-12-30T16:45:26-03:00",
         "canonico": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria"
+      },
+      {
+        "data": "2026-12-30",
+        "fonte": "ConJur",
+        "titulo": "ITCMD sobre quotas depois da LC 227/2026: a base a valor de mercado já vale nos estados?",
+        "resumo": "A Lei Complementar 227, de 13 de janeiro de 2026, é conhecida sobretudo por instituir o Comitê Gestor do IBS, mas o seu Livro II trouxe outra mudança que interessa diretamente a quem cuida de sociedades familiares e de…",
+        "url": "https://conjur.com.br/2026-dez-30/itcmd-sobre-quotas-depois-da-lc-227-2026-a-base-a-valor-de-mercado-ja-vale-nos-estados/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Renda e patrimonio"
+        ],
+        "publicadoEm": "2026-12-30T23:16:13+00:00",
+        "id": "7e178ecde3b7608d8d174567",
+        "canonico": "https://conjur.com.br/2026-dez-30/itcmd-sobre-quotas-depois-da-lc-227-2026-a-base-a-valor-de-mercado-ja-vale-nos-estados/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/05/opiniao-2.jpg"
       }
     ],
     "2026-12-29": [
@@ -575,8 +593,8 @@ window.radarLocal = {
           "agro"
         ],
         "assuntos": [
-          "Produção e safra",
-          "Mercado e comércio"
+          "Mercado e comércio",
+          "Produção e safra"
         ],
         "resumo": "Região que concentra 41% da produção enfrenta acumulados históricos, danos às lavouras, comprometimento da infraestrutura e riscos ao escoamento",
         "publicadoEm": "2026-12-28T07:02:59",
@@ -6727,6 +6745,138 @@ window.radarLocal = {
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=515&pagina=75"
     },
     {
+      "id": "inlabs:52898555",
+      "tipo": "Portaria",
+      "numero": "MTE nº 2261/2026",
+      "data": "2026-12-30",
+      "assunto": "Aprova a proposta de reformulação orçamentária do Serviço Nacional de Aprendizagem do Cooperativismo - SESCOOP para o exercício 2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Trabalho e Emprego/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52898555",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-C",
+          "pagina": "27",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=27"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=27"
+    },
+    {
+      "id": "inlabs:52900762",
+      "tipo": "Portaria",
+      "numero": "MTE nº 2264/2026",
+      "data": "2026-12-30",
+      "assunto": "Aprova a proposta de reformulação orçamentária do Serviço Nacional de Aprendizagem Comercial - SENAC para o exercício 2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Trabalho e Emprego/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52900762",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-C",
+          "pagina": "34",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=34"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=34"
+    },
+    {
+      "id": "inlabs:52900840",
+      "tipo": "Portaria",
+      "numero": "MTE nº 2267/2026",
+      "data": "2026-12-30",
+      "assunto": "Aprova a Proposta de Reformulação Orçamentária do Serviço Nacional de Aprendizagem Industrial - SENAI para o exercício 2026.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério do Trabalho e Emprego/Gabinete do Ministro",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52900840",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-C",
+          "pagina": "37",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=37"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=37"
+    },
+    {
+      "id": "inlabs:52901185",
+      "tipo": "Resolução",
+      "numero": "CHAT nº 1/2026",
+      "data": "2026-12-30",
+      "assunto": "Instala o Comitê de Harmonização das Administrações Tributárias (CHAT), estabelece sua composição inicial, designa sua primeira Presidência e Vice-Presidência e aprova o seu Regimento Interno, nos termos dos arts. 319 a 321 da Lei Complementar nº 214, de 16 de janeiro de 2025.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Comitê",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52901185",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-C",
+          "pagina": "20",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=20"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=20"
+    },
+    {
+      "id": "inlabs:52902998",
+      "tipo": "Ato Técnico Conjunto",
+      "numero": "RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA nº 18/2026",
+      "data": "2026-12-30",
+      "assunto": "Dispõe sobre a aprovação, pela Secretaria Especial da Receita Federal do Brasil - RFB e pelo Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS, da documentação técnica da Declaração de Regimes Específicos - DeRE.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Fiscalização",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52902998",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-C",
+          "pagina": "21",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=21"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=21"
+    },
+    {
+      "id": "inlabs:52905393",
+      "tipo": "Portaria",
+      "numero": "CODAR nº 405/2026",
+      "data": "2026-12-30",
+      "assunto": "Prorroga o prazo de vigência da Portaria Codar nº 65, de 24 de dezembro de 2024, que institui equipe de execução de direito creditório objeto de pedidos de ressarcimento de créditos relativos à Contribuição para o PIS/Pasep e à Cofins.",
+      "fonte": "Diário Oficial da União",
+      "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Arrecadação, Cadastros e Atendimento/Coordenação-Geral de Arrecadação e Direito Creditório",
+      "situacao": "Publicado no Diário Oficial da União. Consulte o texto certificado para vigência e efeitos.",
+      "dou": [
+        {
+          "id": "52905393",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-C",
+          "pagina": "21",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=21"
+        }
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=21"
+    },
+    {
       "id": "inlabs:52871088",
       "tipo": "Resolução",
       "numero": "DICOL/SUDAM nº 2084/2026",
@@ -6834,6 +6984,27 @@ window.radarLocal = {
         }
       ],
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29%2F12%2F2026&jornal=601&pagina=20"
+    },
+    {
+      "id": "federal:portaria:2026:780",
+      "tipo": "Portaria",
+      "numero": "RFB nº 780/2026",
+      "data": "2026-12-29",
+      "assunto": "PORTARIA RFB Nº 780, DE 29 DE DEZEMBRO DE 2026 Dispõe sobre a especialização e a jurisdição das Delegacias da Receita Federal do Brasil de Gerenciamento de Riscos de Conformidade Tributária - Deris e das Delegacias da Receita Federal do Brasil de Fiscalização - Defis. O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhe conferem o art. 443, § 1º, o art. 446, parágrafo...",
+      "fonte": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-rfb-n-780-de-29-de-dezembro-de-2026-753413073",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52906245",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-C",
+          "pagina": "18",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=18"
+        }
+      ]
     },
     {
       "id": "inlabs:52862271",
@@ -12788,6 +12959,27 @@ window.radarLocal = {
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=27%2F10%2F2026&jornal=515&pagina=79"
     },
     {
+      "id": "federal:resolucao:2026:21",
+      "tipo": "Resolução",
+      "numero": "CONCIDADES nº 21/2026",
+      "data": "2026-10-27",
+      "assunto": "RESOLUÇÃO CONCIDADES Nº 21, DE 27 DE outubro DE 2026 Dispõe sobre o acompanhamento dos impactos da implementação da Reforma Tributária na Política Nacional de Saneamento Básico e recomenda providências institucionais para avaliação de seus efeitos sobre a universalização dos serviços, a modicidade tarifária e a sustentabilidade econômico-financeira do setor. O CONSELHO DAS CIDADES, no exercício da...",
+      "fonte": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-concidades-n-21-de-27-de-outubro-de-2026-753412664",
+      "situacao": "Publicado no catálogo oficial. Consulte o texto para vigência e alterações.",
+      "dou": [
+        {
+          "id": "52903409",
+          "data": "2026-12-30",
+          "secao": "DO1E",
+          "edicao": "245-C",
+          "pagina": "1",
+          "natureza": "publicação original",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30%2F12%2F2026&jornal=602&pagina=1"
+        }
+      ]
+    },
+    {
       "id": "inlabs:51906111",
       "tipo": "Resolução",
       "numero": "DICOL/SUDAM nº 1981/2026",
@@ -18146,6 +18338,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2026-12-30T22:10:32+00:00",
+  "atualizadoEm": "2026-12-31T02:18:40+00:00",
   "projetosPendentes": []
 };
