@@ -1,5 +1,141 @@
 {
   "noticias": {
+    "2027-01-01": [
+      {
+        "data": "2027-01-01",
+        "fonte": "Agência Brasil",
+        "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+        "resumo": "A partir desta sexta-feira (1º) está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Apesar de começar a valer hoje, os trabalhadores só vão receber o…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2027-01-01T11:17:00-03:00",
+        "id": "9e54384bc5db415d67fe4b5a",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta"
+      },
+      {
+        "data": "2027-01-01",
+        "fonte": "Agência Brasil",
+        "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+        "resumo": "O ano de 2027 começa com novas regras para o controle das contas públicas federais. As mudanças fazem parte de três medidas aprovadas pelo Congresso Nacional no fim de 2026: a Lei Complementar 239/2026 , a Emenda…",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Renda e patrimonio",
+          "Regimes e agro",
+          "Fiscal operacional",
+          "Politica fiscal"
+        ],
+        "publicadoEm": "2027-01-01T09:31:00-03:00",
+        "id": "af181e674f6551bf19ad49f8",
+        "canonico": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira"
+      },
+      {
+        "data": "2027-01-01",
+        "fonte": "Portal Contábeis",
+        "titulo": "Carreira contábil em 2027: áreas em alta e principais desafios",
+        "resumo": "Reforma Tributária , inteligência artificial e uso de dados devem transformar a carreira contábil em 2027; veja oportunidades e competências exigidas. Leia mais em https://www.contabeis.com.br/noticias/81299/carreira-…",
+        "url": "https://www.contabeis.com.br/noticias/81299/carreira-contabil-em-2027-areas-em-alta-e-principais-desafios/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2027-01-01T12:00:01-03:00",
+        "id": "e10bfd504d98538aaa156882",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74208-11445e34cecd111ed325d3809ae25b1d.jpg"
+      },
+      {
+        "data": "2027-01-01",
+        "fonte": "Portal Contábeis",
+        "titulo": "RFB libera agenda tributária de janeiro de 2027; organize o começo de ano",
+        "resumo": "Confira os prazos da agenda tributária de janeiro de 2027 para pessoas jurídicas, incluindo declarações, vencimentos e opções pelo Simples Nacional . Leia mais em https://www.contabeis.com.br/noticias/81409/rfb-libera-…",
+        "url": "https://www.contabeis.com.br/noticias/81409/rfb-libera-agenda-tributaria-de-janeiro-de-2027-organize-o-comeco-de-ano/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Regimes e agro"
+        ],
+        "publicadoEm": "2027-01-01T09:00:02-03:00",
+        "id": "964909ec9f9c0670ff2283f7",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74321-7cd807f5ab18776080fd74d2fe8931a5.jpg"
+      },
+      {
+        "data": "2027-01-01",
+        "fonte": "JOTA",
+        "titulo": "TJSC suspende processos de créditos de ICMS sobre produtos intermediários",
+        "resumo": "Tribunal catarinense optou pela suspensão para aguardar a decisão do STF no RE 1.424.015, que discute o assunto",
+        "url": "https://www.jota.info/coberturas-especiais/jurisprudente/tjsc-suspende-processos-de-creditos-de-icms-sobre-produtos-intermediarios",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2027-01-01T13:10:00+00:00",
+        "id": "7c215e02b154a0de108af5fa",
+        "imagem": "https://portal.jota.info/wp-content/uploads/2026/12/tjsc-seguranca-juridica-150x150.png"
+      },
+      {
+        "data": "2027-01-01",
+        "fonte": "JOTA",
+        "titulo": "O mercado de carbono entre a política climática e a reforma tributária",
+        "resumo": "Os caminhos para desoneração dos créditos de carbono",
+        "url": "https://www.jota.info/opiniao-e-analise/artigos/o-mercado-de-carbono-entre-a-politica-climatica-e-a-reforma-tributaria",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2027-01-01T08:20:11+00:00",
+        "id": "1f5e4e715d8837248fb39909",
+        "imagem": "https://images.jota.info/wp-content/uploads/2025/12/coins-stacked-dirt-with-plants-150x150.jpg"
+      },
+      {
+        "data": "2027-01-01",
+        "fonte": "ConJur",
+        "titulo": "A Constituição não previu cláusula de prorrogação: o acordo que adiou a reforma tributária",
+        "resumo": "Em 16 de dezembro de 2026, o ministro Dias Toffoli registrou, nas Ações Diretas de Inconstitucionalidade (ADIs) 8.053 e 8.071, a “impossibilidade de extensão do período de testes por decisão da Suprema Corte” [1]. Dois…",
+        "url": "https://conjur.com.br/2027-jan-01/a-constituicao-nao-previu-clausula-de-prorrogacao-o-acordo-que-adiou-a-reforma-tributaria/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2027-01-01T14:13:31+00:00",
+        "id": "0f38a607dbd8e2fa86ed0b7a",
+        "canonico": "https://conjur.com.br/2027-jan-01/a-constituicao-nao-previu-clausula-de-prorrogacao-o-acordo-que-adiou-a-reforma-tributaria/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/05/opiniao-2.jpg"
+      },
+      {
+        "data": "2027-01-01",
+        "fonte": "ConJur",
+        "titulo": "TJ-SP condena empresa por pulverizar agrotóxico em lavoura vizinha",
+        "resumo": "A 33ª Câmara de Direito Privado do Tribunal de Justiça de São Paulo manteve decisão da Vara Única de Nuporanga que condenou empresa a indenizar produtor rural por estragos na lavoura de tomates. Além da indenização por…",
+        "url": "https://conjur.com.br/2027-jan-01/tj-sp-condena-empresa-por-pulverizar-agrotoxico-em-lavoura-vizinha/",
+        "radares": [
+          "agro"
+        ],
+        "assuntos": [
+          "Produção e safra"
+        ],
+        "publicadoEm": "2027-01-01T11:21:55+00:00",
+        "id": "d4f529b039dd211d08940cc4",
+        "canonico": "https://conjur.com.br/2027-jan-01/tj-sp-condena-empresa-por-pulverizar-agrotoxico-em-lavoura-vizinha/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2025/08/senior-couple-harvesting-tomatoes-scaled-1.jpg"
+      }
+    ],
     "2026-12-31": [
       {
         "data": "2026-12-31",
@@ -18909,6 +19045,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2027-01-01T02:29:56+00:00",
+  "atualizadoEm": "2027-01-01T17:42:04+00:00",
   "projetosPendentes": []
 }
