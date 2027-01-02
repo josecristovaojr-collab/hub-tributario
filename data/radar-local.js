@@ -19046,6 +19046,6 @@ window.radarLocal = {
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2027-01-01T22:20:13+00:00",
+  "atualizadoEm": "2027-01-02T02:29:05+00:00",
   "projetosPendentes": []
 };
