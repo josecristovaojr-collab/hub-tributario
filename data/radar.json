@@ -1,5 +1,57 @@
 {
   "noticias": {
+    "2027-01-02": [
+      {
+        "data": "2027-01-02",
+        "fonte": "Portal Contábeis",
+        "titulo": "Planejamento tributário 2027: como preparar a empresa",
+        "resumo": "Saiba como revisar o regime tributário, avaliar os efeitos da Reforma Tributária e organizar as finanças da empresa em 2027. Leia mais em https://www.contabeis.com.br/noticias/81564/planejamento-tributario-2027-como-…",
+        "url": "https://www.contabeis.com.br/noticias/81564/planejamento-tributario-2027-como-preparar-a-empresa/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo"
+        ],
+        "publicadoEm": "2027-01-02T11:00:01-03:00",
+        "id": "6c3429e77da74fc47d9bf8df",
+        "imagem": "https://www.contabeis.com.br/assets/img/news/mcp-capa-74478-efd3b55a34b1203c69bbc022ca28cdfe.jpg"
+      },
+      {
+        "data": "2027-01-02",
+        "fonte": "JOTA",
+        "titulo": "Carf mantém tributação de bônus por desempenho de membros da Orquestra Sinfônica",
+        "resumo": "Pagamento por desempenho a músicos da Orquestra Sinfônica Brasileira é tratado como retribuição sujeita a contribuição",
+        "url": "https://www.jota.info/tributos/carf-mantem-tributacao-de-bonus-por-desempenho-de-membros-da-orquestra-sinfonica",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Política fiscal"
+        ],
+        "publicadoEm": "2027-01-02T10:29:47+00:00",
+        "id": "746e0cf8fdae65ec55a93fae",
+        "imagem": "https://images.jota.info/wp-content/uploads/2026/06/55267498398-44bfc43685-k-150x150.jpg"
+      },
+      {
+        "data": "2027-01-02",
+        "fonte": "ConJur",
+        "titulo": "Benefícios fiscais condicionados e o Fundo de Compensação do ICMS: o risco de novos litígios",
+        "resumo": "A transição da tributação sobre o consumo para o modelo de IVA-Dual trouxe consigo o desafio de equilibrar a carga tributária e as expectativas de contribuintes, que no antigo regime detinham benefícios fiscais de ICMS…",
+        "url": "https://conjur.com.br/2027-jan-02/beneficios-fiscais-condicionados-e-o-fundo-de-compensacao-do-icms-o-risco-de-novos-litigios/",
+        "radares": [
+          "tributario"
+        ],
+        "assuntos": [
+          "Consumo",
+          "Fiscal operacional"
+        ],
+        "publicadoEm": "2027-01-02T14:15:42+00:00",
+        "id": "676ce884f4d0983ba67350de",
+        "canonico": "https://conjur.com.br/2027-jan-02/beneficios-fiscais-condicionados-e-o-fundo-de-compensacao-do-icms-o-risco-de-novos-litigios/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2026/05/opiniao-2.jpg"
+      }
+    ],
     "2027-01-01": [
       {
         "data": "2027-01-01",
@@ -19045,6 +19097,6 @@
       "anoApi": 2026
     }
   ],
-  "atualizadoEm": "2027-01-02T02:29:05+00:00",
+  "atualizadoEm": "2027-01-02T16:33:55+00:00",
   "projetosPendentes": []
 }
